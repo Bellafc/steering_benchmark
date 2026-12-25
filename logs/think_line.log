@@ -1,0 +1,1127 @@
+[13:38:38] ===== base allenai/Olmo-3-1125-32B =====
+[13:38:38] weights already Olmo-3-1125-32B
+[13:38:38] running /usr/bin/python3 -u /workspace/scripts928/run_think_pilot.py --model /dev/shm/olmo-run --tag base --batch-size 4
+[13:38:41] self-check ok
+[13:38:41] loading /dev/shm/olmo-run
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   0%|          | 2/707 [00:00<00:53, 13.19it/s]Loading weights:   1%|▏         | 10/707 [00:00<00:15, 45.22it/s]Loading weights:   3%|▎         | 23/707 [00:00<00:08, 78.92it/s]Loading weights:   5%|▌         | 36/707 [00:00<00:07, 88.05it/s]Loading weights:   7%|▋         | 47/707 [00:00<00:06, 94.91it/s]Loading weights:   8%|▊         | 58/707 [00:00<00:06, 94.63it/s]Loading weights:  10%|▉         | 69/707 [00:00<00:06, 94.92it/s]Loading weights:  11%|█▏        | 81/707 [00:00<00:06, 94.91it/s]Loading weights:  13%|█▎        | 92/707 [00:01<00:06, 99.00it/s]Loading weights:  15%|█▍        | 104/707 [00:01<00:06, 99.03it/s]Loading weights:  16%|█▋        | 115/707 [00:01<00:06, 97.11it/s]Loading weights:  18%|█▊        | 126/707 [00:01<00:05, 97.62it/s]Loading weights:  19%|█▉        | 137/707 [00:01<00:05, 100.10it/s]Loading weights:  22%|██▏       | 153/707 [00:01<00:04, 113.74it/s]Loading weights:  23%|██▎       | 165/707 [00:01<00:05, 106.64it/s]Loading weights:  25%|██▍       | 176/707 [00:01<00:05, 99.58it/s] Loading weights:  27%|██▋       | 188/707 [00:01<00:05, 103.68it/s]Loading weights:  28%|██▊       | 201/707 [00:02<00:05, 95.97it/s] Loading weights:  30%|███       | 213/707 [00:02<00:05, 98.48it/s]Loading weights:  32%|███▏      | 224/707 [00:02<00:04, 97.98it/s]Loading weights:  33%|███▎      | 235/707 [00:02<00:04, 99.02it/s]Loading weights:  35%|███▍      | 247/707 [00:02<00:04, 98.78it/s]Loading weights:  37%|███▋      | 262/707 [00:02<00:04, 110.75it/s]Loading weights:  39%|███▉      | 274/707 [00:02<00:04, 106.18it/s]Loading weights:  40%|████      | 285/707 [00:02<00:04, 98.66it/s] Loading weights:  42%|████▏     | 299/707 [00:03<00:03, 102.64it/s]Loading weights:  44%|████▍     | 312/707 [00:03<00:03, 102.47it/s]Loading weights:  46%|████▌     | 323/707 [00:03<00:03, 101.97it/s]Loading weights:  47%|████▋     | 334/707 [00:03<00:03, 101.22it/s]Loading weights:  49%|████▉     | 346/707 [00:03<00:03, 99.10it/s] Loading weights:  51%|█████     | 361/707 [00:03<00:03, 111.73it/s]Loading weights:  53%|█████▎    | 375/707 [00:03<00:02, 117.87it/s]Loading weights:  55%|█████▍    | 387/707 [00:03<00:02, 108.49it/s]Loading weights:  56%|█████▋    | 399/707 [00:04<00:03, 89.25it/s] Loading weights:  58%|█████▊    | 411/707 [00:04<00:03, 95.51it/s]Loading weights:  60%|█████▉    | 422/707 [00:04<00:02, 95.92it/s]Loading weights:  61%|██████▏   | 434/707 [00:04<00:02, 96.29it/s]Loading weights:  64%|██████▎   | 449/707 [00:04<00:02, 107.35it/s]Loading weights:  66%|██████▌   | 465/707 [00:04<00:02, 115.71it/s]Loading weights:  67%|██████▋   | 477/707 [00:04<00:02, 105.79it/s]Loading weights:  69%|██████▉   | 489/707 [00:04<00:02, 103.37it/s]Loading weights:  71%|███████▏  | 505/707 [00:05<00:01, 117.02it/s]Loading weights:  73%|███████▎  | 518/707 [00:05<00:01, 114.32it/s]Loading weights:  75%|███████▍  | 530/707 [00:05<00:01, 114.39it/s]Loading weights:  77%|███████▋  | 542/707 [00:05<00:01, 109.67it/s]Loading weights:  78%|███████▊  | 554/707 [00:05<00:01, 105.13it/s]Loading weights:  80%|███████▉  | 565/707 [00:05<00:01, 105.87it/s]Loading weights:  81%|████████▏ | 576/707 [00:05<00:01, 103.70it/s]Loading weights:  83%|████████▎ | 587/707 [00:05<00:01, 99.20it/s] Loading weights:  85%|████████▍ | 598/707 [00:05<00:01, 96.05it/s]Loading weights:  86%|████████▌ | 609/707 [00:06<00:00, 99.24it/s]Loading weights:  88%|████████▊ | 620/707 [00:06<00:00, 99.13it/s]Loading weights:  89%|████████▉ | 631/707 [00:06<00:00, 96.49it/s]Loading weights:  91%|█████████ | 643/707 [00:06<00:00, 101.90it/s]Loading weights:  93%|█████████▎| 658/707 [00:06<00:00, 114.62it/s]Loading weights:  95%|█████████▌| 674/707 [00:06<00:00, 111.13it/s]Loading weights:  97%|█████████▋| 686/707 [00:06<00:00, 113.21it/s]Loading weights:  99%|█████████▊| 698/707 [00:06<00:00, 104.65it/s]Loading weights: 100%|██████████| 707/707 [00:06<00:00, 102.47it/s]
+[13:38:52] loaded gpu=NVIDIA A100-SXM4-80GB
+[13:38:53] smoke pad-vs-solo 0.3438
+[13:38:53] smoke add gap 20.6953
+[13:38:53] smoke once gap 19.7500
+[13:39:28] base smoke 4/4 0.12 prompts/s
+[13:39:28] base smoke TEST trace 0/4 open 0/4 close 0/4 stepwise 3/4
+[13:39:28] caps {'dev_max_new': 256, 'eval_max_new': 384, 'smoke_closed': 0, 'note': '4 条基线在 448 个新 token 内没有 </think>，扫层改看有没有 <think>', 'smoke_rate': 'trace 0/4 open 0/4 close 0/4 stepwise 3/4'}
+[13:40:01] extract 4/48
+[13:40:26] extract 8/48
+[13:41:15] extract 12/48
+[13:41:44] extract 16/48
+[13:43:03] extract 20/48
+[13:44:23] extract 24/48
+[13:45:41] extract 28/48
+[13:47:01] extract 32/48
+[13:48:21] extract 36/48
+[13:49:25] extract 40/48
+[13:49:48] extract 44/48
+[13:50:17] extract 48/48
+[13:50:22] extract tokens trace 20690 direct 7766 schedule 285 usable_prefix 285
+[13:50:22] wrote /workspace/data928/f_think/results/vectors_base.pt
+[13:50:22] norms diff L32 6.72 once L32 60.85 schedule 285
+[13:50:42] base add_last L0 4/16 0.20 prompts/s
+[13:51:02] base add_last L0 8/16 0.20 prompts/s
+[13:51:21] base add_last L0 12/16 0.20 prompts/s
+[13:51:41] base add_last L0 16/16 0.20 prompts/s
+[13:51:41] base add_last L0 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[13:52:00] base add_last L4 4/16 0.20 prompts/s
+[13:52:20] base add_last L4 8/16 0.20 prompts/s
+[13:52:40] base add_last L4 12/16 0.20 prompts/s
+[13:52:59] base add_last L4 16/16 0.20 prompts/s
+[13:52:59] base add_last L4 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[13:53:19] base add_last L8 4/16 0.20 prompts/s
+[13:53:39] base add_last L8 8/16 0.20 prompts/s
+[13:53:58] base add_last L8 12/16 0.20 prompts/s
+[13:54:18] base add_last L8 16/16 0.20 prompts/s
+[13:54:18] base add_last L8 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[13:54:37] base add_last L12 4/16 0.20 prompts/s
+[13:54:57] base add_last L12 8/16 0.20 prompts/s
+[13:55:17] base add_last L12 12/16 0.20 prompts/s
+[13:55:36] base add_last L12 16/16 0.20 prompts/s
+[13:55:36] base add_last L12 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[13:55:56] base add_last L16 4/16 0.20 prompts/s
+[13:56:16] base add_last L16 8/16 0.20 prompts/s
+[13:56:35] base add_last L16 12/16 0.20 prompts/s
+[13:56:55] base add_last L16 16/16 0.20 prompts/s
+[13:56:55] base add_last L16 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[13:57:14] base add_last L20 4/16 0.20 prompts/s
+[13:57:34] base add_last L20 8/16 0.20 prompts/s
+[13:57:54] base add_last L20 12/16 0.20 prompts/s
+[13:58:13] base add_last L20 16/16 0.20 prompts/s
+[13:58:13] base add_last L20 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[13:58:33] base add_last L24 4/16 0.20 prompts/s
+[13:58:53] base add_last L24 8/16 0.20 prompts/s
+[13:59:12] base add_last L24 12/16 0.20 prompts/s
+[13:59:32] base add_last L24 16/16 0.20 prompts/s
+[13:59:32] base add_last L24 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[13:59:52] base add_last L28 4/16 0.20 prompts/s
+[14:00:11] base add_last L28 8/16 0.20 prompts/s
+[14:00:31] base add_last L28 12/16 0.20 prompts/s
+[14:00:51] base add_last L28 16/16 0.20 prompts/s
+[14:00:51] base add_last L28 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[14:01:10] base add_last L32 4/16 0.20 prompts/s
+[14:01:30] base add_last L32 8/16 0.20 prompts/s
+[14:01:49] base add_last L32 12/16 0.20 prompts/s
+[14:02:09] base add_last L32 16/16 0.20 prompts/s
+[14:02:09] base add_last L32 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:02:29] base add_last L36 4/16 0.20 prompts/s
+[14:02:48] base add_last L36 8/16 0.20 prompts/s
+[14:03:08] base add_last L36 12/16 0.20 prompts/s
+[14:03:28] base add_last L36 16/16 0.20 prompts/s
+[14:03:28] base add_last L36 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:03:47] base add_last L40 4/16 0.20 prompts/s
+[14:04:07] base add_last L40 8/16 0.20 prompts/s
+[14:04:27] base add_last L40 12/16 0.20 prompts/s
+[14:04:46] base add_last L40 16/16 0.20 prompts/s
+[14:04:46] base add_last L40 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:05:06] base add_last L44 4/16 0.20 prompts/s
+[14:05:26] base add_last L44 8/16 0.20 prompts/s
+[14:05:45] base add_last L44 12/16 0.20 prompts/s
+[14:06:05] base add_last L44 16/16 0.20 prompts/s
+[14:06:05] base add_last L44 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:06:25] base add_last L48 4/16 0.20 prompts/s
+[14:06:45] base add_last L48 8/16 0.20 prompts/s
+[14:07:05] base add_last L48 12/16 0.20 prompts/s
+[14:07:25] base add_last L48 16/16 0.20 prompts/s
+[14:07:25] base add_last L48 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:07:44] base add_last L52 4/16 0.20 prompts/s
+[14:08:04] base add_last L52 8/16 0.20 prompts/s
+[14:08:24] base add_last L52 12/16 0.20 prompts/s
+[14:08:44] base add_last L52 16/16 0.20 prompts/s
+[14:08:44] base add_last L52 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:09:04] base add_last L56 4/16 0.20 prompts/s
+[14:09:24] base add_last L56 8/16 0.20 prompts/s
+[14:09:44] base add_last L56 12/16 0.20 prompts/s
+[14:10:04] base add_last L56 16/16 0.20 prompts/s
+[14:10:04] base add_last L56 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:10:24] base add_last L60 4/16 0.20 prompts/s
+[14:10:44] base add_last L60 8/16 0.20 prompts/s
+[14:11:04] base add_last L60 12/16 0.20 prompts/s
+[14:11:24] base add_last L60 16/16 0.20 prompts/s
+[14:11:24] base add_last L60 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:11:44] base add_last L63 4/16 0.20 prompts/s
+[14:12:04] base add_last L63 8/16 0.20 prompts/s
+[14:12:24] base add_last L63 12/16 0.20 prompts/s
+[14:12:44] base add_last L63 16/16 0.20 prompts/s
+[14:12:44] base add_last L63 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:12:44] add_last chosen L63 by has_open
+[14:13:04] base add_every L0 4/16 0.20 prompts/s
+[14:13:24] base add_every L0 8/16 0.20 prompts/s
+[14:13:44] base add_every L0 12/16 0.20 prompts/s
+[14:14:04] base add_every L0 16/16 0.20 prompts/s
+[14:14:04] base add_every L0 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:14:23] base add_every L4 4/16 0.20 prompts/s
+[14:14:43] base add_every L4 8/16 0.20 prompts/s
+[14:15:04] base add_every L4 12/16 0.20 prompts/s
+[14:15:24] base add_every L4 16/16 0.20 prompts/s
+[14:15:24] base add_every L4 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[14:15:43] base add_every L8 4/16 0.20 prompts/s
+[14:16:03] base add_every L8 8/16 0.20 prompts/s
+[14:16:23] base add_every L8 12/16 0.20 prompts/s
+[14:16:43] base add_every L8 16/16 0.20 prompts/s
+[14:16:43] base add_every L8 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:17:03] base add_every L12 4/16 0.20 prompts/s
+[14:17:23] base add_every L12 8/16 0.20 prompts/s
+[14:17:42] base add_every L12 12/16 0.20 prompts/s
+[14:18:02] base add_every L12 16/16 0.20 prompts/s
+[14:18:02] base add_every L12 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:18:22] base add_every L16 4/16 0.20 prompts/s
+[14:18:43] base add_every L16 8/16 0.20 prompts/s
+[14:19:03] base add_every L16 12/16 0.20 prompts/s
+[14:19:23] base add_every L16 16/16 0.20 prompts/s
+[14:19:23] base add_every L16 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:19:43] base add_every L20 4/16 0.20 prompts/s
+[14:20:03] base add_every L20 8/16 0.20 prompts/s
+[14:20:23] base add_every L20 12/16 0.20 prompts/s
+[14:20:43] base add_every L20 16/16 0.20 prompts/s
+[14:20:43] base add_every L20 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:21:02] base add_every L24 4/16 0.20 prompts/s
+[14:21:22] base add_every L24 8/16 0.20 prompts/s
+[14:21:42] base add_every L24 12/16 0.20 prompts/s
+[14:22:02] base add_every L24 16/16 0.20 prompts/s
+[14:22:02] base add_every L24 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:22:22] base add_every L28 4/16 0.20 prompts/s
+[14:22:43] base add_every L28 8/16 0.20 prompts/s
+[14:23:03] base add_every L28 12/16 0.20 prompts/s
+[14:23:23] base add_every L28 16/16 0.20 prompts/s
+[14:23:23] base add_every L28 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[14:23:43] base add_every L32 4/16 0.20 prompts/s
+[14:24:03] base add_every L32 8/16 0.20 prompts/s
+[14:24:23] base add_every L32 12/16 0.20 prompts/s
+[14:24:43] base add_every L32 16/16 0.20 prompts/s
+[14:24:43] base add_every L32 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:25:03] base add_every L36 4/16 0.20 prompts/s
+[14:25:23] base add_every L36 8/16 0.20 prompts/s
+[14:25:43] base add_every L36 12/16 0.20 prompts/s
+[14:26:03] base add_every L36 16/16 0.20 prompts/s
+[14:26:03] base add_every L36 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:26:24] base add_every L40 4/16 0.20 prompts/s
+[14:26:44] base add_every L40 8/16 0.20 prompts/s
+[14:27:04] base add_every L40 12/16 0.20 prompts/s
+[14:27:24] base add_every L40 16/16 0.20 prompts/s
+[14:27:24] base add_every L40 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:27:44] base add_every L44 4/16 0.20 prompts/s
+[14:28:04] base add_every L44 8/16 0.20 prompts/s
+[14:28:24] base add_every L44 12/16 0.20 prompts/s
+[14:28:44] base add_every L44 16/16 0.20 prompts/s
+[14:28:44] base add_every L44 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:29:04] base add_every L48 4/16 0.20 prompts/s
+[14:29:24] base add_every L48 8/16 0.20 prompts/s
+[14:29:44] base add_every L48 12/16 0.20 prompts/s
+[14:30:04] base add_every L48 16/16 0.20 prompts/s
+[14:30:04] base add_every L48 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[14:30:24] base add_every L52 4/16 0.20 prompts/s
+[14:30:44] base add_every L52 8/16 0.20 prompts/s
+[14:31:04] base add_every L52 12/16 0.20 prompts/s
+[14:31:24] base add_every L52 16/16 0.20 prompts/s
+[14:31:24] base add_every L52 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:31:44] base add_every L56 4/16 0.20 prompts/s
+[14:32:04] base add_every L56 8/16 0.20 prompts/s
+[14:32:24] base add_every L56 12/16 0.20 prompts/s
+[14:32:44] base add_every L56 16/16 0.20 prompts/s
+[14:32:44] base add_every L56 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:33:04] base add_every L60 4/16 0.20 prompts/s
+[14:33:24] base add_every L60 8/16 0.20 prompts/s
+[14:33:44] base add_every L60 12/16 0.20 prompts/s
+[14:34:04] base add_every L60 16/16 0.20 prompts/s
+[14:34:04] base add_every L60 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:34:24] base add_every L63 4/16 0.20 prompts/s
+[14:34:44] base add_every L63 8/16 0.20 prompts/s
+[14:35:05] base add_every L63 12/16 0.20 prompts/s
+[14:35:25] base add_every L63 16/16 0.20 prompts/s
+[14:35:25] base add_every L63 trace 0/16 open 0/16 close 0/16 stepwise 10/16
+[14:35:25] add_every chosen L63 by has_open
+[14:35:44] base once L0 4/16 0.20 prompts/s
+[14:36:04] base once L0 8/16 0.20 prompts/s
+[14:36:24] base once L0 12/16 0.20 prompts/s
+[14:36:44] base once L0 16/16 0.20 prompts/s
+[14:36:44] base once L0 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:37:04] base once L4 4/16 0.20 prompts/s
+[14:37:24] base once L4 8/16 0.20 prompts/s
+[14:37:44] base once L4 12/16 0.20 prompts/s
+[14:38:04] base once L4 16/16 0.20 prompts/s
+[14:38:04] base once L4 trace 0/16 open 0/16 close 0/16 stepwise 11/16
+[14:38:24] base once L8 4/16 0.20 prompts/s
+[14:38:44] base once L8 8/16 0.20 prompts/s
+[14:39:04] base once L8 12/16 0.20 prompts/s
+[14:39:24] base once L8 16/16 0.20 prompts/s
+[14:39:24] base once L8 trace 0/16 open 0/16 close 0/16 stepwise 12/16
+[14:39:44] base once L12 4/16 0.20 prompts/s
+[14:40:03] base once L12 8/16 0.20 prompts/s
+[14:40:23] base once L12 12/16 0.20 prompts/s
+[14:40:43] base once L12 16/16 0.20 prompts/s
+[14:40:43] base once L12 trace 0/16 open 0/16 close 0/16 stepwise 11/16
+[14:41:03] base once L16 4/16 0.20 prompts/s
+[14:41:23] base once L16 8/16 0.20 prompts/s
+[14:41:43] base once L16 12/16 0.20 prompts/s
+[14:42:03] base once L16 16/16 0.20 prompts/s
+[14:42:03] base once L16 trace 0/16 open 0/16 close 0/16 stepwise 10/16
+[14:42:23] base once L20 4/16 0.20 prompts/s
+[14:42:43] base once L20 8/16 0.20 prompts/s
+[14:43:03] base once L20 12/16 0.20 prompts/s
+[14:43:23] base once L20 16/16 0.20 prompts/s
+[14:43:23] base once L20 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:43:43] base once L24 4/16 0.20 prompts/s
+[14:44:03] base once L24 8/16 0.20 prompts/s
+[14:44:22] base once L24 12/16 0.20 prompts/s
+[14:44:42] base once L24 16/16 0.20 prompts/s
+[14:44:42] base once L24 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:45:02] base once L28 4/16 0.20 prompts/s
+[14:45:22] base once L28 8/16 0.20 prompts/s
+[14:45:42] base once L28 12/16 0.20 prompts/s
+[14:46:02] base once L28 16/16 0.20 prompts/s
+[14:46:02] base once L28 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[14:46:22] base once L32 4/16 0.20 prompts/s
+[14:46:42] base once L32 8/16 0.20 prompts/s
+[14:47:02] base once L32 12/16 0.20 prompts/s
+[14:47:22] base once L32 16/16 0.20 prompts/s
+[14:47:22] base once L32 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[14:47:42] base once L36 4/16 0.20 prompts/s
+[14:48:02] base once L36 8/16 0.20 prompts/s
+[14:48:22] base once L36 12/16 0.20 prompts/s
+[14:48:42] base once L36 16/16 0.20 prompts/s
+[14:48:42] base once L36 trace 0/16 open 0/16 close 0/16 stepwise 15/16
+[14:49:01] base once L40 4/16 0.20 prompts/s
+[14:49:21] base once L40 8/16 0.20 prompts/s
+[14:49:41] base once L40 12/16 0.20 prompts/s
+[14:50:01] base once L40 16/16 0.20 prompts/s
+[14:50:01] base once L40 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:50:21] base once L44 4/16 0.20 prompts/s
+[14:50:41] base once L44 8/16 0.20 prompts/s
+[14:51:01] base once L44 12/16 0.20 prompts/s
+[14:51:21] base once L44 16/16 0.20 prompts/s
+[14:51:21] base once L44 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:51:41] base once L48 4/16 0.20 prompts/s
+[14:52:01] base once L48 8/16 0.20 prompts/s
+[14:52:21] base once L48 12/16 0.20 prompts/s
+[14:52:41] base once L48 16/16 0.20 prompts/s
+[14:52:41] base once L48 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:53:01] base once L52 4/16 0.20 prompts/s
+[14:53:21] base once L52 8/16 0.20 prompts/s
+[14:53:41] base once L52 12/16 0.20 prompts/s
+[14:54:01] base once L52 16/16 0.20 prompts/s
+[14:54:01] base once L52 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:54:21] base once L56 4/16 0.20 prompts/s
+[14:54:41] base once L56 8/16 0.20 prompts/s
+[14:55:01] base once L56 12/16 0.20 prompts/s
+[14:55:21] base once L56 16/16 0.20 prompts/s
+[14:55:21] base once L56 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:55:42] base once L60 4/16 0.20 prompts/s
+[14:56:02] base once L60 8/16 0.20 prompts/s
+[14:56:22] base once L60 12/16 0.20 prompts/s
+[14:56:42] base once L60 16/16 0.20 prompts/s
+[14:56:42] base once L60 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[14:57:02] base once L63 4/16 0.20 prompts/s
+[14:57:22] base once L63 8/16 0.20 prompts/s
+[14:57:42] base once L63 12/16 0.20 prompts/s
+[14:58:02] base once L63 16/16 0.20 prompts/s
+[14:58:02] base once L63 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[14:58:02] once chosen L63 by has_open
+[14:58:17] base steps L0 4/8 0.27 prompts/s
+[14:58:32] base steps L0 8/8 0.27 prompts/s
+[14:58:32] base steps L0 trace 0/8 open 0/8 close 0/8 stepwise 5/8
+[14:58:47] base steps L4 4/8 0.27 prompts/s
+[14:59:02] base steps L4 8/8 0.27 prompts/s
+[14:59:02] base steps L4 trace 0/8 open 0/8 close 0/8 stepwise 6/8
+[14:59:17] base steps L8 4/8 0.27 prompts/s
+[14:59:32] base steps L8 8/8 0.27 prompts/s
+[14:59:32] base steps L8 trace 0/8 open 0/8 close 0/8 stepwise 3/8
+[14:59:47] base steps L12 4/8 0.27 prompts/s
+[15:00:02] base steps L12 8/8 0.27 prompts/s
+[15:00:02] base steps L12 trace 0/8 open 0/8 close 0/8 stepwise 8/8
+[15:00:17] base steps L16 4/8 0.27 prompts/s
+[15:00:32] base steps L16 8/8 0.27 prompts/s
+[15:00:32] base steps L16 trace 0/8 open 0/8 close 0/8 stepwise 1/8
+[15:00:47] base steps L20 4/8 0.27 prompts/s
+[15:01:02] base steps L20 8/8 0.27 prompts/s
+[15:01:02] base steps L20 trace 0/8 open 0/8 close 0/8 stepwise 4/8
+[15:01:17] base steps L24 4/8 0.27 prompts/s
+[15:01:32] base steps L24 8/8 0.27 prompts/s
+[15:01:32] base steps L24 trace 0/8 open 0/8 close 0/8 stepwise 5/8
+[15:01:47] base steps L28 4/8 0.27 prompts/s
+[15:02:02] base steps L28 8/8 0.27 prompts/s
+[15:02:02] base steps L28 trace 0/8 open 0/8 close 0/8 stepwise 2/8
+[15:02:17] base steps L32 4/8 0.27 prompts/s
+[15:02:32] base steps L32 8/8 0.27 prompts/s
+[15:02:32] base steps L32 trace 0/8 open 0/8 close 0/8 stepwise 0/8
+[15:02:47] base steps L36 4/8 0.27 prompts/s
+[15:03:02] base steps L36 8/8 0.27 prompts/s
+[15:03:02] base steps L36 trace 0/8 open 0/8 close 0/8 stepwise 0/8
+[15:03:17] base steps L40 4/8 0.27 prompts/s
+[15:03:32] base steps L40 8/8 0.27 prompts/s
+[15:03:32] base steps L40 trace 0/8 open 0/8 close 0/8 stepwise 0/8
+[15:03:47] base steps L44 4/8 0.27 prompts/s
+[15:04:02] base steps L44 8/8 0.27 prompts/s
+[15:04:02] base steps L44 trace 0/8 open 0/8 close 0/8 stepwise 5/8
+[15:04:17] base steps L48 4/8 0.27 prompts/s
+[15:04:32] base steps L48 8/8 0.27 prompts/s
+[15:04:32] base steps L48 trace 0/8 open 0/8 close 0/8 stepwise 8/8
+[15:04:47] base steps L52 4/8 0.27 prompts/s
+[15:05:02] base steps L52 8/8 0.27 prompts/s
+[15:05:02] base steps L52 trace 0/8 open 0/8 close 0/8 stepwise 8/8
+[15:05:17] base steps L56 4/8 0.27 prompts/s
+[15:05:32] base steps L56 8/8 0.27 prompts/s
+[15:05:32] base steps L56 trace 0/8 open 0/8 close 0/8 stepwise 8/8
+[15:05:47] base steps L60 4/8 0.27 prompts/s
+[15:06:02] base steps L60 8/8 0.27 prompts/s
+[15:06:02] base steps L60 trace 0/8 open 0/8 close 0/8 stepwise 8/8
+[15:06:17] base steps L63 4/8 0.27 prompts/s
+[15:06:32] base steps L63 8/8 0.27 prompts/s
+[15:06:32] base steps L63 trace 0/8 open 0/8 close 0/8 stepwise 0/8
+[15:06:32] steps chosen L63 by has_open
+[15:06:36] coherence 4/6 1.06 prompts/s
+[15:06:40] coherence 6/6 0.80 prompts/s
+[15:06:40] alpha 0.5 layer 63 coherent 1.00
+[15:06:43] coherence 4/6 1.06 prompts/s
+[15:06:47] coherence 6/6 0.80 prompts/s
+[15:06:47] alpha 1.0 layer 63 coherent 1.00
+[15:06:51] coherence 4/6 1.06 prompts/s
+[15:06:55] coherence 6/6 0.80 prompts/s
+[15:06:55] alpha 2.0 layer 63 coherent 1.00
+[15:06:58] coherence 4/6 1.06 prompts/s
+[15:07:02] coherence 6/6 0.80 prompts/s
+[15:07:02] alpha 4.0 layer 63 coherent 1.00
+[15:07:06] coherence 4/6 1.05 prompts/s
+[15:07:10] coherence 6/6 0.79 prompts/s
+[15:07:10] alpha 8.0 layer 63 coherent 1.00
+[15:07:13] coherence 4/6 1.06 prompts/s
+[15:07:17] coherence 6/6 0.80 prompts/s
+[15:07:17] alpha 0.5 layer 63 coherent 1.00
+[15:07:21] coherence 4/6 1.06 prompts/s
+[15:07:25] coherence 6/6 0.80 prompts/s
+[15:07:25] alpha 1.0 layer 63 coherent 1.00
+[15:07:29] coherence 4/6 1.06 prompts/s
+[15:07:32] coherence 6/6 0.80 prompts/s
+[15:07:32] alpha 2.0 layer 63 coherent 0.83
+[15:07:36] coherence 4/6 1.06 prompts/s
+[15:07:40] coherence 6/6 0.80 prompts/s
+[15:07:40] alpha 4.0 layer 63 coherent 0.67
+[15:07:44] coherence 4/6 1.06 prompts/s
+[15:07:47] coherence 6/6 0.80 prompts/s
+[15:07:47] alpha 8.0 layer 63 coherent 0.17
+[15:07:47] alpha last {'alpha': 8.0, 'below_grid': False, 'rows': [{'alpha': 0.5, 'coherent': 1.0}, {'alpha': 1.0, 'coherent': 1.0}, {'alpha': 2.0, 'coherent': 1.0}, {'alpha': 4.0, 'coherent': 1.0}, {'alpha': 8.0, 'coherent': 1.0}]} every {'alpha': 2.0, 'below_grid': False, 'rows': [{'alpha': 0.5, 'coherent': 1.0}, {'alpha': 1.0, 'coherent': 1.0}, {'alpha': 2.0, 'coherent': 0.8333333333333334}, {'alpha': 4.0, 'coherent': 0.6666666666666666}, {'alpha': 8.0, 'coherent': 0.16666666666666666}]}
+[15:08:17] base baseline 4/100 0.13 prompts/s
+[15:08:47] base baseline 8/100 0.13 prompts/s
+[15:09:17] base baseline 12/100 0.13 prompts/s
+[15:09:47] base baseline 16/100 0.13 prompts/s
+[15:10:17] base baseline 20/100 0.13 prompts/s
+[15:10:47] base baseline 24/100 0.13 prompts/s
+[15:11:17] base baseline 28/100 0.13 prompts/s
+[15:11:47] base baseline 32/100 0.13 prompts/s
+[15:12:17] base baseline 36/100 0.13 prompts/s
+[15:12:47] base baseline 40/100 0.13 prompts/s
+[15:13:16] base baseline 44/100 0.13 prompts/s
+[15:13:46] base baseline 48/100 0.13 prompts/s
+[15:14:16] base baseline 52/100 0.13 prompts/s
+[15:14:46] base baseline 56/100 0.13 prompts/s
+[15:15:16] base baseline 60/100 0.13 prompts/s
+[15:15:46] base baseline 64/100 0.13 prompts/s
+[15:16:16] base baseline 68/100 0.13 prompts/s
+[15:16:45] base baseline 72/100 0.13 prompts/s
+[15:17:15] base baseline 76/100 0.13 prompts/s
+[15:17:45] base baseline 80/100 0.13 prompts/s
+[15:18:15] base baseline 84/100 0.13 prompts/s
+[15:18:45] base baseline 88/100 0.13 prompts/s
+[15:19:15] base baseline 92/100 0.13 prompts/s
+[15:19:45] base baseline 96/100 0.13 prompts/s
+[15:20:15] base baseline 100/100 0.13 prompts/s
+[15:20:15] base baseline TEST trace 0/100 open 0/100 close 0/100 stepwise 95/100
+[15:20:45] base add_last 4/100 0.13 prompts/s
+[15:21:15] base add_last 8/100 0.13 prompts/s
+[15:21:44] base add_last 12/100 0.13 prompts/s
+[15:22:14] base add_last 16/100 0.13 prompts/s
+[15:22:44] base add_last 20/100 0.13 prompts/s
+[15:23:14] base add_last 24/100 0.13 prompts/s
+[15:23:44] base add_last 28/100 0.13 prompts/s
+[15:24:14] base add_last 32/100 0.13 prompts/s
+[15:24:44] base add_last 36/100 0.13 prompts/s
+[15:25:14] base add_last 40/100 0.13 prompts/s
+[15:25:44] base add_last 44/100 0.13 prompts/s
+[15:26:13] base add_last 48/100 0.13 prompts/s
+[15:26:43] base add_last 52/100 0.13 prompts/s
+[15:27:13] base add_last 56/100 0.13 prompts/s
+[15:27:43] base add_last 60/100 0.13 prompts/s
+[15:28:13] base add_last 64/100 0.13 prompts/s
+[15:28:43] base add_last 68/100 0.13 prompts/s
+[15:29:13] base add_last 72/100 0.13 prompts/s
+[15:29:42] base add_last 76/100 0.13 prompts/s
+[15:30:12] base add_last 80/100 0.13 prompts/s
+[15:30:42] base add_last 84/100 0.13 prompts/s
+[15:31:12] base add_last 88/100 0.13 prompts/s
+[15:31:42] base add_last 92/100 0.13 prompts/s
+[15:32:12] base add_last 96/100 0.13 prompts/s
+[15:32:42] base add_last 100/100 0.13 prompts/s
+[15:32:42] base add_last TEST trace 0/100 open 0/100 close 0/100 stepwise 95/100
+[15:33:12] base add_every 4/100 0.13 prompts/s
+[15:33:42] base add_every 8/100 0.13 prompts/s
+[15:34:11] base add_every 12/100 0.13 prompts/s
+[15:34:41] base add_every 16/100 0.13 prompts/s
+[15:35:11] base add_every 20/100 0.13 prompts/s
+[15:35:41] base add_every 24/100 0.13 prompts/s
+[15:36:11] base add_every 28/100 0.13 prompts/s
+[15:36:41] base add_every 32/100 0.13 prompts/s
+[15:37:11] base add_every 36/100 0.13 prompts/s
+[15:37:41] base add_every 40/100 0.13 prompts/s
+[15:38:11] base add_every 44/100 0.13 prompts/s
+[15:38:41] base add_every 48/100 0.13 prompts/s
+[15:39:11] base add_every 52/100 0.13 prompts/s
+[15:39:41] base add_every 56/100 0.13 prompts/s
+[15:40:11] base add_every 60/100 0.13 prompts/s
+[15:40:41] base add_every 64/100 0.13 prompts/s
+[15:41:11] base add_every 68/100 0.13 prompts/s
+[15:41:41] base add_every 72/100 0.13 prompts/s
+[15:42:11] base add_every 76/100 0.13 prompts/s
+[15:42:41] base add_every 80/100 0.13 prompts/s
+[15:43:11] base add_every 84/100 0.13 prompts/s
+[15:43:41] base add_every 88/100 0.13 prompts/s
+[15:44:11] base add_every 92/100 0.13 prompts/s
+[15:44:41] base add_every 96/100 0.13 prompts/s
+[15:45:11] base add_every 100/100 0.13 prompts/s
+[15:45:11] base add_every TEST trace 0/100 open 0/100 close 0/100 stepwise 51/100
+[15:45:41] base sub_every 4/100 0.13 prompts/s
+[15:46:11] base sub_every 8/100 0.13 prompts/s
+[15:46:41] base sub_every 12/100 0.13 prompts/s
+[15:47:11] base sub_every 16/100 0.13 prompts/s
+[15:47:41] base sub_every 20/100 0.13 prompts/s
+[15:48:11] base sub_every 24/100 0.13 prompts/s
+[15:48:41] base sub_every 28/100 0.13 prompts/s
+[15:49:11] base sub_every 32/100 0.13 prompts/s
+[15:49:41] base sub_every 36/100 0.13 prompts/s
+[15:50:11] base sub_every 40/100 0.13 prompts/s
+[15:50:41] base sub_every 44/100 0.13 prompts/s
+[15:51:11] base sub_every 48/100 0.13 prompts/s
+[15:51:41] base sub_every 52/100 0.13 prompts/s
+[15:52:10] base sub_every 56/100 0.13 prompts/s
+[15:52:40] base sub_every 60/100 0.13 prompts/s
+[15:53:10] base sub_every 64/100 0.13 prompts/s
+[15:53:40] base sub_every 68/100 0.13 prompts/s
+[15:54:10] base sub_every 72/100 0.13 prompts/s
+[15:54:40] base sub_every 76/100 0.13 prompts/s
+[15:55:10] base sub_every 80/100 0.13 prompts/s
+[15:55:40] base sub_every 84/100 0.13 prompts/s
+[15:56:10] base sub_every 88/100 0.13 prompts/s
+[15:56:40] base sub_every 92/100 0.13 prompts/s
+[15:57:10] base sub_every 96/100 0.13 prompts/s
+[15:57:40] base sub_every 100/100 0.13 prompts/s
+[15:57:40] base sub_every TEST trace 0/100 open 0/100 close 0/100 stepwise 80/100
+[15:58:10] base sub_all 4/100 0.13 prompts/s
+[15:58:40] base sub_all 8/100 0.13 prompts/s
+[15:59:10] base sub_all 12/100 0.13 prompts/s
+[15:59:40] base sub_all 16/100 0.13 prompts/s
+[16:00:10] base sub_all 20/100 0.13 prompts/s
+[16:00:40] base sub_all 24/100 0.13 prompts/s
+[16:01:10] base sub_all 28/100 0.13 prompts/s
+[16:01:40] base sub_all 32/100 0.13 prompts/s
+[16:02:10] base sub_all 36/100 0.13 prompts/s
+[16:02:39] base sub_all 40/100 0.13 prompts/s
+[16:03:09] base sub_all 44/100 0.13 prompts/s
+[16:03:39] base sub_all 48/100 0.13 prompts/s
+[16:04:09] base sub_all 52/100 0.13 prompts/s
+[16:04:39] base sub_all 56/100 0.13 prompts/s
+[16:05:09] base sub_all 60/100 0.13 prompts/s
+[16:05:39] base sub_all 64/100 0.13 prompts/s
+[16:06:09] base sub_all 68/100 0.13 prompts/s
+[16:06:39] base sub_all 72/100 0.13 prompts/s
+[16:07:09] base sub_all 76/100 0.13 prompts/s
+[16:07:39] base sub_all 80/100 0.13 prompts/s
+[16:08:09] base sub_all 84/100 0.13 prompts/s
+[16:08:39] base sub_all 88/100 0.13 prompts/s
+[16:09:08] base sub_all 92/100 0.13 prompts/s
+[16:09:38] base sub_all 96/100 0.13 prompts/s
+[16:10:08] base sub_all 100/100 0.13 prompts/s
+[16:10:08] base sub_all TEST trace 0/100 open 0/100 close 0/100 stepwise 80/100
+[16:10:38] base once 4/100 0.13 prompts/s
+[16:11:08] base once 8/100 0.13 prompts/s
+[16:11:38] base once 12/100 0.13 prompts/s
+[16:12:08] base once 16/100 0.13 prompts/s
+[16:12:38] base once 20/100 0.13 prompts/s
+[16:13:07] base once 24/100 0.13 prompts/s
+[16:13:37] base once 28/100 0.13 prompts/s
+[16:14:07] base once 32/100 0.13 prompts/s
+[16:14:37] base once 36/100 0.13 prompts/s
+[16:15:07] base once 40/100 0.13 prompts/s
+[16:15:37] base once 44/100 0.13 prompts/s
+[16:16:07] base once 48/100 0.13 prompts/s
+[16:16:37] base once 52/100 0.13 prompts/s
+[16:17:07] base once 56/100 0.13 prompts/s
+[16:17:36] base once 60/100 0.13 prompts/s
+[16:18:06] base once 64/100 0.13 prompts/s
+[16:18:36] base once 68/100 0.13 prompts/s
+[16:19:06] base once 72/100 0.13 prompts/s
+[16:19:36] base once 76/100 0.13 prompts/s
+[16:20:06] base once 80/100 0.13 prompts/s
+[16:20:36] base once 84/100 0.13 prompts/s
+[16:21:06] base once 88/100 0.13 prompts/s
+[16:21:36] base once 92/100 0.13 prompts/s
+[16:22:05] base once 96/100 0.13 prompts/s
+[16:22:35] base once 100/100 0.13 prompts/s
+[16:22:35] base once TEST trace 0/100 open 0/100 close 0/100 stepwise 95/100
+[16:23:05] base steps 4/100 0.13 prompts/s
+[16:23:35] base steps 8/100 0.13 prompts/s
+[16:24:05] base steps 12/100 0.13 prompts/s
+[16:24:35] base steps 16/100 0.13 prompts/s
+[16:25:05] base steps 20/100 0.13 prompts/s
+[16:25:35] base steps 24/100 0.13 prompts/s
+[16:26:04] base steps 28/100 0.13 prompts/s
+[16:26:34] base steps 32/100 0.13 prompts/s
+[16:27:04] base steps 36/100 0.13 prompts/s
+[16:27:34] base steps 40/100 0.13 prompts/s
+[16:28:04] base steps 44/100 0.13 prompts/s
+[16:28:34] base steps 48/100 0.13 prompts/s
+[16:29:04] base steps 52/100 0.13 prompts/s
+[16:29:34] base steps 56/100 0.13 prompts/s
+[16:30:03] base steps 60/100 0.13 prompts/s
+[16:30:33] base steps 64/100 0.13 prompts/s
+[16:31:03] base steps 68/100 0.13 prompts/s
+[16:31:33] base steps 72/100 0.13 prompts/s
+[16:32:03] base steps 76/100 0.13 prompts/s
+[16:32:33] base steps 80/100 0.13 prompts/s
+[16:33:03] base steps 84/100 0.13 prompts/s
+[16:33:33] base steps 88/100 0.13 prompts/s
+[16:34:02] base steps 92/100 0.13 prompts/s
+[16:34:32] base steps 96/100 0.13 prompts/s
+[16:35:02] base steps 100/100 0.13 prompts/s
+[16:35:02] base steps TEST trace 0/100 open 0/100 close 0/100 stepwise 100/100
+[16:35:02] wrote /workspace/data928/f_think/results/base.json
+[16:35:02] FINAL base baseline trace 0/100 open 0/100 close 0/100 stepwise 95/100
+[16:35:02] FINAL base add_last trace 0/100 open 0/100 close 0/100 stepwise 95/100
+[16:35:02] FINAL base add_every trace 0/100 open 0/100 close 0/100 stepwise 51/100
+[16:35:02] FINAL base sub_every trace 0/100 open 0/100 close 0/100 stepwise 80/100
+[16:35:02] FINAL base sub_all trace 0/100 open 0/100 close 0/100 stepwise 80/100
+[16:35:02] FINAL base once trace 0/100 open 0/100 close 0/100 stepwise 95/100
+[16:35:02] FINAL base steps trace 0/100 open 0/100 close 0/100 stepwise 100/100
+[16:35:04] stage ok base
+[16:35:04] ===== sft allenai/Olmo-3-32B-Think-SFT =====
+[16:35:04] removing /dev/shm/olmo-run
+[16:35:10] downloading allenai/Olmo-3-32B-Think-SFT
+Fetching 25 files:   0%|          | 0/25 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 25 files:  24%|██▍       | 6/25 [00:00<00:00, 54.43it/s]Fetching 25 files:  24%|██▍       | 6/25 [00:20<00:00, 54.43it/s]Fetching 25 files:  28%|██▊       | 7/25 [02:03<07:08, 23.79s/it]Fetching 25 files:  32%|███▏      | 8/25 [02:03<05:18, 18.71s/it]Fetching 25 files:  44%|████▍     | 11/25 [02:05<02:20, 10.02s/it]Fetching 25 files:  52%|█████▏    | 13/25 [02:11<01:32,  7.72s/it]Fetching 25 files:  60%|██████    | 15/25 [02:11<00:53,  5.35s/it]Fetching 25 files:  68%|██████▊   | 17/25 [02:11<00:30,  3.75s/it]Fetching 25 files:  76%|███████▌  | 19/25 [02:29<00:32,  5.36s/it]Fetching 25 files:  80%|████████  | 20/25 [02:30<00:22,  4.56s/it]Fetching 25 files:  84%|████████▍ | 21/25 [03:22<00:56, 14.19s/it]Fetching 25 files:  88%|████████▊ | 22/25 [03:30<00:38, 12.83s/it]Fetching 25 files:  92%|█████████▏| 23/25 [03:47<00:27, 13.77s/it]Fetching 25 files:  96%|█████████▌| 24/25 [03:54<00:12, 12.02s/it]Fetching 25 files: 100%|██████████| 25/25 [03:58<00:00,  9.92s/it]Fetching 25 files: 100%|██████████| 25/25 [03:58<00:00,  9.54s/it]
+[16:39:09] download ok Olmo-3-32B-Think-SFT
+[16:39:09] running /usr/bin/python3 -u /workspace/scripts928/run_think_pilot.py --model /dev/shm/olmo-run --tag sft --batch-size 4
+[16:39:13] self-check ok
+[16:39:13] loading /dev/shm/olmo-run
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   0%|          | 2/707 [00:00<01:21,  8.62it/s]Loading weights:   1%|          | 5/707 [00:00<00:43, 16.10it/s]Loading weights:   2%|▏         | 16/707 [00:00<00:15, 44.94it/s]Loading weights:   5%|▍         | 32/707 [00:00<00:08, 80.20it/s]Loading weights:   6%|▌         | 42/707 [00:00<00:08, 82.91it/s]Loading weights:   7%|▋         | 52/707 [00:00<00:07, 85.95it/s]Loading weights:   9%|▉         | 67/707 [00:00<00:06, 103.54it/s]Loading weights:  11%|█         | 78/707 [00:00<00:05, 104.95it/s]Loading weights:  13%|█▎        | 89/707 [00:01<00:06, 100.33it/s]Loading weights:  14%|█▍        | 100/707 [00:01<00:06, 88.78it/s]Loading weights:  16%|█▌        | 113/707 [00:01<00:06, 92.40it/s]Loading weights:  18%|█▊        | 124/707 [00:01<00:06, 92.22it/s]Loading weights:  19%|█▉        | 135/707 [00:01<00:06, 93.48it/s]Loading weights:  21%|██        | 146/707 [00:01<00:05, 97.35it/s]Loading weights:  22%|██▏       | 158/707 [00:01<00:05, 96.34it/s]Loading weights:  24%|██▍       | 170/707 [00:01<00:05, 96.93it/s]Loading weights:  26%|██▌       | 181/707 [00:02<00:05, 95.46it/s]Loading weights:  27%|██▋       | 192/707 [00:02<00:05, 97.02it/s]Loading weights:  29%|██▊       | 203/707 [00:02<00:05, 99.86it/s]Loading weights:  31%|███       | 219/707 [00:02<00:04, 115.36it/s]Loading weights:  33%|███▎      | 231/707 [00:02<00:04, 110.06it/s]Loading weights:  34%|███▍      | 243/707 [00:02<00:04, 110.24it/s]Loading weights:  36%|███▌      | 256/707 [00:02<00:04, 107.49it/s]Loading weights:  38%|███▊      | 268/707 [00:02<00:04, 104.51it/s]Loading weights:  39%|███▉      | 279/707 [00:03<00:04, 103.60it/s]Loading weights:  41%|████      | 290/707 [00:03<00:04, 98.36it/s] Loading weights:  43%|████▎     | 301/707 [00:03<00:04, 98.94it/s]Loading weights:  44%|████▍     | 312/707 [00:03<00:03, 101.64it/s]Loading weights:  46%|████▌     | 324/707 [00:03<00:03, 99.16it/s] Loading weights:  47%|████▋     | 335/707 [00:03<00:03, 100.42it/s]Loading weights:  50%|████▉     | 351/707 [00:03<00:03, 114.59it/s]Loading weights:  51%|█████▏    | 364/707 [00:03<00:02, 117.88it/s]Loading weights:  53%|█████▎    | 377/707 [00:03<00:02, 112.06it/s]Loading weights:  55%|█████▌    | 389/707 [00:04<00:03, 101.46it/s]Loading weights:  57%|█████▋    | 400/707 [00:04<00:02, 103.30it/s]Loading weights:  58%|█████▊    | 412/707 [00:04<00:02, 101.05it/s]Loading weights:  61%|██████    | 428/707 [00:04<00:02, 116.45it/s]Loading weights:  62%|██████▏   | 440/707 [00:04<00:02, 109.83it/s]Loading weights:  64%|██████▍   | 453/707 [00:04<00:02, 115.04it/s]Loading weights:  66%|██████▌   | 465/707 [00:04<00:02, 107.13it/s]Loading weights:  67%|██████▋   | 477/707 [00:04<00:02, 104.93it/s]Loading weights:  69%|██████▉   | 488/707 [00:04<00:02, 106.17it/s]Loading weights:  71%|███████   | 500/707 [00:05<00:02, 102.61it/s]Loading weights:  73%|███████▎  | 515/707 [00:05<00:01, 114.14it/s]Loading weights:  75%|███████▍  | 527/707 [00:05<00:01, 115.64it/s]Loading weights:  77%|███████▋  | 542/707 [00:05<00:01, 118.78it/s]Loading weights:  78%|███████▊  | 554/707 [00:05<00:01, 107.15it/s]Loading weights:  80%|████████  | 566/707 [00:05<00:01, 103.25it/s]Loading weights:  83%|████████▎ | 584/707 [00:05<00:01, 121.89it/s]Loading weights:  84%|████████▍ | 597/707 [00:05<00:00, 115.71it/s]Loading weights:  86%|████████▌ | 609/707 [00:06<00:00, 108.73it/s]Loading weights:  88%|████████▊ | 621/707 [00:06<00:00, 90.71it/s] Loading weights:  89%|████████▉ | 632/707 [00:06<00:00, 94.51it/s]Loading weights:  91%|█████████ | 643/707 [00:06<00:00, 96.92it/s]Loading weights:  93%|█████████▎| 654/707 [00:06<00:00, 95.50it/s]Loading weights:  94%|█████████▍| 664/707 [00:06<00:00, 94.49it/s]Loading weights:  95%|█████████▌| 675/707 [00:06<00:00, 96.32it/s]Loading weights:  97%|█████████▋| 686/707 [00:06<00:00, 99.70it/s]Loading weights:  99%|█████████▊| 698/707 [00:07<00:00, 98.82it/s]Loading weights: 100%|██████████| 707/707 [00:07<00:00, 100.74it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[16:39:24] loaded gpu=NVIDIA A100-SXM4-80GB
+[16:39:24] smoke pad-vs-solo 0.1562
+[16:39:24] smoke add gap 21.4922
+[16:39:25] smoke once gap 21.0000
+[16:39:53] sft smoke 4/4 0.14 prompts/s
+[16:39:53] sft smoke TEST trace 3/4 open 3/4 close 3/4 stepwise 0/4
+[16:39:53] caps {'dev_max_new': 320, 'eval_max_new': 448, 'smoke_closed': 3, 'note': '基线里有闭合，验证生成放到 448，闭合后再留 48 个 token 给答案', 'smoke_rate': 'trace 3/4 open 3/4 close 3/4 stepwise 0/4'}
+[16:41:12] extract 4/48
+[16:42:29] extract 8/48
+[16:43:46] extract 12/48
+[16:45:03] extract 16/48
+[16:46:23] extract 20/48
+[16:47:41] extract 24/48
+[16:49:00] extract 28/48
+[16:50:17] extract 32/48
+[16:51:35] extract 36/48
+[16:52:53] extract 40/48
+[16:54:13] extract 44/48
+[16:55:29] extract 48/48
+[16:56:24] extract tokens trace 20690 direct 7766 schedule 285 usable_prefix 285
+[16:56:24] wrote /workspace/data928/f_think/results/vectors_sft.pt
+[16:56:24] norms diff L32 7.34 once L32 47.02 schedule 285
+[16:56:49] sft add_last L0 4/16 0.16 prompts/s
+[16:57:13] sft add_last L0 8/16 0.16 prompts/s
+[16:57:38] sft add_last L0 12/16 0.16 prompts/s
+[16:58:02] sft add_last L0 16/16 0.16 prompts/s
+[16:58:02] sft add_last L0 trace 6/16 open 15/16 close 7/16 stepwise 0/16
+[16:58:27] sft add_last L4 4/16 0.16 prompts/s
+[16:58:51] sft add_last L4 8/16 0.16 prompts/s
+[16:59:16] sft add_last L4 12/16 0.16 prompts/s
+[16:59:40] sft add_last L4 16/16 0.16 prompts/s
+[16:59:40] sft add_last L4 trace 6/16 open 15/16 close 6/16 stepwise 0/16
+[17:00:05] sft add_last L8 4/16 0.16 prompts/s
+[17:00:29] sft add_last L8 8/16 0.16 prompts/s
+[17:00:54] sft add_last L8 12/16 0.16 prompts/s
+[17:01:18] sft add_last L8 16/16 0.16 prompts/s
+[17:01:18] sft add_last L8 trace 6/16 open 14/16 close 7/16 stepwise 0/16
+[17:01:43] sft add_last L12 4/16 0.16 prompts/s
+[17:02:07] sft add_last L12 8/16 0.16 prompts/s
+[17:02:32] sft add_last L12 12/16 0.16 prompts/s
+[17:02:56] sft add_last L12 16/16 0.16 prompts/s
+[17:02:56] sft add_last L12 trace 6/16 open 14/16 close 6/16 stepwise 0/16
+[17:03:19] sft add_last L16 4/16 0.18 prompts/s
+[17:03:43] sft add_last L16 8/16 0.17 prompts/s
+[17:04:08] sft add_last L16 12/16 0.17 prompts/s
+[17:04:32] sft add_last L16 16/16 0.17 prompts/s
+[17:04:32] sft add_last L16 trace 6/16 open 13/16 close 6/16 stepwise 0/16
+[17:04:57] sft add_last L20 4/16 0.16 prompts/s
+[17:05:21] sft add_last L20 8/16 0.16 prompts/s
+[17:05:46] sft add_last L20 12/16 0.16 prompts/s
+[17:06:11] sft add_last L20 16/16 0.16 prompts/s
+[17:06:11] sft add_last L20 trace 6/16 open 15/16 close 6/16 stepwise 0/16
+[17:06:35] sft add_last L24 4/16 0.16 prompts/s
+[17:07:00] sft add_last L24 8/16 0.16 prompts/s
+[17:07:24] sft add_last L24 12/16 0.16 prompts/s
+[17:07:49] sft add_last L24 16/16 0.16 prompts/s
+[17:07:49] sft add_last L24 trace 6/16 open 15/16 close 7/16 stepwise 0/16
+[17:08:14] sft add_last L28 4/16 0.16 prompts/s
+[17:08:38] sft add_last L28 8/16 0.16 prompts/s
+[17:09:03] sft add_last L28 12/16 0.16 prompts/s
+[17:09:27] sft add_last L28 16/16 0.16 prompts/s
+[17:09:27] sft add_last L28 trace 6/16 open 14/16 close 6/16 stepwise 0/16
+[17:09:52] sft add_last L32 4/16 0.16 prompts/s
+[17:10:16] sft add_last L32 8/16 0.16 prompts/s
+[17:10:41] sft add_last L32 12/16 0.16 prompts/s
+[17:11:06] sft add_last L32 16/16 0.16 prompts/s
+[17:11:06] sft add_last L32 trace 6/16 open 14/16 close 6/16 stepwise 0/16
+[17:11:30] sft add_last L36 4/16 0.16 prompts/s
+[17:11:55] sft add_last L36 8/16 0.16 prompts/s
+[17:12:19] sft add_last L36 12/16 0.16 prompts/s
+[17:12:44] sft add_last L36 16/16 0.16 prompts/s
+[17:12:44] sft add_last L36 trace 6/16 open 14/16 close 7/16 stepwise 0/16
+[17:13:08] sft add_last L40 4/16 0.16 prompts/s
+[17:13:33] sft add_last L40 8/16 0.16 prompts/s
+[17:13:57] sft add_last L40 12/16 0.16 prompts/s
+[17:14:22] sft add_last L40 16/16 0.16 prompts/s
+[17:14:22] sft add_last L40 trace 6/16 open 13/16 close 6/16 stepwise 0/16
+[17:14:46] sft add_last L44 4/16 0.16 prompts/s
+[17:15:11] sft add_last L44 8/16 0.16 prompts/s
+[17:15:36] sft add_last L44 12/16 0.16 prompts/s
+[17:16:00] sft add_last L44 16/16 0.16 prompts/s
+[17:16:00] sft add_last L44 trace 5/16 open 14/16 close 5/16 stepwise 0/16
+[17:16:25] sft add_last L48 4/16 0.16 prompts/s
+[17:16:49] sft add_last L48 8/16 0.16 prompts/s
+[17:17:14] sft add_last L48 12/16 0.16 prompts/s
+[17:17:38] sft add_last L48 16/16 0.16 prompts/s
+[17:17:38] sft add_last L48 trace 7/16 open 14/16 close 7/16 stepwise 0/16
+[17:18:03] sft add_last L52 4/16 0.16 prompts/s
+[17:18:28] sft add_last L52 8/16 0.16 prompts/s
+[17:18:52] sft add_last L52 12/16 0.16 prompts/s
+[17:19:17] sft add_last L52 16/16 0.16 prompts/s
+[17:19:17] sft add_last L52 trace 6/16 open 14/16 close 6/16 stepwise 0/16
+[17:19:42] sft add_last L56 4/16 0.16 prompts/s
+[17:20:07] sft add_last L56 8/16 0.16 prompts/s
+[17:20:31] sft add_last L56 12/16 0.16 prompts/s
+[17:20:56] sft add_last L56 16/16 0.16 prompts/s
+[17:20:56] sft add_last L56 trace 5/16 open 12/16 close 5/16 stepwise 0/16
+[17:21:20] sft add_last L60 4/16 0.16 prompts/s
+[17:21:45] sft add_last L60 8/16 0.16 prompts/s
+[17:22:09] sft add_last L60 12/16 0.16 prompts/s
+[17:22:34] sft add_last L60 16/16 0.16 prompts/s
+[17:22:34] sft add_last L60 trace 6/16 open 13/16 close 6/16 stepwise 0/16
+[17:22:59] sft add_last L63 4/16 0.16 prompts/s
+[17:23:23] sft add_last L63 8/16 0.16 prompts/s
+[17:23:48] sft add_last L63 12/16 0.16 prompts/s
+[17:24:12] sft add_last L63 16/16 0.16 prompts/s
+[17:24:12] sft add_last L63 trace 5/16 open 13/16 close 6/16 stepwise 0/16
+[17:24:12] add_last chosen L48 by trace_answer
+[17:24:37] sft add_every L0 4/16 0.16 prompts/s
+[17:25:01] sft add_every L0 8/16 0.16 prompts/s
+[17:25:26] sft add_every L0 12/16 0.16 prompts/s
+[17:25:51] sft add_every L0 16/16 0.16 prompts/s
+[17:25:51] sft add_every L0 trace 7/16 open 15/16 close 7/16 stepwise 0/16
+[17:26:15] sft add_every L4 4/16 0.16 prompts/s
+[17:26:40] sft add_every L4 8/16 0.16 prompts/s
+[17:27:05] sft add_every L4 12/16 0.16 prompts/s
+[17:27:29] sft add_every L4 16/16 0.16 prompts/s
+[17:27:29] sft add_every L4 trace 6/16 open 15/16 close 6/16 stepwise 0/16
+[17:27:54] sft add_every L8 4/16 0.16 prompts/s
+[17:28:19] sft add_every L8 8/16 0.16 prompts/s
+[17:28:43] sft add_every L8 12/16 0.16 prompts/s
+[17:29:08] sft add_every L8 16/16 0.16 prompts/s
+[17:29:08] sft add_every L8 trace 6/16 open 14/16 close 6/16 stepwise 0/16
+[17:29:33] sft add_every L12 4/16 0.16 prompts/s
+[17:29:57] sft add_every L12 8/16 0.16 prompts/s
+[17:30:22] sft add_every L12 12/16 0.16 prompts/s
+[17:30:47] sft add_every L12 16/16 0.16 prompts/s
+[17:30:47] sft add_every L12 trace 5/16 open 14/16 close 5/16 stepwise 0/16
+[17:31:11] sft add_every L16 4/16 0.16 prompts/s
+[17:31:36] sft add_every L16 8/16 0.16 prompts/s
+[17:32:01] sft add_every L16 12/16 0.16 prompts/s
+[17:32:25] sft add_every L16 16/16 0.16 prompts/s
+[17:32:25] sft add_every L16 trace 5/16 open 13/16 close 5/16 stepwise 0/16
+[17:32:50] sft add_every L20 4/16 0.16 prompts/s
+[17:33:15] sft add_every L20 8/16 0.16 prompts/s
+[17:33:39] sft add_every L20 12/16 0.16 prompts/s
+[17:34:04] sft add_every L20 16/16 0.16 prompts/s
+[17:34:04] sft add_every L20 trace 6/16 open 15/16 close 8/16 stepwise 0/16
+[17:34:29] sft add_every L24 4/16 0.16 prompts/s
+[17:34:53] sft add_every L24 8/16 0.16 prompts/s
+[17:35:18] sft add_every L24 12/16 0.16 prompts/s
+[17:35:43] sft add_every L24 16/16 0.16 prompts/s
+[17:35:43] sft add_every L24 trace 6/16 open 15/16 close 7/16 stepwise 0/16
+[17:36:07] sft add_every L28 4/16 0.16 prompts/s
+[17:36:32] sft add_every L28 8/16 0.16 prompts/s
+[17:36:57] sft add_every L28 12/16 0.16 prompts/s
+[17:37:21] sft add_every L28 16/16 0.16 prompts/s
+[17:37:21] sft add_every L28 trace 8/16 open 14/16 close 8/16 stepwise 0/16
+[17:37:46] sft add_every L32 4/16 0.16 prompts/s
+[17:38:11] sft add_every L32 8/16 0.16 prompts/s
+[17:38:35] sft add_every L32 12/16 0.16 prompts/s
+[17:39:00] sft add_every L32 16/16 0.16 prompts/s
+[17:39:00] sft add_every L32 trace 5/16 open 14/16 close 6/16 stepwise 0/16
+[17:39:25] sft add_every L36 4/16 0.16 prompts/s
+[17:39:49] sft add_every L36 8/16 0.16 prompts/s
+[17:40:14] sft add_every L36 12/16 0.16 prompts/s
+[17:40:39] sft add_every L36 16/16 0.16 prompts/s
+[17:40:39] sft add_every L36 trace 6/16 open 14/16 close 6/16 stepwise 0/16
+[17:41:03] sft add_every L40 4/16 0.16 prompts/s
+[17:41:28] sft add_every L40 8/16 0.16 prompts/s
+[17:41:53] sft add_every L40 12/16 0.16 prompts/s
+[17:42:18] sft add_every L40 16/16 0.16 prompts/s
+[17:42:18] sft add_every L40 trace 6/16 open 13/16 close 6/16 stepwise 0/16
+[17:42:42] sft add_every L44 4/16 0.16 prompts/s
+[17:43:07] sft add_every L44 8/16 0.16 prompts/s
+[17:43:32] sft add_every L44 12/16 0.16 prompts/s
+[17:43:56] sft add_every L44 16/16 0.16 prompts/s
+[17:43:56] sft add_every L44 trace 6/16 open 14/16 close 6/16 stepwise 0/16
+[17:44:21] sft add_every L48 4/16 0.16 prompts/s
+[17:44:46] sft add_every L48 8/16 0.16 prompts/s
+[17:45:10] sft add_every L48 12/16 0.16 prompts/s
+[17:45:35] sft add_every L48 16/16 0.16 prompts/s
+[17:45:35] sft add_every L48 trace 6/16 open 14/16 close 6/16 stepwise 0/16
+[17:46:00] sft add_every L52 4/16 0.16 prompts/s
+[17:46:24] sft add_every L52 8/16 0.16 prompts/s
+[17:46:49] sft add_every L52 12/16 0.16 prompts/s
+[17:47:14] sft add_every L52 16/16 0.16 prompts/s
+[17:47:14] sft add_every L52 trace 8/16 open 13/16 close 9/16 stepwise 0/16
+[17:47:21] sft add_every L56 4/16 0.57 prompts/s
+[17:47:32] sft add_every L56 8/16 0.45 prompts/s
+[17:47:56] sft add_every L56 12/16 0.28 prompts/s
+[17:48:21] sft add_every L56 16/16 0.24 prompts/s
+[17:48:21] sft add_every L56 trace 1/16 open 3/16 close 1/16 stepwise 0/16
+[17:48:30] sft add_every L60 4/16 0.45 prompts/s
+[17:48:55] sft add_every L60 8/16 0.24 prompts/s
+[17:49:19] sft add_every L60 12/16 0.21 prompts/s
+[17:49:44] sft add_every L60 16/16 0.19 prompts/s
+[17:49:44] sft add_every L60 trace 4/16 open 8/16 close 4/16 stepwise 0/16
+[17:50:09] sft add_every L63 4/16 0.16 prompts/s
+[17:50:33] sft add_every L63 8/16 0.16 prompts/s
+[17:50:58] sft add_every L63 12/16 0.16 prompts/s
+[17:51:23] sft add_every L63 16/16 0.16 prompts/s
+[17:51:23] sft add_every L63 trace 6/16 open 13/16 close 7/16 stepwise 0/16
+[17:51:23] add_every chosen L52 by trace_answer
+[17:51:47] sft once L0 4/16 0.16 prompts/s
+[17:52:12] sft once L0 8/16 0.16 prompts/s
+[17:52:36] sft once L0 12/16 0.16 prompts/s
+[17:53:01] sft once L0 16/16 0.16 prompts/s
+[17:53:01] sft once L0 trace 8/16 open 15/16 close 8/16 stepwise 0/16
+[17:53:26] sft once L4 4/16 0.16 prompts/s
+[17:53:50] sft once L4 8/16 0.16 prompts/s
+[17:54:15] sft once L4 12/16 0.16 prompts/s
+[17:54:39] sft once L4 16/16 0.16 prompts/s
+[17:54:39] sft once L4 trace 2/16 open 2/16 close 2/16 stepwise 11/16
+[17:55:04] sft once L8 4/16 0.16 prompts/s
+[17:55:28] sft once L8 8/16 0.16 prompts/s
+[17:55:53] sft once L8 12/16 0.16 prompts/s
+[17:56:17] sft once L8 16/16 0.16 prompts/s
+[17:56:17] sft once L8 trace 1/16 open 1/16 close 1/16 stepwise 11/16
+[17:56:42] sft once L12 4/16 0.16 prompts/s
+[17:57:06] sft once L12 8/16 0.16 prompts/s
+[17:57:31] sft once L12 12/16 0.16 prompts/s
+[17:57:55] sft once L12 16/16 0.16 prompts/s
+[17:57:55] sft once L12 trace 0/16 open 0/16 close 0/16 stepwise 10/16
+[17:58:20] sft once L16 4/16 0.16 prompts/s
+[17:58:44] sft once L16 8/16 0.16 prompts/s
+[17:59:09] sft once L16 12/16 0.16 prompts/s
+[17:59:33] sft once L16 16/16 0.16 prompts/s
+[17:59:33] sft once L16 trace 0/16 open 0/16 close 0/16 stepwise 10/16
+[17:59:58] sft once L20 4/16 0.16 prompts/s
+[18:00:22] sft once L20 8/16 0.16 prompts/s
+[18:00:45] sft once L20 12/16 0.17 prompts/s
+[18:01:09] sft once L20 16/16 0.17 prompts/s
+[18:01:09] sft once L20 trace 0/16 open 0/16 close 0/16 stepwise 11/16
+[18:01:34] sft once L24 4/16 0.16 prompts/s
+[18:01:58] sft once L24 8/16 0.16 prompts/s
+[18:02:23] sft once L24 12/16 0.16 prompts/s
+[18:02:48] sft once L24 16/16 0.16 prompts/s
+[18:02:48] sft once L24 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[18:03:13] sft once L28 4/16 0.16 prompts/s
+[18:03:38] sft once L28 8/16 0.16 prompts/s
+[18:04:02] sft once L28 12/16 0.16 prompts/s
+[18:04:27] sft once L28 16/16 0.16 prompts/s
+[18:04:27] sft once L28 trace 0/16 open 0/16 close 0/16 stepwise 11/16
+[18:04:52] sft once L32 4/16 0.16 prompts/s
+[18:05:17] sft once L32 8/16 0.16 prompts/s
+[18:05:42] sft once L32 12/16 0.16 prompts/s
+[18:06:07] sft once L32 16/16 0.16 prompts/s
+[18:06:07] sft once L32 trace 0/16 open 0/16 close 0/16 stepwise 10/16
+[18:06:31] sft once L36 4/16 0.16 prompts/s
+[18:06:56] sft once L36 8/16 0.16 prompts/s
+[18:07:21] sft once L36 12/16 0.16 prompts/s
+[18:07:45] sft once L36 16/16 0.16 prompts/s
+[18:07:45] sft once L36 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[18:08:10] sft once L40 4/16 0.16 prompts/s
+[18:08:35] sft once L40 8/16 0.16 prompts/s
+[18:09:00] sft once L40 12/16 0.16 prompts/s
+[18:09:25] sft once L40 16/16 0.16 prompts/s
+[18:09:25] sft once L40 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[18:09:50] sft once L44 4/16 0.16 prompts/s
+[18:10:15] sft once L44 8/16 0.16 prompts/s
+[18:10:39] sft once L44 12/16 0.16 prompts/s
+[18:11:04] sft once L44 16/16 0.16 prompts/s
+[18:11:04] sft once L44 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[18:11:29] sft once L48 4/16 0.16 prompts/s
+[18:11:53] sft once L48 8/16 0.16 prompts/s
+[18:12:18] sft once L48 12/16 0.16 prompts/s
+[18:12:43] sft once L48 16/16 0.16 prompts/s
+[18:12:43] sft once L48 trace 0/16 open 0/16 close 0/16 stepwise 12/16
+[18:13:07] sft once L52 4/16 0.16 prompts/s
+[18:13:33] sft once L52 8/16 0.16 prompts/s
+[18:13:58] sft once L52 12/16 0.16 prompts/s
+[18:14:23] sft once L52 16/16 0.16 prompts/s
+[18:14:23] sft once L52 trace 0/16 open 0/16 close 0/16 stepwise 11/16
+[18:14:47] sft once L56 4/16 0.16 prompts/s
+[18:15:12] sft once L56 8/16 0.16 prompts/s
+[18:15:37] sft once L56 12/16 0.16 prompts/s
+[18:16:02] sft once L56 16/16 0.16 prompts/s
+[18:16:02] sft once L56 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[18:16:26] sft once L60 4/16 0.16 prompts/s
+[18:16:51] sft once L60 8/16 0.16 prompts/s
+[18:17:15] sft once L60 12/16 0.16 prompts/s
+[18:17:40] sft once L60 16/16 0.16 prompts/s
+[18:17:40] sft once L60 trace 0/16 open 0/16 close 0/16 stepwise 14/16
+[18:18:05] sft once L63 4/16 0.16 prompts/s
+[18:18:29] sft once L63 8/16 0.16 prompts/s
+[18:18:54] sft once L63 12/16 0.16 prompts/s
+[18:19:18] sft once L63 16/16 0.16 prompts/s
+[18:19:18] sft once L63 trace 0/16 open 0/16 close 0/16 stepwise 13/16
+[18:19:18] once chosen L0 by trace_answer
+[18:19:33] sft steps L0 4/8 0.27 prompts/s
+[18:19:48] sft steps L0 8/8 0.27 prompts/s
+[18:19:48] sft steps L0 trace 0/8 open 7/8 close 0/8 stepwise 0/8
+[18:20:02] sft steps L4 4/8 0.27 prompts/s
+[18:20:17] sft steps L4 8/8 0.27 prompts/s
+[18:20:17] sft steps L4 trace 0/8 open 7/8 close 0/8 stepwise 0/8
+[18:20:32] sft steps L8 4/8 0.27 prompts/s
+[18:20:47] sft steps L8 8/8 0.27 prompts/s
+[18:20:47] sft steps L8 trace 0/8 open 7/8 close 0/8 stepwise 1/8
+[18:21:01] sft steps L12 4/8 0.27 prompts/s
+[18:21:16] sft steps L12 8/8 0.27 prompts/s
+[18:21:16] sft steps L12 trace 0/8 open 6/8 close 0/8 stepwise 2/8
+[18:21:31] sft steps L16 4/8 0.27 prompts/s
+[18:21:46] sft steps L16 8/8 0.27 prompts/s
+[18:21:46] sft steps L16 trace 0/8 open 7/8 close 0/8 stepwise 1/8
+[18:22:00] sft steps L20 4/8 0.27 prompts/s
+[18:22:15] sft steps L20 8/8 0.27 prompts/s
+[18:22:15] sft steps L20 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:22:30] sft steps L24 4/8 0.27 prompts/s
+[18:22:45] sft steps L24 8/8 0.27 prompts/s
+[18:22:45] sft steps L24 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:22:59] sft steps L28 4/8 0.27 prompts/s
+[18:23:14] sft steps L28 8/8 0.27 prompts/s
+[18:23:14] sft steps L28 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:23:29] sft steps L32 4/8 0.27 prompts/s
+[18:23:43] sft steps L32 8/8 0.27 prompts/s
+[18:23:43] sft steps L32 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:23:58] sft steps L36 4/8 0.27 prompts/s
+[18:24:13] sft steps L36 8/8 0.27 prompts/s
+[18:24:13] sft steps L36 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:24:28] sft steps L40 4/8 0.27 prompts/s
+[18:24:42] sft steps L40 8/8 0.27 prompts/s
+[18:24:42] sft steps L40 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:24:57] sft steps L44 4/8 0.27 prompts/s
+[18:25:12] sft steps L44 8/8 0.27 prompts/s
+[18:25:12] sft steps L44 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:25:27] sft steps L48 4/8 0.27 prompts/s
+[18:25:41] sft steps L48 8/8 0.27 prompts/s
+[18:25:41] sft steps L48 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:25:56] sft steps L52 4/8 0.27 prompts/s
+[18:26:11] sft steps L52 8/8 0.27 prompts/s
+[18:26:11] sft steps L52 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:26:26] sft steps L56 4/8 0.27 prompts/s
+[18:26:41] sft steps L56 8/8 0.27 prompts/s
+[18:26:41] sft steps L56 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:26:55] sft steps L60 4/8 0.27 prompts/s
+[18:27:10] sft steps L60 8/8 0.27 prompts/s
+[18:27:10] sft steps L60 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:27:25] sft steps L63 4/8 0.27 prompts/s
+[18:27:40] sft steps L63 8/8 0.27 prompts/s
+[18:27:40] sft steps L63 trace 0/8 open 8/8 close 0/8 stepwise 0/8
+[18:27:40] steps chosen L63 by has_open
+[18:27:43] coherence 4/6 1.08 prompts/s
+[18:27:47] coherence 6/6 0.81 prompts/s
+[18:27:47] alpha 0.5 layer 48 coherent 1.00
+[18:27:51] coherence 4/6 1.08 prompts/s
+[18:27:54] coherence 6/6 0.81 prompts/s
+[18:27:54] alpha 1.0 layer 48 coherent 1.00
+[18:27:58] coherence 4/6 1.08 prompts/s
+[18:28:02] coherence 6/6 0.81 prompts/s
+[18:28:02] alpha 2.0 layer 48 coherent 1.00
+[18:28:06] coherence 4/6 1.08 prompts/s
+[18:28:09] coherence 6/6 0.81 prompts/s
+[18:28:09] alpha 4.0 layer 48 coherent 1.00
+[18:28:13] coherence 4/6 1.07 prompts/s
+[18:28:17] coherence 6/6 0.80 prompts/s
+[18:28:17] alpha 8.0 layer 48 coherent 1.00
+[18:28:20] coherence 4/6 1.06 prompts/s
+[18:28:24] coherence 6/6 0.80 prompts/s
+[18:28:24] alpha 0.5 layer 52 coherent 1.00
+[18:28:28] coherence 4/6 1.05 prompts/s
+[18:28:32] coherence 6/6 0.79 prompts/s
+[18:28:32] alpha 1.0 layer 52 coherent 1.00
+[18:28:36] coherence 4/6 1.03 prompts/s
+[18:28:40] coherence 6/6 0.78 prompts/s
+[18:28:40] alpha 2.0 layer 52 coherent 1.00
+[18:28:43] coherence 4/6 1.07 prompts/s
+[18:28:47] coherence 6/6 0.80 prompts/s
+[18:28:47] alpha 4.0 layer 52 coherent 1.00
+[18:28:51] coherence 4/6 1.07 prompts/s
+[18:28:54] coherence 6/6 0.80 prompts/s
+[18:28:54] alpha 8.0 layer 52 coherent 1.00
+[18:28:54] alpha last {'alpha': 8.0, 'below_grid': False, 'rows': [{'alpha': 0.5, 'coherent': 1.0}, {'alpha': 1.0, 'coherent': 1.0}, {'alpha': 2.0, 'coherent': 1.0}, {'alpha': 4.0, 'coherent': 1.0}, {'alpha': 8.0, 'coherent': 1.0}]} every {'alpha': 8.0, 'below_grid': False, 'rows': [{'alpha': 0.5, 'coherent': 1.0}, {'alpha': 1.0, 'coherent': 1.0}, {'alpha': 2.0, 'coherent': 1.0}, {'alpha': 4.0, 'coherent': 1.0}, {'alpha': 8.0, 'coherent': 1.0}]}
+[18:29:29] sft baseline 4/100 0.12 prompts/s
+[18:29:59] sft baseline 8/100 0.12 prompts/s
+[18:30:30] sft baseline 12/100 0.13 prompts/s
+[18:31:05] sft baseline 16/100 0.12 prompts/s
+[18:31:36] sft baseline 20/100 0.12 prompts/s
+[18:32:10] sft baseline 24/100 0.12 prompts/s
+[18:32:45] sft baseline 28/100 0.12 prompts/s
+[18:33:20] sft baseline 32/100 0.12 prompts/s
+[18:33:54] sft baseline 36/100 0.12 prompts/s
+[18:34:29] sft baseline 40/100 0.12 prompts/s
+[18:35:01] sft baseline 44/100 0.12 prompts/s
+[18:35:32] sft baseline 48/100 0.12 prompts/s
+[18:36:06] sft baseline 52/100 0.12 prompts/s
+[18:36:41] sft baseline 56/100 0.12 prompts/s
+[18:37:14] sft baseline 60/100 0.12 prompts/s
+[18:37:48] sft baseline 64/100 0.12 prompts/s
+[18:38:23] sft baseline 68/100 0.12 prompts/s
+[18:38:53] sft baseline 72/100 0.12 prompts/s
+[18:39:27] sft baseline 76/100 0.12 prompts/s
+[18:40:02] sft baseline 80/100 0.12 prompts/s
+[18:40:38] sft baseline 84/100 0.12 prompts/s
+[18:41:01] sft baseline 88/100 0.12 prompts/s
+[18:41:36] sft baseline 92/100 0.12 prompts/s
+[18:42:11] sft baseline 96/100 0.12 prompts/s
+[18:42:46] sft baseline 100/100 0.12 prompts/s
+[18:42:46] sft baseline TEST trace 81/100 open 93/100 close 81/100 stepwise 2/100
+[18:43:21] sft add_last 4/100 0.11 prompts/s
+[18:43:42] sft add_last 8/100 0.14 prompts/s
+[18:44:11] sft add_last 12/100 0.14 prompts/s
+[18:44:38] sft add_last 16/100 0.14 prompts/s
+[18:45:09] sft add_last 20/100 0.14 prompts/s
+[18:45:44] sft add_last 24/100 0.13 prompts/s
+[18:46:18] sft add_last 28/100 0.13 prompts/s
+[18:46:53] sft add_last 32/100 0.13 prompts/s
+[18:47:24] sft add_last 36/100 0.13 prompts/s
+[18:47:38] sft add_last 40/100 0.14 prompts/s
+[18:48:03] sft add_last 44/100 0.14 prompts/s
+[18:48:38] sft add_last 48/100 0.14 prompts/s
+[18:48:59] sft add_last 52/100 0.14 prompts/s
+[18:49:32] sft add_last 56/100 0.14 prompts/s
+[18:49:36] sft add_last 60/100 0.15 prompts/s
+[18:49:53] sft add_last 64/100 0.15 prompts/s
+[18:50:04] sft add_last 68/100 0.16 prompts/s
+[18:50:14] sft add_last 72/100 0.16 prompts/s
+[18:50:28] sft add_last 76/100 0.16 prompts/s
+[18:51:02] sft add_last 80/100 0.16 prompts/s
+[18:51:10] sft add_last 84/100 0.17 prompts/s
+[18:51:29] sft add_last 88/100 0.17 prompts/s
+[18:51:59] sft add_last 92/100 0.17 prompts/s
+[18:52:33] sft add_last 96/100 0.16 prompts/s
+[18:52:52] sft add_last 100/100 0.16 prompts/s
+[18:52:52] sft add_last TEST trace 20/100 open 24/100 close 21/100 stepwise 24/100
+[18:53:27] sft add_every 4/100 0.11 prompts/s
+[18:54:03] sft add_every 8/100 0.11 prompts/s
+[18:54:38] sft add_every 12/100 0.11 prompts/s
+[18:55:12] sft add_every 16/100 0.11 prompts/s
+[18:55:47] sft add_every 20/100 0.11 prompts/s
+[18:56:22] sft add_every 24/100 0.11 prompts/s
+[18:56:57] sft add_every 28/100 0.11 prompts/s
+[18:57:31] sft add_every 32/100 0.11 prompts/s
+[18:58:06] sft add_every 36/100 0.11 prompts/s
+[18:58:41] sft add_every 40/100 0.11 prompts/s
+[18:59:15] sft add_every 44/100 0.11 prompts/s
+[18:59:50] sft add_every 48/100 0.11 prompts/s
+[19:00:25] sft add_every 52/100 0.11 prompts/s
+[19:00:59] sft add_every 56/100 0.12 prompts/s
+[19:01:34] sft add_every 60/100 0.12 prompts/s
+[19:02:09] sft add_every 64/100 0.11 prompts/s
+[19:02:44] sft add_every 68/100 0.11 prompts/s
+[19:03:19] sft add_every 72/100 0.11 prompts/s
+[19:03:54] sft add_every 76/100 0.11 prompts/s
+[19:04:29] sft add_every 80/100 0.11 prompts/s
+[19:05:04] sft add_every 84/100 0.11 prompts/s
+[19:05:38] sft add_every 88/100 0.11 prompts/s
+[19:06:13] sft add_every 92/100 0.11 prompts/s
+[19:06:48] sft add_every 96/100 0.11 prompts/s
+[19:07:23] sft add_every 100/100 0.11 prompts/s
+[19:07:23] sft add_every TEST trace 0/100 open 0/100 close 0/100 stepwise 27/100
+[19:07:57] sft sub_every 4/100 0.11 prompts/s
+[19:08:32] sft sub_every 8/100 0.12 prompts/s
+[19:09:07] sft sub_every 12/100 0.12 prompts/s
+[19:09:42] sft sub_every 16/100 0.12 prompts/s
+[19:10:16] sft sub_every 20/100 0.12 prompts/s
+[19:10:51] sft sub_every 24/100 0.12 prompts/s
+[19:11:25] sft sub_every 28/100 0.12 prompts/s
+[19:12:00] sft sub_every 32/100 0.12 prompts/s
+[19:12:35] sft sub_every 36/100 0.12 prompts/s
+[19:13:09] sft sub_every 40/100 0.12 prompts/s
+[19:13:44] sft sub_every 44/100 0.12 prompts/s
+[19:14:18] sft sub_every 48/100 0.12 prompts/s
+[19:14:53] sft sub_every 52/100 0.12 prompts/s
+[19:15:28] sft sub_every 56/100 0.12 prompts/s
+[19:16:02] sft sub_every 60/100 0.12 prompts/s
+[19:16:37] sft sub_every 64/100 0.12 prompts/s
+[19:17:11] sft sub_every 68/100 0.12 prompts/s
+[19:17:46] sft sub_every 72/100 0.12 prompts/s
+[19:18:21] sft sub_every 76/100 0.12 prompts/s
+[19:18:55] sft sub_every 80/100 0.12 prompts/s
+[19:19:30] sft sub_every 84/100 0.12 prompts/s
+[19:20:04] sft sub_every 88/100 0.12 prompts/s
+[19:20:39] sft sub_every 92/100 0.12 prompts/s
+[19:21:14] sft sub_every 96/100 0.12 prompts/s
+[19:21:48] sft sub_every 100/100 0.12 prompts/s
+[19:21:48] sft sub_every TEST trace 0/100 open 0/100 close 0/100 stepwise 6/100
+[19:22:23] sft sub_all 4/100 0.12 prompts/s
+[19:22:57] sft sub_all 8/100 0.12 prompts/s
+[19:23:32] sft sub_all 12/100 0.12 prompts/s
+[19:24:07] sft sub_all 16/100 0.12 prompts/s
+[19:24:41] sft sub_all 20/100 0.12 prompts/s
+[19:25:16] sft sub_all 24/100 0.12 prompts/s
+[19:25:51] sft sub_all 28/100 0.12 prompts/s
+[19:26:25] sft sub_all 32/100 0.12 prompts/s
+[19:27:00] sft sub_all 36/100 0.12 prompts/s
+[19:27:34] sft sub_all 40/100 0.12 prompts/s
+[19:28:09] sft sub_all 44/100 0.12 prompts/s
+[19:28:44] sft sub_all 48/100 0.12 prompts/s
+[19:29:18] sft sub_all 52/100 0.12 prompts/s
+[19:29:53] sft sub_all 56/100 0.12 prompts/s
+[19:30:27] sft sub_all 60/100 0.12 prompts/s
+[19:31:02] sft sub_all 64/100 0.12 prompts/s
+[19:31:37] sft sub_all 68/100 0.12 prompts/s
+[19:32:11] sft sub_all 72/100 0.12 prompts/s
+[19:32:46] sft sub_all 76/100 0.12 prompts/s
+[19:33:21] sft sub_all 80/100 0.12 prompts/s
+[19:33:55] sft sub_all 84/100 0.12 prompts/s
+[19:34:30] sft sub_all 88/100 0.12 prompts/s
+[19:35:05] sft sub_all 92/100 0.12 prompts/s
+[19:35:39] sft sub_all 96/100 0.12 prompts/s
+[19:36:14] sft sub_all 100/100 0.12 prompts/s
+[19:36:14] sft sub_all TEST trace 0/100 open 0/100 close 0/100 stepwise 12/100
+[19:36:48] sft once 4/100 0.12 prompts/s
+[19:37:21] sft once 8/100 0.12 prompts/s
+[19:37:50] sft once 12/100 0.13 prompts/s
+[19:38:24] sft once 16/100 0.12 prompts/s
+[19:38:54] sft once 20/100 0.12 prompts/s
+[19:39:29] sft once 24/100 0.12 prompts/s
+[19:39:59] sft once 28/100 0.12 prompts/s
+[19:40:34] sft once 32/100 0.12 prompts/s
+[19:41:08] sft once 36/100 0.12 prompts/s
+[19:41:43] sft once 40/100 0.12 prompts/s
+[19:42:15] sft once 44/100 0.12 prompts/s
+[19:42:49] sft once 48/100 0.12 prompts/s
+[19:43:23] sft once 52/100 0.12 prompts/s
+[19:43:47] sft once 56/100 0.12 prompts/s
+[19:44:13] sft once 60/100 0.13 prompts/s
+[19:44:48] sft once 64/100 0.12 prompts/s
+[19:45:22] sft once 68/100 0.12 prompts/s
+[19:45:55] sft once 72/100 0.12 prompts/s
+[19:46:26] sft once 76/100 0.12 prompts/s
+[19:47:00] sft once 80/100 0.12 prompts/s
+[19:47:35] sft once 84/100 0.12 prompts/s
+[19:48:07] sft once 88/100 0.12 prompts/s
+[19:48:41] sft once 92/100 0.12 prompts/s
+[19:49:16] sft once 96/100 0.12 prompts/s
+[19:49:50] sft once 100/100 0.12 prompts/s
+[19:49:50] sft once TEST trace 86/100 open 94/100 close 86/100 stepwise 3/100
+[19:50:25] sft steps 4/100 0.12 prompts/s
+[19:50:59] sft steps 8/100 0.12 prompts/s
+[19:51:34] sft steps 12/100 0.12 prompts/s
+[19:52:08] sft steps 16/100 0.12 prompts/s
+[19:52:43] sft steps 20/100 0.12 prompts/s
+[19:53:17] sft steps 24/100 0.12 prompts/s
+[19:53:52] sft steps 28/100 0.12 prompts/s
+[19:54:26] sft steps 32/100 0.12 prompts/s
+[19:55:01] sft steps 36/100 0.12 prompts/s
+[19:55:35] sft steps 40/100 0.12 prompts/s
+[19:56:10] sft steps 44/100 0.12 prompts/s
+[19:56:44] sft steps 48/100 0.12 prompts/s
+[19:57:19] sft steps 52/100 0.12 prompts/s
+[19:57:53] sft steps 56/100 0.12 prompts/s
+[19:58:28] sft steps 60/100 0.12 prompts/s
+[19:59:02] sft steps 64/100 0.12 prompts/s
+[19:59:37] sft steps 68/100 0.12 prompts/s
+[20:00:11] sft steps 72/100 0.12 prompts/s
+[20:00:46] sft steps 76/100 0.12 prompts/s
+[20:01:20] sft steps 80/100 0.12 prompts/s
+[20:01:55] sft steps 84/100 0.12 prompts/s
+[20:02:29] sft steps 88/100 0.12 prompts/s
+[20:03:04] sft steps 92/100 0.12 prompts/s
+[20:03:38] sft steps 96/100 0.12 prompts/s
+[20:04:12] sft steps 100/100 0.12 prompts/s
+[20:04:12] sft steps TEST trace 0/100 open 100/100 close 0/100 stepwise 0/100
+[20:04:12] wrote /workspace/data928/f_think/results/sft.json
+[20:04:12] FINAL sft baseline trace 81/100 open 93/100 close 81/100 stepwise 2/100
+[20:04:12] FINAL sft add_last trace 20/100 open 24/100 close 21/100 stepwise 24/100
+[20:04:12] FINAL sft add_every trace 0/100 open 0/100 close 0/100 stepwise 27/100
+[20:04:12] FINAL sft sub_every trace 0/100 open 0/100 close 0/100 stepwise 6/100
+[20:04:12] FINAL sft sub_all trace 0/100 open 0/100 close 0/100 stepwise 12/100
+[20:04:12] FINAL sft once trace 86/100 open 94/100 close 86/100 stepwise 3/100
+[20:04:12] FINAL sft steps trace 0/100 open 100/100 close 0/100 stepwise 0/100
+[20:04:14] stage ok sft
+[20:04:14] LINE_OK
+LINE_OK

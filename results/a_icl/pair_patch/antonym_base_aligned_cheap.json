@@ -1,0 +1,93 @@
+{
+  "task": "antonym",
+  "tag": "base",
+  "model": "allenai/Olmo-3-1125-32B",
+  "cheap": true,
+  "position_mode": "aligned",
+  "prior_best_layer": 19,
+  "n_dev": 99,
+  "n_test": 400,
+  "zero_shot_test": {
+    "decode_accuracy": 0.02,
+    "token_accuracy": 0.02,
+    "mean_gold_logit": 7.070752143859863,
+    "mean_rr": 0.04397323727607727,
+    "mean_rank": 1383.887451171875,
+    "n": 400,
+    "examples": [
+      {
+        "gold": "tip",
+        "pred": "java"
+      },
+      {
+        "gold": "automatic",
+        "pred": "java"
+      },
+      {
+        "gold": "permanent",
+        "pred": "java"
+      },
+      {
+        "gold": "busy",
+        "pred": "java"
+      },
+      {
+        "gold": "provide",
+        "pred": "java"
+      },
+      {
+        "gold": "sky",
+        "pred": "the"
+      }
+    ]
+  },
+  "five_shot_test": {
+    "decode_accuracy": 0.7425,
+    "token_accuracy": 0.7425,
+    "mean_gold_logit": 7.658876895904541,
+    "mean_rr": 0.8286617398262024,
+    "mean_rank": 3.8399999141693115,
+    "n": 400,
+    "examples": [
+      {
+        "gold": "tip",
+        "pred": "branch"
+      },
+      {
+        "gold": "automatic",
+        "pred": "automatic"
+      },
+      {
+        "gold": "permanent",
+        "pred": "permanent"
+      },
+      {
+        "gold": "busy",
+        "pred": "busy"
+      },
+      {
+        "gold": "provide",
+        "pred": "provide"
+      },
+      {
+        "gold": "sky",
+        "pred": "clean"
+      }
+    ]
+  },
+  "per_example_replace": {
+    "layer": 19,
+    "test_decode_accuracy": 0.6974999904632568,
+    "test_dlogit": 4.371474742889404,
+    "dev_dlogit": 4.775548458099365
+  },
+  "hendel_mean_at_prior": {
+    "vector": "/workspace/data/a_icl/results/antonym_task_vector.pt",
+    "layer": 19,
+    "test_decode_accuracy": 0.6725000143051147,
+    "test_dlogit": -0.5834265351295471,
+    "dev_decode_accuracy": 0.6767676472663879
+  },
+  "seconds": 21.5,
+  "note": "legacy matches the Sep 23-26 extractor (run_base_abc, no position_ids). aligned matches an unpadded forward. Do not compare a legacy vector scored under aligned to the Sep 23 accuracies."
+}

@@ -1,0 +1,4593 @@
+{
+  "task": "present-past",
+  "tag": "base",
+  "model": "allenai/Olmo-3-1125-32B",
+  "protocol": "Bigoulaeva et al. 2026 code: one instruction sentence, last-token residual, replaced into the bare query at the first token (paper heatmap) and the last token. Search window is prior best 24 ±5. Dev ranks every single and pair. Test keeps all singles and the top 10 pairs by dev reciprocal-rank lift.",
+  "instruction": "Given a present-tense verb, state its past-tense form.",
+  "paraphrases": [
+    "Given a present-tense verb, state its past-tense form.",
+    "Write the past tense of the given verb.",
+    "What is the simple past of the following verb?",
+    "Change the verb from present tense to past tense."
+  ],
+  "mismatch": "Given a word, repeat the word.",
+  "prior_best_layer": 24,
+  "window": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "edge": true,
+  "best_dev_single": [
+    19,
+    19
+  ],
+  "best_dev_pair": [
+    19,
+    20
+  ],
+  "n_dev": 40,
+  "n_test": 191,
+  "unpatched_test": {
+    "decode_accuracy": 0.0,
+    "ci95": [
+      0.0,
+      0.019716528708448297
+    ],
+    "n": 191,
+    "n_correct": 0,
+    "mean_gold_logit": 4.4438347816467285,
+    "mean_rr": 0.0006384409498423338,
+    "examples": [
+      {
+        "gold": "prepared",
+        "pred": "for"
+      },
+      {
+        "gold": "related",
+        "pred": "to"
+      },
+      {
+        "gold": "managed",
+        "pred": "your"
+      },
+      {
+        "gold": "doubled",
+        "pred": "factorial"
+      },
+      {
+        "gold": "began",
+        "pred": "ning"
+      },
+      {
+        "gold": "left",
+        "pred": "the"
+      }
+    ]
+  },
+  "dev_grid_first_token": [
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.968175888061523,
+      "mean_drr": -4.8140813305508345e-05,
+      "se_dlogit": 0.9626287221908569,
+      "se_drr": 0.00010149933950742707
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.757238388061523,
+      "mean_drr": -9.022341691888869e-05,
+      "se_dlogit": 1.0685243606567383,
+      "se_drr": 9.47233202168718e-05
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.248644828796387,
+      "mean_drr": -0.0001222207210958004,
+      "se_dlogit": 1.0979477167129517,
+      "se_drr": 8.463556878268719e-05
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.346301078796387,
+      "mean_drr": -0.00011716248991433531,
+      "se_dlogit": 1.1049655675888062,
+      "se_drr": 8.851135498844087e-05
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.45880126953125,
+      "mean_drr": -0.00011658850417006761,
+      "se_dlogit": 1.1104819774627686,
+      "se_drr": 9.43496561376378e-05
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.359582901000977,
+      "mean_drr": -0.00012427907495293766,
+      "se_dlogit": 1.0564683675765991,
+      "se_drr": 9.66893567238003e-05
+    },
+    {
+      "layers": [
+        25,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.067395210266113,
+      "mean_drr": -0.0001261192373931408,
+      "se_dlogit": 1.0276662111282349,
+      "se_drr": 9.851542563410476e-05
+    },
+    {
+      "layers": [
+        26,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.323644638061523,
+      "mean_drr": -0.00010532278975006193,
+      "se_dlogit": 0.9818625450134277,
+      "se_drr": 0.00010389946692157537
+    },
+    {
+      "layers": [
+        27,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.502551078796387,
+      "mean_drr": -0.00011013979383278638,
+      "se_dlogit": 0.9228503704071045,
+      "se_drr": 0.00010197066148975864
+    },
+    {
+      "layers": [
+        28,
+        28
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.502551078796387,
+      "mean_drr": -0.0001032087457133457,
+      "se_dlogit": 0.9295806884765625,
+      "se_drr": 0.00010374243720434606
+    },
+    {
+      "layers": [
+        29,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.600988388061523,
+      "mean_drr": -8.138509292621166e-05,
+      "se_dlogit": 0.9378959536552429,
+      "se_drr": 0.00011216213897569105
+    },
+    {
+      "layers": [
+        19,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.707239151000977,
+      "mean_drr": -6.72832247801125e-05,
+      "se_dlogit": 1.0851032733917236,
+      "se_drr": 0.00010756031406344846
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.183801651000977,
+      "mean_drr": -8.521760173607618e-05,
+      "se_dlogit": 1.1194385290145874,
+      "se_drr": 0.00010500308417249471
+    },
+    {
+      "layers": [
+        19,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.266613960266113,
+      "mean_drr": -7.355141860898584e-05,
+      "se_dlogit": 1.1312521696090698,
+      "se_drr": 0.00011347596591804177
+    },
+    {
+      "layers": [
+        19,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.38067626953125,
+      "mean_drr": -7.023006037343293e-05,
+      "se_dlogit": 1.136223554611206,
+      "se_drr": 0.000120411510579288
+    },
+    {
+      "layers": [
+        19,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.320520401000977,
+      "mean_drr": -8.620895096100867e-05,
+      "se_dlogit": 1.0693391561508179,
+      "se_drr": 0.00011580674618016928
+    },
+    {
+      "layers": [
+        19,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.007238388061523,
+      "mean_drr": -8.792839071247727e-05,
+      "se_dlogit": 1.0473382472991943,
+      "se_drr": 0.00011941935372306034
+    },
+    {
+      "layers": [
+        19,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.29473876953125,
+      "mean_drr": -9.172825230052695e-05,
+      "se_dlogit": 0.9919187426567078,
+      "se_drr": 0.0001088392164092511
+    },
+    {
+      "layers": [
+        19,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.467394828796387,
+      "mean_drr": -0.00010601731628412381,
+      "se_dlogit": 0.9343366026878357,
+      "se_drr": 0.00010261111310683191
+    },
+    {
+      "layers": [
+        19,
+        28
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.453332901000977,
+      "mean_drr": -0.0001003136858344078,
+      "se_dlogit": 0.9454230070114136,
+      "se_drr": 0.00010492437286302447
+    },
+    {
+      "layers": [
+        19,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.554895401000977,
+      "mean_drr": -9.785035945242271e-05,
+      "se_dlogit": 0.9527773857116699,
+      "se_drr": 0.00010732191731221974
+    },
+    {
+      "layers": [
+        20,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.229113578796387,
+      "mean_drr": -0.00010722572915256023,
+      "se_dlogit": 1.1042269468307495,
+      "se_drr": 9.248810238204896e-05
+    },
+    {
+      "layers": [
+        20,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.32208251953125,
+      "mean_drr": -9.982650954043493e-05,
+      "se_dlogit": 1.1129896640777588,
+      "se_drr": 9.809092443902045e-05
+    },
+    {
+      "layers": [
+        20,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.425207138061523,
+      "mean_drr": -9.4359609647654e-05,
+      "se_dlogit": 1.1216049194335938,
+      "se_drr": 0.00010611404286464676
+    },
+    {
+      "layers": [
+        20,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.36895751953125,
+      "mean_drr": -0.00010728160850703716,
+      "se_dlogit": 1.0536717176437378,
+      "se_drr": 0.00010298980487277731
+    },
+    {
+      "layers": [
+        20,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.05645751953125,
+      "mean_drr": -0.00011200840526726097,
+      "se_dlogit": 1.0315202474594116,
+      "se_drr": 0.00010343055328121409
+    },
+    {
+      "layers": [
+        20,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.338488578796387,
+      "mean_drr": -0.00010957050835713744,
+      "se_dlogit": 0.9778482913970947,
+      "se_drr": 9.707260323921219e-05
+    },
+    {
+      "layers": [
+        20,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.514269828796387,
+      "mean_drr": -0.00012847738980781287,
+      "se_dlogit": 0.9194023609161377,
+      "se_drr": 8.86608031578362e-05
+    },
+    {
+      "layers": [
+        20,
+        28
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.502551078796387,
+      "mean_drr": -0.00012162492930656299,
+      "se_dlogit": 0.9297069311141968,
+      "se_drr": 9.153183054877445e-05
+    },
+    {
+      "layers": [
+        20,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.598645210266113,
+      "mean_drr": -0.00012228610285092145,
+      "se_dlogit": 0.9387579560279846,
+      "se_drr": 9.101457544602454e-05
+    },
+    {
+      "layers": [
+        21,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.34161376953125,
+      "mean_drr": -0.00012100742605980486,
+      "se_dlogit": 1.1067503690719604,
+      "se_drr": 8.570145291741937e-05
+    },
+    {
+      "layers": [
+        21,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.44317626953125,
+      "mean_drr": -0.00011574129166547209,
+      "se_dlogit": 1.115850567817688,
+      "se_drr": 9.361009142594412e-05
+    },
+    {
+      "layers": [
+        21,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.379895210266113,
+      "mean_drr": -0.0001256591931451112,
+      "se_dlogit": 1.0503020286560059,
+      "se_drr": 9.221595973940566e-05
+    },
+    {
+      "layers": [
+        21,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.072863578796387,
+      "mean_drr": -0.0001294483954552561,
+      "se_dlogit": 1.0263080596923828,
+      "se_drr": 9.345539001515135e-05
+    },
+    {
+      "layers": [
+        21,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.347864151000977,
+      "mean_drr": -0.00012405872985254973,
+      "se_dlogit": 0.974885106086731,
+      "se_drr": 8.833924948703498e-05
+    },
+    {
+      "layers": [
+        21,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.527551651000977,
+      "mean_drr": -0.000139033145387657,
+      "se_dlogit": 0.9151927828788757,
+      "se_drr": 8.297564636450261e-05
+    },
+    {
+      "layers": [
+        21,
+        28
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.515050888061523,
+      "mean_drr": -0.00013445074728224427,
+      "se_dlogit": 0.9257737398147583,
+      "se_drr": 8.398717909585685e-05
+    },
+    {
+      "layers": [
+        21,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.61895751953125,
+      "mean_drr": -0.00013545496040023863,
+      "se_dlogit": 0.9323883056640625,
+      "se_drr": 8.34624661365524e-05
+    },
+    {
+      "layers": [
+        22,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.44317626953125,
+      "mean_drr": -0.00011716385051840916,
+      "se_dlogit": 1.1154221296310425,
+      "se_drr": 9.231643343809992e-05
+    },
+    {
+      "layers": [
+        22,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.382238388061523,
+      "mean_drr": -0.0001237712858710438,
+      "se_dlogit": 1.0491304397583008,
+      "se_drr": 9.359641990158707e-05
+    },
+    {
+      "layers": [
+        22,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.073644638061523,
+      "mean_drr": -0.00012584410433191806,
+      "se_dlogit": 1.0254178047180176,
+      "se_drr": 9.55679570324719e-05
+    },
+    {
+      "layers": [
+        22,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.342394828796387,
+      "mean_drr": -0.00011723376519512385,
+      "se_dlogit": 0.976031482219696,
+      "se_drr": 9.274567855754867e-05
+    },
+    {
+      "layers": [
+        22,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.52520751953125,
+      "mean_drr": -0.0001318806316703558,
+      "se_dlogit": 0.9154213070869446,
+      "se_drr": 8.675669960211962e-05
+    },
+    {
+      "layers": [
+        22,
+        28
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.516613960266113,
+      "mean_drr": -0.00012893887469545007,
+      "se_dlogit": 0.9247856736183167,
+      "se_drr": 8.691197581356391e-05
+    },
+    {
+      "layers": [
+        22,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.619738578796387,
+      "mean_drr": -0.00013079428754281253,
+      "se_dlogit": 0.931657075881958,
+      "se_drr": 8.610453369328752e-05
+    },
+    {
+      "layers": [
+        23,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.393176078796387,
+      "mean_drr": -0.0001226277818204835,
+      "se_dlogit": 1.0457587242126465,
+      "se_drr": 9.744677663547918e-05
+    },
+    {
+      "layers": [
+        23,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.077550888061523,
+      "mean_drr": -0.00012100038293283433,
+      "se_dlogit": 1.024348258972168,
+      "se_drr": 0.00010083202505484223
+    },
+    {
+      "layers": [
+        23,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.350988388061523,
+      "mean_drr": -0.00010881809430429712,
+      "se_dlogit": 0.97353196144104,
+      "se_drr": 0.00010058120096800849
+    },
+    {
+      "layers": [
+        23,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.532238960266113,
+      "mean_drr": -0.00012375778169371188,
+      "se_dlogit": 0.9134422540664673,
+      "se_drr": 9.314277122030035e-05
+    },
+    {
+      "layers": [
+        23,
+        28
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.522863388061523,
+      "mean_drr": -0.0001178649254143238,
+      "se_dlogit": 0.9231056571006775,
+      "se_drr": 9.59864046308212e-05
+    },
+    {
+      "layers": [
+        23,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.620519638061523,
+      "mean_drr": -0.00011640884622465819,
+      "se_dlogit": 0.9317028522491455,
+      "se_drr": 9.704699914436787e-05
+    },
+    {
+      "layers": [
+        24,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.04083251953125,
+      "mean_drr": -0.0001238257682416588,
+      "se_dlogit": 1.035838007926941,
+      "se_drr": 9.909544314723462e-05
+    },
+    {
+      "layers": [
+        24,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.31036376953125,
+      "mean_drr": -0.00011081190314143896,
+      "se_dlogit": 0.9861738681793213,
+      "se_drr": 9.974294516723603e-05
+    },
+    {
+      "layers": [
+        24,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.496301651000977,
+      "mean_drr": -0.00012195770250400528,
+      "se_dlogit": 0.9246630072593689,
+      "se_drr": 9.53825656324625e-05
+    },
+    {
+      "layers": [
+        24,
+        28
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.493176460266113,
+      "mean_drr": -0.000120290438644588,
+      "se_dlogit": 0.9322602152824402,
+      "se_drr": 9.473077807342634e-05
+    },
+    {
+      "layers": [
+        24,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.589269638061523,
+      "mean_drr": -0.0001228237961186096,
+      "se_dlogit": 0.9412732720375061,
+      "se_drr": 9.283216786570847e-05
+    },
+    {
+      "layers": [
+        25,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.340051651000977,
+      "mean_drr": -0.0001134276608354412,
+      "se_dlogit": 0.9769810438156128,
+      "se_drr": 9.886957559501752e-05
+    },
+    {
+      "layers": [
+        25,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.52911376953125,
+      "mean_drr": -0.00012340760440565646,
+      "se_dlogit": 0.9147400259971619,
+      "se_drr": 9.476667764829472e-05
+    },
+    {
+      "layers": [
+        25,
+        28
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.519739151000977,
+      "mean_drr": -0.00012049537326674908,
+      "se_dlogit": 0.9243425726890564,
+      "se_drr": 9.52029149630107e-05
+    },
+    {
+      "layers": [
+        25,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.622082710266113,
+      "mean_drr": -0.00012607108510565013,
+      "se_dlogit": 0.9313246607780457,
+      "se_drr": 9.179683547699824e-05
+    },
+    {
+      "layers": [
+        26,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.516613960266113,
+      "mean_drr": -0.00011193494719918817,
+      "se_dlogit": 0.9182254076004028,
+      "se_drr": 0.00010282319999532774
+    },
+    {
+      "layers": [
+        26,
+        28
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.508801460266113,
+      "mean_drr": -0.00010307553748134524,
+      "se_dlogit": 0.9274505972862244,
+      "se_drr": 0.00010749197099357843
+    },
+    {
+      "layers": [
+        26,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.60333251953125,
+      "mean_drr": -0.0001092082675313577,
+      "se_dlogit": 0.9370096325874329,
+      "se_drr": 0.00010247291356790811
+    },
+    {
+      "layers": [
+        27,
+        28
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.494738578796387,
+      "mean_drr": -0.00010254704102408141,
+      "se_dlogit": 0.9319337010383606,
+      "se_drr": 0.00010434798605274409
+    },
+    {
+      "layers": [
+        27,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.589269638061523,
+      "mean_drr": -0.00010749905050033703,
+      "se_dlogit": 0.9413188695907593,
+      "se_drr": 0.00010102915985044092
+    },
+    {
+      "layers": [
+        28,
+        29
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -10.593175888061523,
+      "mean_drr": -0.00010577791545074433,
+      "se_dlogit": 0.9403077960014343,
+      "se_drr": 0.00010250617197016254
+    }
+  ],
+  "test_canonical_first": [
+    {
+      "layers": [
+        19,
+        23
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.782267570495605,
+      "se_dlogit": 0.613785445690155,
+      "mean_drr": 0.00042237649904564023,
+      "se_drr": 0.00022862844343762845,
+      "mean_rr": 0.0010608173906803131,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        24
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -10.811226844787598,
+      "se_dlogit": 0.5779784321784973,
+      "mean_drr": 0.0004156857612542808,
+      "se_drr": 0.00024201188352890313,
+      "mean_rr": 0.0010541267693042755,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -9.626099586486816,
+      "se_dlogit": 0.5254656672477722,
+      "mean_drr": 0.00040939493919722736,
+      "se_drr": 0.00021758809452876449,
+      "mean_rr": 0.0010478358017280698,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.712732315063477,
+      "se_dlogit": 0.6075951457023621,
+      "mean_drr": 0.00039420771645382047,
+      "se_drr": 0.0002357874036533758,
+      "mean_rr": 0.0010326486080884933,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.19244384765625,
+      "se_dlogit": 0.5870490074157715,
+      "mean_drr": 0.00039050279883667827,
+      "se_drr": 0.00022928800899535418,
+      "mean_rr": 0.0010289435740560293,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        25
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -10.590350151062012,
+      "se_dlogit": 0.567057192325592,
+      "mean_drr": 0.0003731550241354853,
+      "se_drr": 0.00022708850156050175,
+      "mean_rr": 0.0010115959448739886,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        26
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -10.047585487365723,
+      "se_dlogit": 0.540583610534668,
+      "mean_drr": 0.00036353935138322413,
+      "se_drr": 0.00023601981229148805,
+      "mean_rr": 0.0010019802721217275,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.658658027648926,
+      "se_dlogit": 0.6033604741096497,
+      "mean_drr": 0.0003600592608563602,
+      "se_drr": 0.0002282060740981251,
+      "mean_rr": 0.000998500268906355,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        23
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.8369140625,
+      "se_dlogit": 0.6078578233718872,
+      "mean_drr": 0.00032926566200330853,
+      "se_drr": 0.00020176029647700489,
+      "mean_rr": 0.0009677066118456423,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        29
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -9.473857879638672,
+      "se_dlogit": 0.5297526717185974,
+      "mean_drr": 0.00031873778789304197,
+      "se_drr": 0.00022046882077120245,
+      "mean_rr": 0.0009571787668392062,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.755926132202148,
+      "se_dlogit": 0.6029406189918518,
+      "mean_drr": 0.000315103679895401,
+      "se_drr": 0.00020983139984309673,
+      "mean_rr": 0.0009535446297377348,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        29,
+        29
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -9.457905769348145,
+      "se_dlogit": 0.531661331653595,
+      "mean_drr": 0.00029045631526969373,
+      "se_drr": 0.00018514617113396525,
+      "mean_rr": 0.000928897294215858,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.225371360778809,
+      "se_dlogit": 0.5836006999015808,
+      "mean_drr": 0.00028191477758809924,
+      "se_drr": 0.00018404412548989058,
+      "mean_rr": 0.000920355727430433,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        28,
+        28
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -9.322189331054688,
+      "se_dlogit": 0.5256280303001404,
+      "mean_drr": 0.0002775031898636371,
+      "se_drr": 0.0001875920861493796,
+      "mean_rr": 0.0009159441688098013,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        27,
+        27
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -9.230770111083984,
+      "se_dlogit": 0.5186694264411926,
+      "mean_drr": 0.00026538674137555063,
+      "se_drr": 0.00017534309881739318,
+      "mean_rr": 0.000903827662114054,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.690767288208008,
+      "se_dlogit": 0.6000354290008545,
+      "mean_drr": 0.00023713606060482562,
+      "se_drr": 0.0001807039079722017,
+      "mean_rr": 0.0008755770977586508,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.776172637939453,
+      "se_dlogit": 0.6009437441825867,
+      "mean_drr": 0.0002324772358406335,
+      "se_drr": 0.00017095141811296344,
+      "mean_rr": 0.0008709180983714759,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        26,
+        26
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -10.043965339660645,
+      "se_dlogit": 0.5412904024124146,
+      "mean_drr": 0.00022729381453245878,
+      "se_drr": 0.00016723746375646442,
+      "mean_rr": 0.0008657348225824535,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -10.830738067626953,
+      "se_dlogit": 0.5762494206428528,
+      "mean_drr": 0.00021549942903220654,
+      "se_drr": 0.0001657958928262815,
+      "mean_rr": 0.0008539404370822012,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.85707950592041,
+      "se_dlogit": 0.6059988737106323,
+      "mean_drr": 0.0002093963121296838,
+      "se_drr": 0.00015946051280479878,
+      "mean_rr": 0.0008478372474201024,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        25,
+        25
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -10.620495796203613,
+      "se_dlogit": 0.5641846060752869,
+      "mean_drr": 0.0002057199744740501,
+      "se_drr": 0.00016631471225991845,
+      "mean_rr": 0.0008441609097644687,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    }
+  ],
+  "test_canonical_last": [
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.520428657531738,
+      "se_dlogit": 0.35112854838371277,
+      "mean_drr": -0.0004666019813157618,
+      "se_drr": 8.033321500988677e-05,
+      "mean_rr": 0.00017183898307848722,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -13.39959716796875,
+      "se_dlogit": 0.3743865191936493,
+      "mean_drr": -0.0005029916064813733,
+      "se_drr": 7.807492511346936e-05,
+      "mean_rr": 0.0001354492997052148,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": ""
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -13.39959716796875,
+      "se_dlogit": 0.3743865191936493,
+      "mean_drr": -0.0005029916064813733,
+      "se_drr": 7.807492511346936e-05,
+      "mean_rr": 0.0001354492997052148,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": ""
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -13.925130844116211,
+      "se_dlogit": 0.3814244866371155,
+      "mean_drr": -0.000527716416399926,
+      "se_drr": 7.631336484337226e-05,
+      "mean_rr": 0.00011072454071836546,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": ""
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -13.925130844116211,
+      "se_dlogit": 0.3814244866371155,
+      "mean_drr": -0.000527716416399926,
+      "se_drr": 7.631336484337226e-05,
+      "mean_rr": 0.00011072454071836546,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": ""
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -14.065686225891113,
+      "se_dlogit": 0.37836119532585144,
+      "mean_drr": -0.0005301006021909416,
+      "se_drr": 7.596273644594476e-05,
+      "mean_rr": 0.00010834035492734984,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -14.065686225891113,
+      "se_dlogit": 0.37836119532585144,
+      "mean_drr": -0.0005301006021909416,
+      "se_drr": 7.596273644594476e-05,
+      "mean_rr": 0.00010834035492734984,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -14.065686225891113,
+      "se_dlogit": 0.37836119532585144,
+      "mean_drr": -0.0005301006021909416,
+      "se_drr": 7.596273644594476e-05,
+      "mean_rr": 0.00010834035492734984,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -14.401986122131348,
+      "se_dlogit": 0.36311617493629456,
+      "mean_drr": -0.0005314777372404933,
+      "se_drr": 7.646280573680997e-05,
+      "mean_rr": 0.00010696316894609481,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        23
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -14.401986122131348,
+      "se_dlogit": 0.36311617493629456,
+      "mean_drr": -0.0005314777372404933,
+      "se_drr": 7.646280573680997e-05,
+      "mean_rr": 0.00010696316894609481,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        23
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -14.401986122131348,
+      "se_dlogit": 0.36311617493629456,
+      "mean_drr": -0.0005314777372404933,
+      "se_drr": 7.646280573680997e-05,
+      "mean_rr": 0.00010696316894609481,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        26,
+        26
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -12.76121997833252,
+      "se_dlogit": 0.30980128049850464,
+      "mean_drr": -0.0005430452292785048,
+      "se_drr": 7.611410546815023e-05,
+      "mean_rr": 9.539577149553224e-05,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        26
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -12.76121997833252,
+      "se_dlogit": 0.30980128049850464,
+      "mean_drr": -0.0005430452292785048,
+      "se_drr": 7.611410546815023e-05,
+      "mean_rr": 9.539577149553224e-05,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -13.502357482910156,
+      "se_dlogit": 0.33349740505218506,
+      "mean_drr": -0.0005452684126794338,
+      "se_drr": 7.60882903705351e-05,
+      "mean_rr": 9.317254443885759e-05,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        24
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -13.502357482910156,
+      "se_dlogit": 0.33349740505218506,
+      "mean_drr": -0.0005452684126794338,
+      "se_drr": 7.60882903705351e-05,
+      "mean_rr": 9.317254443885759e-05,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        25,
+        25
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -13.3472318649292,
+      "se_dlogit": 0.3230636417865753,
+      "mean_drr": -0.0005490955663844943,
+      "se_drr": 7.614193600602448e-05,
+      "mean_rr": 8.934540528571233e-05,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        25
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -13.3472318649292,
+      "se_dlogit": 0.3230636417865753,
+      "mean_drr": -0.0005490955663844943,
+      "se_drr": 7.614193600602448e-05,
+      "mean_rr": 8.934540528571233e-05,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "the"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        28,
+        28
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -12.163300514221191,
+      "se_dlogit": 0.28985846042633057,
+      "mean_drr": -0.0005537807592190802,
+      "se_drr": 7.578012446174398e-05,
+      "mean_rr": 8.466023427899927e-05,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "if"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        27,
+        27
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -12.116630554199219,
+      "se_dlogit": 0.28486353158950806,
+      "mean_drr": -0.000554666796233505,
+      "se_drr": 7.581085083074868e-05,
+      "mean_rr": 8.377413178095594e-05,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "if"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        29,
+        29
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -12.606343269348145,
+      "se_dlogit": 0.28244996070861816,
+      "mean_drr": -0.000556614832021296,
+      "se_drr": 7.609243039041758e-05,
+      "mean_rr": 8.18260814412497e-05,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "if"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        29
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -12.606343269348145,
+      "se_dlogit": 0.28244996070861816,
+      "mean_drr": -0.000556614832021296,
+      "se_drr": 7.609243039041758e-05,
+      "mean_rr": 8.18260814412497e-05,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "if"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    }
+  ],
+  "test_paraphrase_mean_first": [
+    {
+      "layers": [
+        19,
+        23
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.940821409225464,
+      "se_dlogit": 0.3346206545829773,
+      "mean_drr": 0.0007968886056914926,
+      "se_drr": 0.00022351869847625494,
+      "mean_rr": 0.0014353296719491482,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.730611801147461,
+      "se_dlogit": 0.33003491163253784,
+      "mean_drr": 0.0007611572509631515,
+      "se_drr": 0.0002214898559032008,
+      "mean_rr": 0.0013995982008054852,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        25
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -4.233374118804932,
+      "se_dlogit": 0.34366467595100403,
+      "mean_drr": 0.0007572635659016669,
+      "se_drr": 0.00022964355594012886,
+      "mean_rr": 0.0013957046903669834,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        24
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.4073634147644043,
+      "se_dlogit": 0.3198454678058624,
+      "mean_drr": 0.0007116359192878008,
+      "se_drr": 0.00021265177929308265,
+      "mean_rr": 0.0013500768691301346,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.8997108936309814,
+      "se_dlogit": 0.33852314949035645,
+      "mean_drr": 0.0007004304206930101,
+      "se_drr": 0.0002224557683803141,
+      "mean_rr": 0.001338871312327683,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        23
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.9656496047973633,
+      "se_dlogit": 0.33268803358078003,
+      "mean_drr": 0.0006614960730075836,
+      "se_drr": 0.00020471295283641666,
+      "mean_rr": 0.0012999371392652392,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -4.01271915435791,
+      "se_dlogit": 0.33898043632507324,
+      "mean_drr": 0.0006247101118788123,
+      "se_drr": 0.0002135981630999595,
+      "mean_rr": 0.0012631509453058243,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        26
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -4.036665439605713,
+      "se_dlogit": 0.3361440896987915,
+      "mean_drr": 0.0005957690882496536,
+      "se_drr": 0.00020547663734760135,
+      "mean_rr": 0.0012342100962996483,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.7596123218536377,
+      "se_dlogit": 0.3277878165245056,
+      "mean_drr": 0.0005914008943364024,
+      "se_drr": 0.00019783595053013414,
+      "mean_rr": 0.0012298418441787362,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        29
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -4.189741134643555,
+      "se_dlogit": 0.35197821259498596,
+      "mean_drr": 0.0005240626633167267,
+      "se_drr": 0.00021162240591365844,
+      "mean_rr": 0.0011625036131590605,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "i"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "i"
+        },
+        {
+          "gold": "doubled",
+          "pred": "i"
+        },
+        {
+          "gold": "began",
+          "pred": "i"
+        },
+        {
+          "gold": "left",
+          "pred": "i"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -4.052394866943359,
+      "se_dlogit": 0.336001992225647,
+      "mean_drr": 0.0004930841387249529,
+      "se_drr": 0.00018960039597004652,
+      "mean_rr": 0.0011315250303596258,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        27,
+        27
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.6847403049468994,
+      "se_dlogit": 0.33307304978370667,
+      "mean_drr": 0.00048471204354427755,
+      "se_drr": 0.00018308003200218081,
+      "mean_rr": 0.0011231531389057636,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.9455931186676025,
+      "se_dlogit": 0.33205777406692505,
+      "mean_drr": 0.0004842422204092145,
+      "se_drr": 0.00019151523883920163,
+      "mean_rr": 0.0011226831702515483,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.9815609455108643,
+      "se_dlogit": 0.33176884055137634,
+      "mean_drr": 0.0004796087450813502,
+      "se_drr": 0.00016411807155236602,
+      "mean_rr": 0.0011180496076121926,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.9480175971984863,
+      "se_dlogit": 0.3350012004375458,
+      "mean_drr": 0.00047430512495338917,
+      "se_drr": 0.00018832449859473854,
+      "mean_rr": 0.0011127461912110448,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.7771596908569336,
+      "se_dlogit": 0.32686880230903625,
+      "mean_drr": 0.00045723855146206915,
+      "se_drr": 0.00017175234097521752,
+      "mean_rr": 0.0010956795886158943,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        28,
+        28
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.8570799827575684,
+      "se_dlogit": 0.3371478319168091,
+      "mean_drr": 0.0004500674258451909,
+      "se_drr": 0.00019159179646521807,
+      "mean_rr": 0.0010885084047913551,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        29,
+        29
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -4.216205596923828,
+      "se_dlogit": 0.3495096266269684,
+      "mean_drr": 0.000417209230363369,
+      "se_drr": 0.00018801867554429919,
+      "mean_rr": 0.0010556501802057028,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "i"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "i"
+        },
+        {
+          "gold": "doubled",
+          "pred": "i"
+        },
+        {
+          "gold": "began",
+          "pred": "i"
+        },
+        {
+          "gold": "left",
+          "pred": "i"
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -3.4280858039855957,
+      "se_dlogit": 0.3183416724205017,
+      "mean_drr": 0.0004149291489738971,
+      "se_drr": 0.00015812642232049257,
+      "mean_rr": 0.0010533701861277223,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        25,
+        25
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -4.277174949645996,
+      "se_dlogit": 0.34035569429397583,
+      "mean_drr": 0.00041133500053547323,
+      "se_drr": 0.00016338416025973856,
+      "mean_rr": 0.0010497760958969593,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        26,
+        26
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -4.064397811889648,
+      "se_dlogit": 0.33409401774406433,
+      "mean_drr": 0.0003691528982017189,
+      "se_drr": 0.00016183122352231294,
+      "mean_rr": 0.001007593935355544,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "the"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "the"
+        },
+        {
+          "gold": "doubled",
+          "pred": "the"
+        },
+        {
+          "gold": "began",
+          "pred": "the"
+        },
+        {
+          "gold": "left",
+          "pred": "the"
+        }
+      ]
+    }
+  ],
+  "test_mismatch_first": [
+    {
+      "layers": [
+        19,
+        29
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -9.289200782775879,
+      "se_dlogit": 0.5345627665519714,
+      "mean_drr": 0.0004706264298874885,
+      "se_drr": 0.00019771931692957878,
+      "mean_rr": 0.00110906723421067,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "("
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "("
+        },
+        {
+          "gold": "doubled",
+          "pred": "("
+        },
+        {
+          "gold": "began",
+          "pred": "("
+        },
+        {
+          "gold": "left",
+          "pred": "("
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        24
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.233675003051758,
+      "se_dlogit": 0.5925965905189514,
+      "mean_drr": 0.00046953134005889297,
+      "se_drr": 0.00020748023234773427,
+      "mean_rr": 0.0011079722316935658,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.658248901367188,
+      "se_dlogit": 0.6063743233680725,
+      "mean_drr": 0.0004617020895238966,
+      "se_drr": 0.00020977073290850967,
+      "mean_rr": 0.0011001430684700608,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        29,
+        29
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -9.22803020477295,
+      "se_dlogit": 0.5410009622573853,
+      "mean_drr": 0.00046139361802488565,
+      "se_drr": 0.00019461890042293817,
+      "mean_rr": 0.0010998345678672194,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "("
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "("
+        },
+        {
+          "gold": "doubled",
+          "pred": "("
+        },
+        {
+          "gold": "began",
+          "pred": "("
+        },
+        {
+          "gold": "left",
+          "pred": "("
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        25
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.876805305480957,
+      "se_dlogit": 0.6139613389968872,
+      "mean_drr": 0.00046123002539388835,
+      "se_drr": 0.00020075900829397142,
+      "mean_rr": 0.0010996710043400526,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.158248901367188,
+      "se_dlogit": 0.5896099805831909,
+      "mean_drr": 0.0004523378156591207,
+      "se_drr": 0.00020473881158977747,
+      "mean_rr": 0.0010907788528129458,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": ""
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": ""
+        },
+        {
+          "gold": "doubled",
+          "pred": ""
+        },
+        {
+          "gold": "began",
+          "pred": ""
+        },
+        {
+          "gold": "left",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        23
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.9663724899292,
+      "se_dlogit": 0.6201422214508057,
+      "mean_drr": 0.00044284368050284684,
+      "se_drr": 0.00020321630290709436,
+      "mean_rr": 0.001081284717656672,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        26
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.63372802734375,
+      "se_dlogit": 0.609479546546936,
+      "mean_drr": 0.0004381385224405676,
+      "se_drr": 0.00019559828797355294,
+      "mean_rr": 0.0010765795595943928,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.760425567626953,
+      "se_dlogit": 0.6136965751647949,
+      "mean_drr": 0.0004331091477070004,
+      "se_drr": 0.00020577821123879403,
+      "mean_rr": 0.0010715501848608255,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.799201011657715,
+      "se_dlogit": 0.6170054078102112,
+      "mean_drr": 0.0004264249000698328,
+      "se_drr": 0.00020572000357788056,
+      "mean_rr": 0.0010648658499121666,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.6929349899292,
+      "se_dlogit": 0.6025152802467346,
+      "mean_drr": 0.0004192990018054843,
+      "se_drr": 0.00020748130918946117,
+      "mean_rr": 0.0010577398352324963,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.194652557373047,
+      "se_dlogit": 0.5967012643814087,
+      "mean_drr": 0.00040447781793773174,
+      "se_drr": 0.00019024632638320327,
+      "mean_rr": 0.0010429187677800655,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        25,
+        25
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.864727973937988,
+      "se_dlogit": 0.6150735020637512,
+      "mean_drr": 0.0004015311715193093,
+      "se_drr": 0.00018856438691727817,
+      "mean_rr": 0.001039972179569304,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.84354019165039,
+      "se_dlogit": 0.6120443344116211,
+      "mean_drr": 0.00038444617530331016,
+      "se_drr": 0.00020550243789330125,
+      "mean_rr": 0.001022887066937983,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        23
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -12.010486602783203,
+      "se_dlogit": 0.6152016520500183,
+      "mean_drr": 0.00037584465462714434,
+      "se_drr": 0.00019211755716241896,
+      "mean_rr": 0.0010142856044694781,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        28,
+        28
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -9.29134750366211,
+      "se_dlogit": 0.5328174233436584,
+      "mean_drr": 0.00037237873766571283,
+      "se_drr": 0.00017812078294809908,
+      "mean_rr": 0.0010108196875080466,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "if"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "if"
+        },
+        {
+          "gold": "doubled",
+          "pred": "if"
+        },
+        {
+          "gold": "began",
+          "pred": "if"
+        },
+        {
+          "gold": "left",
+          "pred": "if"
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.829305648803711,
+      "se_dlogit": 0.6135660409927368,
+      "mean_drr": 0.000368664157576859,
+      "se_drr": 0.0001936473126988858,
+      "mean_rr": 0.001007104991003871,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        26,
+        26
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.646673202514648,
+      "se_dlogit": 0.608023464679718,
+      "mean_drr": 0.0003621061041485518,
+      "se_drr": 0.00017867427959572524,
+      "mean_rr": 0.001000547083094716,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.792247772216797,
+      "se_dlogit": 0.6101544499397278,
+      "mean_drr": 0.0003594917361624539,
+      "se_drr": 0.00019639662059489638,
+      "mean_rr": 0.0009979327442124486,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -11.96330451965332,
+      "se_dlogit": 0.6202855706214905,
+      "mean_drr": 0.0003576097951736301,
+      "se_drr": 0.00018584098143037409,
+      "mean_rr": 0.0009960507741197944,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        27,
+        27
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.019716528708448297
+      ],
+      "n": 191,
+      "n_correct": 0,
+      "mean_dlogit": -9.391233444213867,
+      "se_dlogit": 0.5349401831626892,
+      "mean_drr": 0.000344702391885221,
+      "se_drr": 0.00017507145821582526,
+      "mean_rr": 0.0009831434581428766,
+      "examples": [
+        {
+          "gold": "prepared",
+          "pred": "repeat"
+        },
+        {
+          "gold": "related",
+          "pred": "to"
+        },
+        {
+          "gold": "managed",
+          "pred": "repeat"
+        },
+        {
+          "gold": "doubled",
+          "pred": "repeat"
+        },
+        {
+          "gold": "began",
+          "pred": "repeat"
+        },
+        {
+          "gold": "left",
+          "pred": "repeat"
+        }
+      ]
+    }
+  ],
+  "seconds": 82.9
+}

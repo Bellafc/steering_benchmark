@@ -1,0 +1,10034 @@
+{
+  "seed": 41,
+  "task": "synonym",
+  "test": [
+    {
+      "input": "willing",
+      "output": "eager"
+    },
+    {
+      "input": "excellent",
+      "output": "outstanding"
+    },
+    {
+      "input": "old",
+      "output": "ancient"
+    },
+    {
+      "input": "practical",
+      "output": "pragmatic"
+    },
+    {
+      "input": "share",
+      "output": "distribute"
+    },
+    {
+      "input": "unjust",
+      "output": "unfair"
+    },
+    {
+      "input": "sovereignty",
+      "output": "autonomy"
+    },
+    {
+      "input": "sniff",
+      "output": "smell"
+    },
+    {
+      "input": "speak",
+      "output": "talk"
+    },
+    {
+      "input": "publication",
+      "output": "release"
+    },
+    {
+      "input": "partake",
+      "output": "participate"
+    },
+    {
+      "input": "elegant",
+      "output": "refined"
+    },
+    {
+      "input": "endemic",
+      "output": "native"
+    },
+    {
+      "input": "medium",
+      "output": "moderate"
+    },
+    {
+      "input": "disorderly",
+      "output": "chaotic"
+    },
+    {
+      "input": "author",
+      "output": "writer"
+    },
+    {
+      "input": "rage",
+      "output": "anger"
+    },
+    {
+      "input": "refuse",
+      "output": "reject"
+    },
+    {
+      "input": "attempt",
+      "output": "try"
+    },
+    {
+      "input": "parade",
+      "output": "procession"
+    },
+    {
+      "input": "autonomous",
+      "output": "independent"
+    },
+    {
+      "input": "characterize",
+      "output": "describe"
+    },
+    {
+      "input": "retreat",
+      "output": "withdraw"
+    },
+    {
+      "input": "prep",
+      "output": "prepare"
+    },
+    {
+      "input": "let",
+      "output": "allow"
+    },
+    {
+      "input": "district",
+      "output": "region"
+    },
+    {
+      "input": "trench",
+      "output": "ditch"
+    },
+    {
+      "input": "blood",
+      "output": "plasma"
+    },
+    {
+      "input": "wood",
+      "output": "lumber"
+    },
+    {
+      "input": "apprehend",
+      "output": "arrest"
+    },
+    {
+      "input": "outstanding",
+      "output": "exceptional"
+    },
+    {
+      "input": "approximate",
+      "output": "estimate"
+    },
+    {
+      "input": "conduct",
+      "output": "behavior"
+    },
+    {
+      "input": "terrific",
+      "output": "fantastic"
+    },
+    {
+      "input": "charge",
+      "output": "bill"
+    },
+    {
+      "input": "gradual",
+      "output": "progressive"
+    },
+    {
+      "input": "scale",
+      "output": "measure"
+    },
+    {
+      "input": "antique",
+      "output": "vintage"
+    },
+    {
+      "input": "private",
+      "output": "confidential"
+    },
+    {
+      "input": "trust",
+      "output": "confidence"
+    },
+    {
+      "input": "south",
+      "output": "north"
+    },
+    {
+      "input": "rigid",
+      "output": "stiff"
+    },
+    {
+      "input": "curtail",
+      "output": "shorten"
+    },
+    {
+      "input": "intense",
+      "output": "extreme"
+    },
+    {
+      "input": "global",
+      "output": "worldwide"
+    },
+    {
+      "input": "adversary",
+      "output": "enemy"
+    },
+    {
+      "input": "pragmatic",
+      "output": "practical"
+    },
+    {
+      "input": "humorous",
+      "output": "funny"
+    },
+    {
+      "input": "worth",
+      "output": "value"
+    },
+    {
+      "input": "horrible",
+      "output": "terrible"
+    },
+    {
+      "input": "commencement",
+      "output": "start"
+    },
+    {
+      "input": "large",
+      "output": "big"
+    },
+    {
+      "input": "front",
+      "output": "forward"
+    },
+    {
+      "input": "critical",
+      "output": "important"
+    },
+    {
+      "input": "secondary",
+      "output": "tertiary"
+    },
+    {
+      "input": "pause",
+      "output": "halt"
+    },
+    {
+      "input": "overcome",
+      "output": "conquer"
+    },
+    {
+      "input": "eliminate",
+      "output": "remove"
+    },
+    {
+      "input": "siege",
+      "output": "blockade"
+    },
+    {
+      "input": "training",
+      "output": "coaching"
+    },
+    {
+      "input": "anxious",
+      "output": "worried"
+    },
+    {
+      "input": "acute",
+      "output": "sharp"
+    },
+    {
+      "input": "operational",
+      "output": "functional"
+    },
+    {
+      "input": "stead",
+      "output": "stable"
+    },
+    {
+      "input": "expansive",
+      "output": "costly"
+    },
+    {
+      "input": "player",
+      "output": "gamer"
+    },
+    {
+      "input": "attire",
+      "output": "clothing"
+    },
+    {
+      "input": "trivial",
+      "output": "insignificant"
+    },
+    {
+      "input": "muddy",
+      "output": "dirty"
+    },
+    {
+      "input": "decrease",
+      "output": "reduce"
+    },
+    {
+      "input": "torch",
+      "output": "flashlight"
+    },
+    {
+      "input": "engineer",
+      "output": "technician"
+    },
+    {
+      "input": "crew",
+      "output": "team"
+    },
+    {
+      "input": "proficient",
+      "output": "skilled"
+    },
+    {
+      "input": "rapid",
+      "output": "swift"
+    },
+    {
+      "input": "lock",
+      "output": "secure"
+    },
+    {
+      "input": "median",
+      "output": "average"
+    },
+    {
+      "input": "disciple",
+      "output": "follower"
+    },
+    {
+      "input": "young",
+      "output": "youthful"
+    },
+    {
+      "input": "powerless",
+      "output": "weak"
+    },
+    {
+      "input": "detention",
+      "output": "punishment"
+    },
+    {
+      "input": "sleek",
+      "output": "smooth"
+    },
+    {
+      "input": "calculated",
+      "output": "computed"
+    },
+    {
+      "input": "paranormal",
+      "output": "supernatural"
+    },
+    {
+      "input": "line",
+      "output": "row"
+    },
+    {
+      "input": "faithful",
+      "output": "loyal"
+    },
+    {
+      "input": "brass",
+      "output": "copper"
+    },
+    {
+      "input": "salient",
+      "output": "prominent"
+    },
+    {
+      "input": "room",
+      "output": "chamber"
+    },
+    {
+      "input": "conquer",
+      "output": "overcome"
+    },
+    {
+      "input": "pitcher",
+      "output": "jug"
+    },
+    {
+      "input": "wand",
+      "output": "staff"
+    },
+    {
+      "input": "range",
+      "output": "scope"
+    },
+    {
+      "input": "general",
+      "output": "universal"
+    },
+    {
+      "input": "whole",
+      "output": "complete"
+    },
+    {
+      "input": "commence",
+      "output": "start"
+    },
+    {
+      "input": "continual",
+      "output": "constant"
+    },
+    {
+      "input": "detailed",
+      "output": "comprehensive"
+    },
+    {
+      "input": "blessed",
+      "output": "fortunate"
+    },
+    {
+      "input": "preliminary",
+      "output": "initial"
+    },
+    {
+      "input": "ambitious",
+      "output": "aspiring"
+    },
+    {
+      "input": "low",
+      "output": "high"
+    },
+    {
+      "input": "capture",
+      "output": "seize"
+    },
+    {
+      "input": "man",
+      "output": "gentleman"
+    },
+    {
+      "input": "society",
+      "output": "community"
+    },
+    {
+      "input": "contingency",
+      "output": "emergency"
+    },
+    {
+      "input": "fortunate",
+      "output": "lucky"
+    },
+    {
+      "input": "essential",
+      "output": "crucial"
+    },
+    {
+      "input": "listen",
+      "output": "hear"
+    },
+    {
+      "input": "result",
+      "output": "outcome"
+    },
+    {
+      "input": "ferment",
+      "output": "brew"
+    },
+    {
+      "input": "smash",
+      "output": "crush"
+    },
+    {
+      "input": "forward",
+      "output": "ahead"
+    },
+    {
+      "input": "courses",
+      "output": "classes"
+    },
+    {
+      "input": "turn",
+      "output": "rotate"
+    },
+    {
+      "input": "prosperous",
+      "output": "wealthy"
+    },
+    {
+      "input": "believe",
+      "output": "trust"
+    },
+    {
+      "input": "rabbit",
+      "output": "bunny"
+    },
+    {
+      "input": "satisfactory",
+      "output": "acceptable"
+    },
+    {
+      "input": "help",
+      "output": "assist"
+    },
+    {
+      "input": "fertile",
+      "output": "productive"
+    },
+    {
+      "input": "perennial",
+      "output": "everlasting"
+    },
+    {
+      "input": "fill",
+      "output": "complete"
+    },
+    {
+      "input": "pal",
+      "output": "buddy"
+    },
+    {
+      "input": "alignment",
+      "output": "arrangement"
+    },
+    {
+      "input": "imply",
+      "output": "suggest"
+    },
+    {
+      "input": "hearty",
+      "output": "robust"
+    },
+    {
+      "input": "horn",
+      "output": "trumpet"
+    },
+    {
+      "input": "ancient",
+      "output": "old"
+    },
+    {
+      "input": "insurgent",
+      "output": "rebel"
+    },
+    {
+      "input": "definite",
+      "output": "certain"
+    },
+    {
+      "input": "wax",
+      "output": "polish"
+    },
+    {
+      "input": "sit",
+      "output": "settle"
+    },
+    {
+      "input": "frustrated",
+      "output": "aggravated"
+    },
+    {
+      "input": "disturbed",
+      "output": "upset"
+    },
+    {
+      "input": "agreeable",
+      "output": "pleasant"
+    },
+    {
+      "input": "pick",
+      "output": "choose"
+    },
+    {
+      "input": "queue",
+      "output": "line"
+    },
+    {
+      "input": "wrong",
+      "output": "incorrect"
+    },
+    {
+      "input": "external",
+      "output": "outside"
+    },
+    {
+      "input": "favour",
+      "output": "preference"
+    },
+    {
+      "input": "simple",
+      "output": "basic"
+    },
+    {
+      "input": "manager",
+      "output": "supervisor"
+    },
+    {
+      "input": "vertical",
+      "output": "upright"
+    },
+    {
+      "input": "hang",
+      "output": "suspend"
+    },
+    {
+      "input": "patron",
+      "output": "customer"
+    },
+    {
+      "input": "motivate",
+      "output": "inspire"
+    },
+    {
+      "input": "bunker",
+      "output": "shelter"
+    },
+    {
+      "input": "tranquil",
+      "output": "peaceful"
+    },
+    {
+      "input": "wave",
+      "output": "gesture"
+    },
+    {
+      "input": "complete",
+      "output": "finish"
+    },
+    {
+      "input": "different",
+      "output": "unique"
+    },
+    {
+      "input": "neighbour",
+      "output": "resident"
+    },
+    {
+      "input": "offense",
+      "output": "defense"
+    },
+    {
+      "input": "counsel",
+      "output": "advise"
+    },
+    {
+      "input": "electric",
+      "output": "electronic"
+    },
+    {
+      "input": "inject",
+      "output": "administer"
+    },
+    {
+      "input": "introductory",
+      "output": "preliminary"
+    },
+    {
+      "input": "hidden",
+      "output": "concealed"
+    },
+    {
+      "input": "vague",
+      "output": "unclear"
+    },
+    {
+      "input": "special",
+      "output": "unique"
+    },
+    {
+      "input": "sovereign",
+      "output": "independent"
+    },
+    {
+      "input": "win",
+      "output": "victory"
+    },
+    {
+      "input": "apex",
+      "output": "peak"
+    },
+    {
+      "input": "charitable",
+      "output": "generous"
+    },
+    {
+      "input": "fearless",
+      "output": "daring"
+    },
+    {
+      "input": "sound",
+      "output": "noise"
+    },
+    {
+      "input": "immediate",
+      "output": "instantaneous"
+    },
+    {
+      "input": "adjacent",
+      "output": "nearby"
+    },
+    {
+      "input": "furious",
+      "output": "angry"
+    },
+    {
+      "input": "glue",
+      "output": "adhesive"
+    },
+    {
+      "input": "brutal",
+      "output": "savage"
+    },
+    {
+      "input": "affect",
+      "output": "influence"
+    },
+    {
+      "input": "dynamic",
+      "output": "energetic"
+    },
+    {
+      "input": "recover",
+      "output": "heal"
+    },
+    {
+      "input": "clandestine",
+      "output": "secretive"
+    },
+    {
+      "input": "lease",
+      "output": "rent"
+    },
+    {
+      "input": "think",
+      "output": "consider"
+    },
+    {
+      "input": "angry",
+      "output": "furious"
+    },
+    {
+      "input": "term",
+      "output": "semester"
+    },
+    {
+      "input": "hooked",
+      "output": "addicted"
+    },
+    {
+      "input": "proclamation",
+      "output": "announcement"
+    },
+    {
+      "input": "direction",
+      "output": "guidance"
+    },
+    {
+      "input": "harbor",
+      "output": "port"
+    },
+    {
+      "input": "comfortable",
+      "output": "cozy"
+    },
+    {
+      "input": "crazy",
+      "output": "insane"
+    },
+    {
+      "input": "provide",
+      "output": "supply"
+    },
+    {
+      "input": "hide",
+      "output": "conceal"
+    },
+    {
+      "input": "voice",
+      "output": "sound"
+    },
+    {
+      "input": "crucial",
+      "output": "vital"
+    },
+    {
+      "input": "troubled",
+      "output": "distressed"
+    },
+    {
+      "input": "tag",
+      "output": "label"
+    },
+    {
+      "input": "render",
+      "output": "provide"
+    },
+    {
+      "input": "obstacle",
+      "output": "barrier"
+    },
+    {
+      "input": "ruin",
+      "output": "destroy"
+    },
+    {
+      "input": "probable",
+      "output": "likely"
+    },
+    {
+      "input": "miserable",
+      "output": "unhappy"
+    },
+    {
+      "input": "mandatory",
+      "output": "compulsory"
+    },
+    {
+      "input": "track",
+      "output": "follow"
+    },
+    {
+      "input": "abnormal",
+      "output": "unusual"
+    },
+    {
+      "input": "infield",
+      "output": "outfield"
+    },
+    {
+      "input": "fitted",
+      "output": "tailored"
+    },
+    {
+      "input": "fast",
+      "output": "speedy"
+    },
+    {
+      "input": "practise",
+      "output": "train"
+    },
+    {
+      "input": "redress",
+      "output": "correct"
+    },
+    {
+      "input": "zone",
+      "output": "area"
+    },
+    {
+      "input": "bring",
+      "output": "deliver"
+    },
+    {
+      "input": "superb",
+      "output": "excellent"
+    },
+    {
+      "input": "shoot",
+      "output": "fire"
+    },
+    {
+      "input": "communion",
+      "output": "fellowship"
+    },
+    {
+      "input": "customary",
+      "output": "traditional"
+    },
+    {
+      "input": "shock",
+      "output": "surprise"
+    },
+    {
+      "input": "couple",
+      "output": "pair"
+    },
+    {
+      "input": "messenger",
+      "output": "courier"
+    },
+    {
+      "input": "embody",
+      "output": "represent"
+    },
+    {
+      "input": "formal",
+      "output": "official"
+    },
+    {
+      "input": "unwanted",
+      "output": "undesirable"
+    },
+    {
+      "input": "grab",
+      "output": "seize"
+    },
+    {
+      "input": "fine",
+      "output": "okay"
+    },
+    {
+      "input": "yield",
+      "output": "surrender"
+    },
+    {
+      "input": "qualify",
+      "output": "eligible"
+    },
+    {
+      "input": "spoil",
+      "output": "ruin"
+    },
+    {
+      "input": "eat",
+      "output": "consume"
+    },
+    {
+      "input": "consume",
+      "output": "eat"
+    },
+    {
+      "input": "horrific",
+      "output": "terrifying"
+    },
+    {
+      "input": "punk",
+      "output": "rebel"
+    },
+    {
+      "input": "pollution",
+      "output": "contamination"
+    },
+    {
+      "input": "inflict",
+      "output": "impose"
+    },
+    {
+      "input": "secrecy",
+      "output": "confidentiality"
+    },
+    {
+      "input": "dare",
+      "output": "challenge"
+    },
+    {
+      "input": "advent",
+      "output": "arrival"
+    },
+    {
+      "input": "sophisticated",
+      "output": "complex"
+    },
+    {
+      "input": "inspiring",
+      "output": "motivational"
+    },
+    {
+      "input": "pleasing",
+      "output": "satisfying"
+    },
+    {
+      "input": "particular",
+      "output": "specific"
+    },
+    {
+      "input": "intelligent",
+      "output": "smart"
+    },
+    {
+      "input": "lucrative",
+      "output": "profitable"
+    },
+    {
+      "input": "mortgage",
+      "output": "loan"
+    },
+    {
+      "input": "erratic",
+      "output": "unpredictable"
+    },
+    {
+      "input": "unacceptable",
+      "output": "unfavorable"
+    },
+    {
+      "input": "expend",
+      "output": "spend"
+    },
+    {
+      "input": "manner",
+      "output": "behavior"
+    },
+    {
+      "input": "blue",
+      "output": "azure"
+    },
+    {
+      "input": "linen",
+      "output": "fabric"
+    },
+    {
+      "input": "punish",
+      "output": "discipline"
+    },
+    {
+      "input": "flip",
+      "output": "reverse"
+    },
+    {
+      "input": "serial",
+      "output": "sequential"
+    },
+    {
+      "input": "foreign",
+      "output": "international"
+    },
+    {
+      "input": "earthly",
+      "output": "terrestrial"
+    },
+    {
+      "input": "motivation",
+      "output": "inspiration"
+    },
+    {
+      "input": "prohibit",
+      "output": "forbid"
+    },
+    {
+      "input": "stagnant",
+      "output": "stationary"
+    },
+    {
+      "input": "male",
+      "output": "man"
+    },
+    {
+      "input": "parts",
+      "output": "components"
+    },
+    {
+      "input": "renowned",
+      "output": "famous"
+    },
+    {
+      "input": "dominance",
+      "output": "supremacy"
+    },
+    {
+      "input": "defend",
+      "output": "protect"
+    },
+    {
+      "input": "emotional",
+      "output": "sensitive"
+    },
+    {
+      "input": "plenty",
+      "output": "abundant"
+    },
+    {
+      "input": "source",
+      "output": "origin"
+    },
+    {
+      "input": "know",
+      "output": "understand"
+    },
+    {
+      "input": "play",
+      "output": "game"
+    },
+    {
+      "input": "fiery",
+      "output": "hot"
+    },
+    {
+      "input": "tablet",
+      "output": "iPad"
+    },
+    {
+      "input": "beloved",
+      "output": "cherished"
+    },
+    {
+      "input": "train",
+      "output": "educate"
+    },
+    {
+      "input": "structural",
+      "output": "architectural"
+    },
+    {
+      "input": "determine",
+      "output": "decide"
+    },
+    {
+      "input": "scarce",
+      "output": "rare"
+    },
+    {
+      "input": "vote",
+      "output": "elect"
+    },
+    {
+      "input": "hear",
+      "output": "listen"
+    },
+    {
+      "input": "appreciation",
+      "output": "gratitude"
+    },
+    {
+      "input": "deform",
+      "output": "distort"
+    },
+    {
+      "input": "prefer",
+      "output": "favor"
+    },
+    {
+      "input": "pregnant",
+      "output": "expecting"
+    },
+    {
+      "input": "house",
+      "output": "home"
+    },
+    {
+      "input": "deserving",
+      "output": "worthy"
+    },
+    {
+      "input": "showing",
+      "output": "displaying"
+    },
+    {
+      "input": "defence",
+      "output": "protection"
+    },
+    {
+      "input": "seriousness",
+      "output": "gravity"
+    },
+    {
+      "input": "grow",
+      "output": "develop"
+    },
+    {
+      "input": "many",
+      "output": "numerous"
+    },
+    {
+      "input": "real",
+      "output": "authentic"
+    },
+    {
+      "input": "reference",
+      "output": "citation"
+    },
+    {
+      "input": "previous",
+      "output": "former"
+    },
+    {
+      "input": "gap",
+      "output": "space"
+    },
+    {
+      "input": "rest",
+      "output": "relax"
+    },
+    {
+      "input": "group",
+      "output": "team"
+    },
+    {
+      "input": "unbelievable",
+      "output": "incredible"
+    },
+    {
+      "input": "coil",
+      "output": "spiral"
+    },
+    {
+      "input": "gay",
+      "output": "homosexual"
+    },
+    {
+      "input": "short",
+      "output": "brief"
+    },
+    {
+      "input": "definitive",
+      "output": "conclusive"
+    },
+    {
+      "input": "indecent",
+      "output": "improper"
+    },
+    {
+      "input": "behaviour",
+      "output": "conduct"
+    },
+    {
+      "input": "flow",
+      "output": "stream"
+    },
+    {
+      "input": "upset",
+      "output": "distressed"
+    },
+    {
+      "input": "mass",
+      "output": "bulk"
+    },
+    {
+      "input": "minor",
+      "output": "insignificant"
+    },
+    {
+      "input": "patronage",
+      "output": "support"
+    },
+    {
+      "input": "fleet",
+      "output": "squadron"
+    },
+    {
+      "input": "tall",
+      "output": "lofty"
+    },
+    {
+      "input": "liable",
+      "output": "responsible"
+    },
+    {
+      "input": "object",
+      "output": "thing"
+    },
+    {
+      "input": "complex",
+      "output": "complicated"
+    },
+    {
+      "input": "frightened",
+      "output": "scared"
+    },
+    {
+      "input": "resolution",
+      "output": "solution"
+    },
+    {
+      "input": "muster",
+      "output": "gather"
+    },
+    {
+      "input": "control",
+      "output": "manage"
+    },
+    {
+      "input": "session",
+      "output": "meeting"
+    },
+    {
+      "input": "company",
+      "output": "business"
+    },
+    {
+      "input": "assure",
+      "output": "guarantee"
+    },
+    {
+      "input": "deal",
+      "output": "agreement"
+    },
+    {
+      "input": "marine",
+      "output": "naval"
+    },
+    {
+      "input": "foul",
+      "output": "dirty"
+    },
+    {
+      "input": "mobilize",
+      "output": "deploy"
+    },
+    {
+      "input": "sinful",
+      "output": "wicked"
+    },
+    {
+      "input": "bar",
+      "output": "pub"
+    },
+    {
+      "input": "near",
+      "output": "close"
+    },
+    {
+      "input": "contrast",
+      "output": "oppose"
+    },
+    {
+      "input": "rudimentary",
+      "output": "basic"
+    },
+    {
+      "input": "optics",
+      "output": "vision"
+    },
+    {
+      "input": "offering",
+      "output": "providing"
+    },
+    {
+      "input": "eligible",
+      "output": "qualified"
+    },
+    {
+      "input": "conclusive",
+      "output": "definitive"
+    },
+    {
+      "input": "make",
+      "output": "create"
+    },
+    {
+      "input": "additive",
+      "output": "supplemental"
+    },
+    {
+      "input": "tongue",
+      "output": "palate"
+    },
+    {
+      "input": "permit",
+      "output": "allow"
+    },
+    {
+      "input": "explosion",
+      "output": "blast"
+    },
+    {
+      "input": "equitable",
+      "output": "fair"
+    },
+    {
+      "input": "diminished",
+      "output": "reduced"
+    },
+    {
+      "input": "stimulation",
+      "output": "excitement"
+    },
+    {
+      "input": "medicinal",
+      "output": "therapeutic"
+    },
+    {
+      "input": "disturbing",
+      "output": "unsettling"
+    },
+    {
+      "input": "severe",
+      "output": "serious"
+    },
+    {
+      "input": "deputy",
+      "output": "assistant"
+    },
+    {
+      "input": "board",
+      "output": "plank"
+    },
+    {
+      "input": "slab",
+      "output": "block"
+    },
+    {
+      "input": "red",
+      "output": "crimson"
+    },
+    {
+      "input": "several",
+      "output": "many"
+    },
+    {
+      "input": "magnificent",
+      "output": "splendid"
+    },
+    {
+      "input": "supernatural",
+      "output": "paranormal"
+    },
+    {
+      "input": "hair",
+      "output": "locks"
+    },
+    {
+      "input": "strength",
+      "output": "power"
+    },
+    {
+      "input": "potential",
+      "output": "capability"
+    },
+    {
+      "input": "disapprove",
+      "output": "reject"
+    },
+    {
+      "input": "alarm",
+      "output": "warning"
+    },
+    {
+      "input": "root",
+      "output": "base"
+    },
+    {
+      "input": "detain",
+      "output": "hold"
+    },
+    {
+      "input": "easy",
+      "output": "effortless"
+    },
+    {
+      "input": "stiff",
+      "output": "rigid"
+    },
+    {
+      "input": "animated",
+      "output": "lively"
+    },
+    {
+      "input": "usher",
+      "output": "guide"
+    },
+    {
+      "input": "deny",
+      "output": "reject"
+    },
+    {
+      "input": "accumulate",
+      "output": "gather"
+    },
+    {
+      "input": "invent",
+      "output": "create"
+    },
+    {
+      "input": "refined",
+      "output": "elegant"
+    },
+    {
+      "input": "recognize",
+      "output": "identify"
+    },
+    {
+      "input": "unlikely",
+      "output": "improbable"
+    },
+    {
+      "input": "extension",
+      "output": "addition"
+    },
+    {
+      "input": "convincing",
+      "output": "persuasive"
+    },
+    {
+      "input": "experiment",
+      "output": "test"
+    },
+    {
+      "input": "gender",
+      "output": "sex"
+    },
+    {
+      "input": "requisite",
+      "output": "necessary"
+    },
+    {
+      "input": "mistaken",
+      "output": "wrong"
+    },
+    {
+      "input": "terror",
+      "output": "fear"
+    },
+    {
+      "input": "quarrel",
+      "output": "argument"
+    },
+    {
+      "input": "corrupt",
+      "output": "dishonest"
+    },
+    {
+      "input": "build",
+      "output": "construct"
+    },
+    {
+      "input": "escape",
+      "output": "flee"
+    },
+    {
+      "input": "staff",
+      "output": "employees"
+    },
+    {
+      "input": "respective",
+      "output": "corresponding"
+    },
+    {
+      "input": "adhesive",
+      "output": "sticky"
+    },
+    {
+      "input": "grand",
+      "output": "magnificent"
+    },
+    {
+      "input": "portray",
+      "output": "depict"
+    },
+    {
+      "input": "reading",
+      "output": "studying"
+    },
+    {
+      "input": "diminish",
+      "output": "reduce"
+    },
+    {
+      "input": "foolish",
+      "output": "silly"
+    },
+    {
+      "input": "configuration",
+      "output": "setup"
+    },
+    {
+      "input": "formula",
+      "output": "equation"
+    },
+    {
+      "input": "senior",
+      "output": "elderly"
+    },
+    {
+      "input": "overwhelm",
+      "output": "overpower"
+    },
+    {
+      "input": "influence",
+      "output": "impact"
+    },
+    {
+      "input": "white",
+      "output": "pale"
+    },
+    {
+      "input": "substance",
+      "output": "material"
+    },
+    {
+      "input": "dangerous",
+      "output": "hazardous"
+    },
+    {
+      "input": "mountain",
+      "output": "hill"
+    },
+    {
+      "input": "crooked",
+      "output": "bent"
+    },
+    {
+      "input": "disregard",
+      "output": "ignore"
+    },
+    {
+      "input": "label",
+      "output": "tag"
+    },
+    {
+      "input": "please",
+      "output": "kindly"
+    },
+    {
+      "input": "prove",
+      "output": "demonstrate"
+    },
+    {
+      "input": "lag",
+      "output": "delay"
+    },
+    {
+      "input": "anarchy",
+      "output": "chaos"
+    },
+    {
+      "input": "hold",
+      "output": "grasp"
+    },
+    {
+      "input": "goblin",
+      "output": "imp"
+    },
+    {
+      "input": "depiction",
+      "output": "representation"
+    },
+    {
+      "input": "net",
+      "output": "web"
+    },
+    {
+      "input": "youthful",
+      "output": "young"
+    }
+  ],
+  "dev": [
+    {
+      "input": "mundane",
+      "output": "ordinary"
+    },
+    {
+      "input": "intermediate",
+      "output": "moderate"
+    },
+    {
+      "input": "cease",
+      "output": "stop"
+    },
+    {
+      "input": "thing",
+      "output": "object"
+    },
+    {
+      "input": "wrongful",
+      "output": "unjust"
+    },
+    {
+      "input": "hazardous",
+      "output": "dangerous"
+    },
+    {
+      "input": "nasty",
+      "output": "unpleasant"
+    },
+    {
+      "input": "intention",
+      "output": "purpose"
+    },
+    {
+      "input": "production",
+      "output": "manufacturing"
+    },
+    {
+      "input": "reconstruct",
+      "output": "rebuild"
+    },
+    {
+      "input": "settle",
+      "output": "resolve"
+    },
+    {
+      "input": "mad",
+      "output": "angry"
+    },
+    {
+      "input": "insult",
+      "output": "offend"
+    },
+    {
+      "input": "coating",
+      "output": "covering"
+    },
+    {
+      "input": "notorious",
+      "output": "infamous"
+    },
+    {
+      "input": "hook",
+      "output": "catch"
+    },
+    {
+      "input": "superficial",
+      "output": "shallow"
+    },
+    {
+      "input": "hunt",
+      "output": "pursue"
+    },
+    {
+      "input": "lend",
+      "output": "borrow"
+    },
+    {
+      "input": "relate",
+      "output": "connect"
+    },
+    {
+      "input": "bait",
+      "output": "lure"
+    },
+    {
+      "input": "film",
+      "output": "movie"
+    },
+    {
+      "input": "title",
+      "output": "headline"
+    },
+    {
+      "input": "fund",
+      "output": "finance"
+    },
+    {
+      "input": "boycott",
+      "output": "avoid"
+    },
+    {
+      "input": "imperfect",
+      "output": "flawed"
+    },
+    {
+      "input": "rank",
+      "output": "position"
+    },
+    {
+      "input": "dim",
+      "output": "faint"
+    },
+    {
+      "input": "circuit",
+      "output": "route"
+    },
+    {
+      "input": "spice",
+      "output": "seasoning"
+    },
+    {
+      "input": "orient",
+      "output": "direct"
+    },
+    {
+      "input": "profitable",
+      "output": "lucrative"
+    },
+    {
+      "input": "concede",
+      "output": "surrender"
+    },
+    {
+      "input": "associate",
+      "output": "connect"
+    },
+    {
+      "input": "quick",
+      "output": "rapid"
+    },
+    {
+      "input": "chase",
+      "output": "pursue"
+    },
+    {
+      "input": "ready",
+      "output": "prepared"
+    },
+    {
+      "input": "adverse",
+      "output": "unfavorable"
+    },
+    {
+      "input": "breach",
+      "output": "violate"
+    },
+    {
+      "input": "healthy",
+      "output": "fit"
+    },
+    {
+      "input": "accountable",
+      "output": "responsible"
+    },
+    {
+      "input": "stress",
+      "output": "pressure"
+    },
+    {
+      "input": "fashion",
+      "output": "style"
+    },
+    {
+      "input": "pack",
+      "output": "bundle"
+    },
+    {
+      "input": "reverse",
+      "output": "invert"
+    },
+    {
+      "input": "consist",
+      "output": "comprise"
+    },
+    {
+      "input": "issue",
+      "output": "problem"
+    },
+    {
+      "input": "lift",
+      "output": "raise"
+    },
+    {
+      "input": "alert",
+      "output": "vigilant"
+    },
+    {
+      "input": "periodic",
+      "output": "intermittent"
+    },
+    {
+      "input": "handsome",
+      "output": "attractive"
+    },
+    {
+      "input": "flower",
+      "output": "blossom"
+    },
+    {
+      "input": "drug",
+      "output": "medicine"
+    },
+    {
+      "input": "fruitful",
+      "output": "productive"
+    },
+    {
+      "input": "inaccurate",
+      "output": "incorrect"
+    },
+    {
+      "input": "flap",
+      "output": "wave"
+    },
+    {
+      "input": "inconvenient",
+      "output": "troublesome"
+    },
+    {
+      "input": "transparent",
+      "output": "clear"
+    },
+    {
+      "input": "milestone",
+      "output": "achievement"
+    },
+    {
+      "input": "raise",
+      "output": "lift"
+    },
+    {
+      "input": "set",
+      "output": "establish"
+    },
+    {
+      "input": "polish",
+      "output": "shine"
+    },
+    {
+      "input": "one",
+      "output": "single"
+    },
+    {
+      "input": "discover",
+      "output": "uncover"
+    },
+    {
+      "input": "useless",
+      "output": "pointless"
+    },
+    {
+      "input": "bid",
+      "output": "offer"
+    },
+    {
+      "input": "informal",
+      "output": "casual"
+    },
+    {
+      "input": "synonymous",
+      "output": "equivalent"
+    },
+    {
+      "input": "volume",
+      "output": "capacity"
+    },
+    {
+      "input": "overweight",
+      "output": "obese"
+    },
+    {
+      "input": "rate",
+      "output": "evaluate"
+    },
+    {
+      "input": "courageous",
+      "output": "brave"
+    },
+    {
+      "input": "stay",
+      "output": "remain"
+    },
+    {
+      "input": "stable",
+      "output": "steady"
+    },
+    {
+      "input": "side",
+      "output": "edge"
+    },
+    {
+      "input": "bomb",
+      "output": "explosive"
+    },
+    {
+      "input": "total",
+      "output": "complete"
+    },
+    {
+      "input": "rigorous",
+      "output": "strict"
+    },
+    {
+      "input": "student",
+      "output": "learner"
+    },
+    {
+      "input": "circulate",
+      "output": "distribute"
+    },
+    {
+      "input": "sacred",
+      "output": "holy"
+    },
+    {
+      "input": "busy",
+      "output": "occupied"
+    },
+    {
+      "input": "prior",
+      "output": "previous"
+    },
+    {
+      "input": "taste",
+      "output": "flavor"
+    },
+    {
+      "input": "accomplishment",
+      "output": "achievement"
+    },
+    {
+      "input": "soft",
+      "output": "gentle"
+    },
+    {
+      "input": "frivolous",
+      "output": "trivial"
+    },
+    {
+      "input": "elaborate",
+      "output": "detailed"
+    },
+    {
+      "input": "famed",
+      "output": "renowned"
+    },
+    {
+      "input": "tract",
+      "output": "draw"
+    },
+    {
+      "input": "celestial",
+      "output": "heavenly"
+    },
+    {
+      "input": "authentic",
+      "output": "genuine"
+    },
+    {
+      "input": "trouble",
+      "output": "problem"
+    },
+    {
+      "input": "striking",
+      "output": "impressive"
+    },
+    {
+      "input": "style",
+      "output": "fashion"
+    },
+    {
+      "input": "chief",
+      "output": "leader"
+    },
+    {
+      "input": "clean",
+      "output": "tidy"
+    },
+    {
+      "input": "restore",
+      "output": "renew"
+    },
+    {
+      "input": "fence",
+      "output": "barrier"
+    },
+    {
+      "input": "turmoil",
+      "output": "chaos"
+    }
+  ],
+  "pool": [
+    {
+      "input": "notion",
+      "output": "idea"
+    },
+    {
+      "input": "remainder",
+      "output": "residue"
+    },
+    {
+      "input": "spot",
+      "output": "mark"
+    },
+    {
+      "input": "division",
+      "output": "separation"
+    },
+    {
+      "input": "relieve",
+      "output": "alleviate"
+    },
+    {
+      "input": "customs",
+      "output": "traditions"
+    },
+    {
+      "input": "lively",
+      "output": "vibrant"
+    },
+    {
+      "input": "encounter",
+      "output": "meet"
+    },
+    {
+      "input": "average",
+      "output": "normal"
+    },
+    {
+      "input": "dirty",
+      "output": "filthy"
+    },
+    {
+      "input": "extensive",
+      "output": "comprehensive"
+    },
+    {
+      "input": "thorough",
+      "output": "comprehensive"
+    },
+    {
+      "input": "resignation",
+      "output": "departure"
+    },
+    {
+      "input": "dual",
+      "output": "double"
+    },
+    {
+      "input": "descent",
+      "output": "downfall"
+    },
+    {
+      "input": "borrow",
+      "output": "lend"
+    },
+    {
+      "input": "band",
+      "output": "group"
+    },
+    {
+      "input": "charming",
+      "output": "captivating"
+    },
+    {
+      "input": "mark",
+      "output": "grade"
+    },
+    {
+      "input": "acceptance",
+      "output": "approval"
+    },
+    {
+      "input": "alive",
+      "output": "living"
+    },
+    {
+      "input": "registration",
+      "output": "enrollment"
+    },
+    {
+      "input": "depict",
+      "output": "illustrate"
+    },
+    {
+      "input": "shiny",
+      "output": "glossy"
+    },
+    {
+      "input": "cartoon",
+      "output": "animation"
+    },
+    {
+      "input": "proof",
+      "output": "evidence"
+    },
+    {
+      "input": "purple",
+      "output": "violet"
+    },
+    {
+      "input": "rugged",
+      "output": "rough"
+    },
+    {
+      "input": "solitary",
+      "output": "lonely"
+    },
+    {
+      "input": "ask",
+      "output": "inquire"
+    },
+    {
+      "input": "saw",
+      "output": "observed"
+    },
+    {
+      "input": "reinforcement",
+      "output": "strengthening"
+    },
+    {
+      "input": "level",
+      "output": "stage"
+    },
+    {
+      "input": "consistent",
+      "output": "steady"
+    },
+    {
+      "input": "witness",
+      "output": "observe"
+    },
+    {
+      "input": "devoid",
+      "output": "lacking"
+    },
+    {
+      "input": "move",
+      "output": "shift"
+    },
+    {
+      "input": "deceptive",
+      "output": "misleading"
+    },
+    {
+      "input": "run",
+      "output": "sprint"
+    },
+    {
+      "input": "ease",
+      "output": "comfort"
+    },
+    {
+      "input": "gesture",
+      "output": "motion"
+    },
+    {
+      "input": "official",
+      "output": "formal"
+    },
+    {
+      "input": "hungry",
+      "output": "starving"
+    },
+    {
+      "input": "substitution",
+      "output": "replacement"
+    },
+    {
+      "input": "big",
+      "output": "large"
+    },
+    {
+      "input": "reward",
+      "output": "prize"
+    },
+    {
+      "input": "echo",
+      "output": "repeat"
+    },
+    {
+      "input": "react",
+      "output": "respond"
+    },
+    {
+      "input": "ambiguous",
+      "output": "unclear"
+    },
+    {
+      "input": "disbelief",
+      "output": "skepticism"
+    },
+    {
+      "input": "may",
+      "output": "might"
+    },
+    {
+      "input": "animal",
+      "output": "creature"
+    },
+    {
+      "input": "mathematical",
+      "output": "numerical"
+    },
+    {
+      "input": "height",
+      "output": "altitude"
+    },
+    {
+      "input": "humor",
+      "output": "comedy"
+    },
+    {
+      "input": "stake",
+      "output": "risk"
+    },
+    {
+      "input": "humble",
+      "output": "modest"
+    },
+    {
+      "input": "entire",
+      "output": "whole"
+    },
+    {
+      "input": "lapse",
+      "output": "slip"
+    },
+    {
+      "input": "inspire",
+      "output": "motivate"
+    },
+    {
+      "input": "intricate",
+      "output": "complex"
+    },
+    {
+      "input": "consequence",
+      "output": "result"
+    },
+    {
+      "input": "imaginable",
+      "output": "conceivable"
+    },
+    {
+      "input": "vivid",
+      "output": "bright"
+    },
+    {
+      "input": "authoritative",
+      "output": "commanding"
+    },
+    {
+      "input": "follow",
+      "output": "pursue"
+    },
+    {
+      "input": "junction",
+      "output": "intersection"
+    },
+    {
+      "input": "normal",
+      "output": "regular"
+    },
+    {
+      "input": "substitute",
+      "output": "replace"
+    },
+    {
+      "input": "reckon",
+      "output": "estimate"
+    },
+    {
+      "input": "proxy",
+      "output": "substitute"
+    },
+    {
+      "input": "close",
+      "output": "near"
+    },
+    {
+      "input": "parallel",
+      "output": "concurrent"
+    },
+    {
+      "input": "dot",
+      "output": "point"
+    },
+    {
+      "input": "touch",
+      "output": "feel"
+    },
+    {
+      "input": "intrinsic",
+      "output": "inherent"
+    },
+    {
+      "input": "glitter",
+      "output": "sparkle"
+    },
+    {
+      "input": "ladder",
+      "output": "steps"
+    },
+    {
+      "input": "onslaught",
+      "output": "assault"
+    },
+    {
+      "input": "wide",
+      "output": "broad"
+    },
+    {
+      "input": "cross",
+      "output": "traverse"
+    },
+    {
+      "input": "undercover",
+      "output": "covert"
+    },
+    {
+      "input": "imagine",
+      "output": "visualize"
+    },
+    {
+      "input": "best",
+      "output": "superior"
+    },
+    {
+      "input": "border",
+      "output": "boundary"
+    },
+    {
+      "input": "sensible",
+      "output": "reasonable"
+    },
+    {
+      "input": "resist",
+      "output": "oppose"
+    },
+    {
+      "input": "wasteful",
+      "output": "extravagant"
+    },
+    {
+      "input": "faculty",
+      "output": "staff"
+    },
+    {
+      "input": "improve",
+      "output": "enhance"
+    },
+    {
+      "input": "reserved",
+      "output": "restrained"
+    },
+    {
+      "input": "propel",
+      "output": "drive"
+    },
+    {
+      "input": "dwell",
+      "output": "reside"
+    },
+    {
+      "input": "extreme",
+      "output": "intense"
+    },
+    {
+      "input": "timid",
+      "output": "shy"
+    },
+    {
+      "input": "laundry",
+      "output": "washing"
+    },
+    {
+      "input": "democracy",
+      "output": "republic"
+    },
+    {
+      "input": "supporting",
+      "output": "backing"
+    },
+    {
+      "input": "universal",
+      "output": "global"
+    },
+    {
+      "input": "uncertainty",
+      "output": "doubt"
+    },
+    {
+      "input": "constitutional",
+      "output": "legal"
+    },
+    {
+      "input": "warm",
+      "output": "hot"
+    },
+    {
+      "input": "combine",
+      "output": "merge"
+    },
+    {
+      "input": "needy",
+      "output": "dependent"
+    },
+    {
+      "input": "broad",
+      "output": "wide"
+    },
+    {
+      "input": "controller",
+      "output": "remote"
+    },
+    {
+      "input": "competition",
+      "output": "contest"
+    },
+    {
+      "input": "symbol",
+      "output": "sign"
+    },
+    {
+      "input": "deceased",
+      "output": "dead"
+    },
+    {
+      "input": "aggregation",
+      "output": "collection"
+    },
+    {
+      "input": "main",
+      "output": "primary"
+    },
+    {
+      "input": "pot",
+      "output": "pan"
+    },
+    {
+      "input": "examine",
+      "output": "inspect"
+    },
+    {
+      "input": "watch",
+      "output": "observe"
+    },
+    {
+      "input": "profound",
+      "output": "deep"
+    },
+    {
+      "input": "honest",
+      "output": "truthful"
+    },
+    {
+      "input": "pump",
+      "output": "inflate"
+    },
+    {
+      "input": "unfamiliar",
+      "output": "unknown"
+    },
+    {
+      "input": "rescind",
+      "output": "revoke"
+    },
+    {
+      "input": "damp",
+      "output": "moist"
+    },
+    {
+      "input": "forgiveness",
+      "output": "pardon"
+    },
+    {
+      "input": "failure",
+      "output": "defeat"
+    },
+    {
+      "input": "vapor",
+      "output": "steam"
+    },
+    {
+      "input": "surprised",
+      "output": "astonished"
+    },
+    {
+      "input": "second",
+      "output": "minute"
+    },
+    {
+      "input": "buying",
+      "output": "purchasing"
+    },
+    {
+      "input": "habitual",
+      "output": "routine"
+    },
+    {
+      "input": "stop",
+      "output": "halt"
+    },
+    {
+      "input": "rear",
+      "output": "back"
+    },
+    {
+      "input": "index",
+      "output": "catalogue"
+    },
+    {
+      "input": "reserve",
+      "output": "book"
+    },
+    {
+      "input": "remaining",
+      "output": "leftover"
+    },
+    {
+      "input": "engage",
+      "output": "involve"
+    },
+    {
+      "input": "original",
+      "output": "unique"
+    },
+    {
+      "input": "emit",
+      "output": "release"
+    },
+    {
+      "input": "plan",
+      "output": "strategy"
+    },
+    {
+      "input": "polar",
+      "output": "opposite"
+    },
+    {
+      "input": "demand",
+      "output": "request"
+    },
+    {
+      "input": "energetic",
+      "output": "vigorous"
+    },
+    {
+      "input": "excited",
+      "output": "enthusiastic"
+    },
+    {
+      "input": "adaptation",
+      "output": "adjustment"
+    },
+    {
+      "input": "fracture",
+      "output": "break"
+    },
+    {
+      "input": "physical",
+      "output": "bodily"
+    },
+    {
+      "input": "statue",
+      "output": "sculpture"
+    },
+    {
+      "input": "command",
+      "output": "order"
+    },
+    {
+      "input": "put",
+      "output": "place"
+    },
+    {
+      "input": "develop",
+      "output": "grow"
+    },
+    {
+      "input": "rescue",
+      "output": "save"
+    },
+    {
+      "input": "obvious",
+      "output": "clear"
+    },
+    {
+      "input": "glass",
+      "output": "cup"
+    },
+    {
+      "input": "sex",
+      "output": "gender"
+    },
+    {
+      "input": "settlement",
+      "output": "colony"
+    },
+    {
+      "input": "misrepresent",
+      "output": "distort"
+    },
+    {
+      "input": "concerned",
+      "output": "worried"
+    },
+    {
+      "input": "necessary",
+      "output": "essential"
+    },
+    {
+      "input": "ascertain",
+      "output": "determine"
+    },
+    {
+      "input": "economic",
+      "output": "financial"
+    },
+    {
+      "input": "model",
+      "output": "example"
+    },
+    {
+      "input": "mode",
+      "output": "method"
+    },
+    {
+      "input": "fly",
+      "output": "soar"
+    },
+    {
+      "input": "relative",
+      "output": "kin"
+    },
+    {
+      "input": "foot",
+      "output": "leg"
+    },
+    {
+      "input": "cap",
+      "output": "hat"
+    },
+    {
+      "input": "religious",
+      "output": "spiritual"
+    },
+    {
+      "input": "recognise",
+      "output": "identify"
+    },
+    {
+      "input": "shine",
+      "output": "glow"
+    },
+    {
+      "input": "identical",
+      "output": "similar"
+    },
+    {
+      "input": "pattern",
+      "output": "design"
+    },
+    {
+      "input": "can",
+      "output": "able"
+    },
+    {
+      "input": "clear",
+      "output": "transparent"
+    },
+    {
+      "input": "foundation",
+      "output": "base"
+    },
+    {
+      "input": "money",
+      "output": "cash"
+    },
+    {
+      "input": "cost",
+      "output": "price"
+    },
+    {
+      "input": "boring",
+      "output": "dull"
+    },
+    {
+      "input": "incur",
+      "output": "sustain"
+    },
+    {
+      "input": "cast",
+      "output": "throw"
+    },
+    {
+      "input": "assign",
+      "output": "allocate"
+    },
+    {
+      "input": "affinity",
+      "output": "liking"
+    },
+    {
+      "input": "prepare",
+      "output": "ready"
+    },
+    {
+      "input": "ending",
+      "output": "conclusion"
+    },
+    {
+      "input": "legal",
+      "output": "lawful"
+    },
+    {
+      "input": "unfortunate",
+      "output": "unlucky"
+    },
+    {
+      "input": "impression",
+      "output": "perception"
+    },
+    {
+      "input": "impair",
+      "output": "damage"
+    },
+    {
+      "input": "heart",
+      "output": "cardiac"
+    },
+    {
+      "input": "precious",
+      "output": "valuable"
+    },
+    {
+      "input": "clever",
+      "output": "ingenious"
+    },
+    {
+      "input": "meticulous",
+      "output": "detailed"
+    },
+    {
+      "input": "sufficient",
+      "output": "enough"
+    },
+    {
+      "input": "endeavor",
+      "output": "effort"
+    },
+    {
+      "input": "smooth",
+      "output": "sleek"
+    },
+    {
+      "input": "guard",
+      "output": "protect"
+    },
+    {
+      "input": "typical",
+      "output": "usual"
+    },
+    {
+      "input": "classical",
+      "output": "traditional"
+    },
+    {
+      "input": "spend",
+      "output": "expend"
+    },
+    {
+      "input": "interruption",
+      "output": "disruption"
+    },
+    {
+      "input": "write",
+      "output": "compose"
+    },
+    {
+      "input": "competent",
+      "output": "capable"
+    },
+    {
+      "input": "unaware",
+      "output": "ignorant"
+    },
+    {
+      "input": "familiar",
+      "output": "known"
+    },
+    {
+      "input": "native",
+      "output": "indigenous"
+    },
+    {
+      "input": "repeal",
+      "output": "revoke"
+    },
+    {
+      "input": "lonely",
+      "output": "isolated"
+    },
+    {
+      "input": "liquid",
+      "output": "fluid"
+    },
+    {
+      "input": "rare",
+      "output": "uncommon"
+    },
+    {
+      "input": "solid",
+      "output": "firm"
+    },
+    {
+      "input": "sanction",
+      "output": "approve"
+    },
+    {
+      "input": "call",
+      "output": "contact"
+    },
+    {
+      "input": "scandal",
+      "output": "controversy"
+    },
+    {
+      "input": "filthy",
+      "output": "dirty"
+    },
+    {
+      "input": "maximum",
+      "output": "peak"
+    },
+    {
+      "input": "secure",
+      "output": "safe"
+    },
+    {
+      "input": "integrate",
+      "output": "combine"
+    },
+    {
+      "input": "lengthy",
+      "output": "long"
+    },
+    {
+      "input": "arbitration",
+      "output": "mediation"
+    },
+    {
+      "input": "exhaustive",
+      "output": "comprehensive"
+    },
+    {
+      "input": "dumb",
+      "output": "stupid"
+    },
+    {
+      "input": "indicate",
+      "output": "signify"
+    },
+    {
+      "input": "gaming",
+      "output": "playing"
+    },
+    {
+      "input": "pigeon",
+      "output": "dove"
+    },
+    {
+      "input": "trader",
+      "output": "merchant"
+    },
+    {
+      "input": "instruction",
+      "output": "guidance"
+    },
+    {
+      "input": "knowledge",
+      "output": "wisdom"
+    },
+    {
+      "input": "guy",
+      "output": "man"
+    },
+    {
+      "input": "spectacular",
+      "output": "impressive"
+    },
+    {
+      "input": "version",
+      "output": "edition"
+    },
+    {
+      "input": "matter",
+      "output": "issue"
+    },
+    {
+      "input": "foremost",
+      "output": "primary"
+    },
+    {
+      "input": "provincial",
+      "output": "regional"
+    },
+    {
+      "input": "conditional",
+      "output": "dependent"
+    },
+    {
+      "input": "heated",
+      "output": "warm"
+    },
+    {
+      "input": "privilege",
+      "output": "advantage"
+    },
+    {
+      "input": "lucky",
+      "output": "fortunate"
+    },
+    {
+      "input": "stupid",
+      "output": "foolish"
+    },
+    {
+      "input": "government",
+      "output": "administration"
+    },
+    {
+      "input": "finished",
+      "output": "completed"
+    },
+    {
+      "input": "classic",
+      "output": "traditional"
+    },
+    {
+      "input": "amusing",
+      "output": "funny"
+    },
+    {
+      "input": "cover",
+      "output": "protect"
+    },
+    {
+      "input": "reckless",
+      "output": "careless"
+    },
+    {
+      "input": "cryptic",
+      "output": "mysterious"
+    },
+    {
+      "input": "attain",
+      "output": "achieve"
+    },
+    {
+      "input": "draw",
+      "output": "sketch"
+    },
+    {
+      "input": "elevation",
+      "output": "altitude"
+    },
+    {
+      "input": "gentle",
+      "output": "soft"
+    },
+    {
+      "input": "tale",
+      "output": "story"
+    },
+    {
+      "input": "scenic",
+      "output": "picturesque"
+    },
+    {
+      "input": "spurious",
+      "output": "false"
+    },
+    {
+      "input": "elementary",
+      "output": "primary"
+    },
+    {
+      "input": "implement",
+      "output": "execute"
+    },
+    {
+      "input": "lay",
+      "output": "place"
+    },
+    {
+      "input": "stag",
+      "output": "buck"
+    },
+    {
+      "input": "recreation",
+      "output": "leisure"
+    },
+    {
+      "input": "notice",
+      "output": "observe"
+    },
+    {
+      "input": "effect",
+      "output": "impact"
+    },
+    {
+      "input": "weigh",
+      "output": "measure"
+    },
+    {
+      "input": "productive",
+      "output": "efficient"
+    },
+    {
+      "input": "theatre",
+      "output": "cinema"
+    },
+    {
+      "input": "adjunct",
+      "output": "supplemental"
+    },
+    {
+      "input": "rich",
+      "output": "wealthy"
+    },
+    {
+      "input": "accent",
+      "output": "pronunciation"
+    },
+    {
+      "input": "enigmatic",
+      "output": "mysterious"
+    },
+    {
+      "input": "sky",
+      "output": "heavens"
+    },
+    {
+      "input": "affluent",
+      "output": "wealthy"
+    },
+    {
+      "input": "expert",
+      "output": "specialist"
+    },
+    {
+      "input": "estimation",
+      "output": "approximation"
+    },
+    {
+      "input": "problematic",
+      "output": "troublesome"
+    },
+    {
+      "input": "gray",
+      "output": "grey"
+    },
+    {
+      "input": "conspicuous",
+      "output": "noticeable"
+    },
+    {
+      "input": "urge",
+      "output": "encourage"
+    },
+    {
+      "input": "formation",
+      "output": "structure"
+    },
+    {
+      "input": "laud",
+      "output": "praise"
+    },
+    {
+      "input": "avail",
+      "output": "provide"
+    },
+    {
+      "input": "black",
+      "output": "dark"
+    },
+    {
+      "input": "visual",
+      "output": "graphic"
+    },
+    {
+      "input": "mock",
+      "output": "ridicule"
+    },
+    {
+      "input": "post",
+      "output": "mail"
+    },
+    {
+      "input": "purpose",
+      "output": "aim"
+    },
+    {
+      "input": "dive",
+      "output": "plunge"
+    },
+    {
+      "input": "dramatic",
+      "output": "theatrical"
+    },
+    {
+      "input": "accomplish",
+      "output": "achieve"
+    },
+    {
+      "input": "continuous",
+      "output": "uninterrupted"
+    },
+    {
+      "input": "depart",
+      "output": "leave"
+    },
+    {
+      "input": "artillery",
+      "output": "cannon"
+    },
+    {
+      "input": "comic",
+      "output": "funny"
+    },
+    {
+      "input": "extract",
+      "output": "remove"
+    },
+    {
+      "input": "involve",
+      "output": "engage"
+    },
+    {
+      "input": "air",
+      "output": "atmosphere"
+    },
+    {
+      "input": "hand",
+      "output": "palm"
+    },
+    {
+      "input": "resistance",
+      "output": "opposition"
+    },
+    {
+      "input": "packed",
+      "output": "full"
+    },
+    {
+      "input": "dependent",
+      "output": "reliant"
+    },
+    {
+      "input": "heap",
+      "output": "pile"
+    },
+    {
+      "input": "pace",
+      "output": "speed"
+    },
+    {
+      "input": "feeble",
+      "output": "weak"
+    },
+    {
+      "input": "telephone",
+      "output": "phone"
+    },
+    {
+      "input": "noteworthy",
+      "output": "significant"
+    },
+    {
+      "input": "square",
+      "output": "rectangle"
+    },
+    {
+      "input": "spring",
+      "output": "autumn"
+    },
+    {
+      "input": "null",
+      "output": "void"
+    },
+    {
+      "input": "tolerant",
+      "output": "patient"
+    },
+    {
+      "input": "germ",
+      "output": "bacteria"
+    },
+    {
+      "input": "beautiful",
+      "output": "gorgeous"
+    },
+    {
+      "input": "live",
+      "output": "reside"
+    },
+    {
+      "input": "honesty",
+      "output": "integrity"
+    },
+    {
+      "input": "spirited",
+      "output": "energetic"
+    },
+    {
+      "input": "functionality",
+      "output": "utility"
+    },
+    {
+      "input": "widespread",
+      "output": "prevalent"
+    },
+    {
+      "input": "commute",
+      "output": "travel"
+    },
+    {
+      "input": "standard",
+      "output": "normal"
+    },
+    {
+      "input": "machine",
+      "output": "device"
+    },
+    {
+      "input": "tool",
+      "output": "instrument"
+    },
+    {
+      "input": "calm",
+      "output": "peaceful"
+    },
+    {
+      "input": "distinct",
+      "output": "unique"
+    },
+    {
+      "input": "volatile",
+      "output": "unstable"
+    },
+    {
+      "input": "fashionable",
+      "output": "stylish"
+    },
+    {
+      "input": "string",
+      "output": "cord"
+    },
+    {
+      "input": "propagate",
+      "output": "spread"
+    },
+    {
+      "input": "distinctive",
+      "output": "unique"
+    },
+    {
+      "input": "maintain",
+      "output": "sustain"
+    },
+    {
+      "input": "hoard",
+      "output": "accumulate"
+    },
+    {
+      "input": "great",
+      "output": "excellent"
+    },
+    {
+      "input": "sample",
+      "output": "example"
+    },
+    {
+      "input": "aggregate",
+      "output": "collective"
+    },
+    {
+      "input": "series",
+      "output": "sequence"
+    },
+    {
+      "input": "origin",
+      "output": "source"
+    },
+    {
+      "input": "sluggish",
+      "output": "slow"
+    },
+    {
+      "input": "diverse",
+      "output": "varied"
+    },
+    {
+      "input": "susceptible",
+      "output": "vulnerable"
+    },
+    {
+      "input": "reject",
+      "output": "decline"
+    },
+    {
+      "input": "illicit",
+      "output": "illegal"
+    },
+    {
+      "input": "trim",
+      "output": "neat"
+    },
+    {
+      "input": "potent",
+      "output": "powerful"
+    },
+    {
+      "input": "honour",
+      "output": "respect"
+    },
+    {
+      "input": "retired",
+      "output": "inactive"
+    },
+    {
+      "input": "graphic",
+      "output": "visual"
+    },
+    {
+      "input": "intend",
+      "output": "plan"
+    },
+    {
+      "input": "figure",
+      "output": "shape"
+    },
+    {
+      "input": "healer",
+      "output": "doctor"
+    },
+    {
+      "input": "study",
+      "output": "learn"
+    },
+    {
+      "input": "sew",
+      "output": "stitch"
+    },
+    {
+      "input": "strict",
+      "output": "rigid"
+    },
+    {
+      "input": "high",
+      "output": "tall"
+    },
+    {
+      "input": "regional",
+      "output": "local"
+    },
+    {
+      "input": "eager",
+      "output": "enthusiastic"
+    },
+    {
+      "input": "lands",
+      "output": "territories"
+    },
+    {
+      "input": "equal",
+      "output": "equivalent"
+    },
+    {
+      "input": "poem",
+      "output": "verse"
+    },
+    {
+      "input": "passion",
+      "output": "enthusiasm"
+    },
+    {
+      "input": "bold",
+      "output": "daring"
+    },
+    {
+      "input": "fat",
+      "output": "obese"
+    },
+    {
+      "input": "receive",
+      "output": "get"
+    },
+    {
+      "input": "bout",
+      "output": "match"
+    },
+    {
+      "input": "mart",
+      "output": "store"
+    },
+    {
+      "input": "bible",
+      "output": "scripture"
+    },
+    {
+      "input": "generate",
+      "output": "produce"
+    },
+    {
+      "input": "statement",
+      "output": "declaration"
+    },
+    {
+      "input": "shady",
+      "output": "suspicious"
+    },
+    {
+      "input": "virtuous",
+      "output": "righteous"
+    },
+    {
+      "input": "wind",
+      "output": "breeze"
+    },
+    {
+      "input": "tilt",
+      "output": "lean"
+    },
+    {
+      "input": "dose",
+      "output": "amount"
+    },
+    {
+      "input": "keen",
+      "output": "eager"
+    },
+    {
+      "input": "vital",
+      "output": "essential"
+    },
+    {
+      "input": "runaway",
+      "output": "flee"
+    },
+    {
+      "input": "tone",
+      "output": "pitch"
+    },
+    {
+      "input": "counterpart",
+      "output": "equivalent"
+    },
+    {
+      "input": "far",
+      "output": "distant"
+    },
+    {
+      "input": "condone",
+      "output": "approve"
+    },
+    {
+      "input": "peaceful",
+      "output": "tranquil"
+    },
+    {
+      "input": "hug",
+      "output": "embrace"
+    },
+    {
+      "input": "surprising",
+      "output": "astonishing"
+    },
+    {
+      "input": "ordinance",
+      "output": "law"
+    },
+    {
+      "input": "devout",
+      "output": "religious"
+    },
+    {
+      "input": "amplitude",
+      "output": "magnitude"
+    },
+    {
+      "input": "splendid",
+      "output": "magnificent"
+    },
+    {
+      "input": "commentary",
+      "output": "analysis"
+    },
+    {
+      "input": "eye",
+      "output": "pupil"
+    },
+    {
+      "input": "poignant",
+      "output": "touching"
+    },
+    {
+      "input": "concern",
+      "output": "worry"
+    },
+    {
+      "input": "dedicated",
+      "output": "committed"
+    },
+    {
+      "input": "target",
+      "output": "goal"
+    },
+    {
+      "input": "harsh",
+      "output": "severe"
+    },
+    {
+      "input": "acquire",
+      "output": "obtain"
+    },
+    {
+      "input": "informative",
+      "output": "educational"
+    },
+    {
+      "input": "contiguous",
+      "output": "adjacent"
+    },
+    {
+      "input": "inspection",
+      "output": "examination"
+    },
+    {
+      "input": "mental",
+      "output": "psychological"
+    },
+    {
+      "input": "forecast",
+      "output": "prediction"
+    },
+    {
+      "input": "aura",
+      "output": "atmosphere"
+    },
+    {
+      "input": "sewing",
+      "output": "stitching"
+    },
+    {
+      "input": "expression",
+      "output": "gesture"
+    },
+    {
+      "input": "cigarette",
+      "output": "smoke"
+    },
+    {
+      "input": "challenger",
+      "output": "competitor"
+    },
+    {
+      "input": "confirmation",
+      "output": "affirmation"
+    },
+    {
+      "input": "defy",
+      "output": "resist"
+    },
+    {
+      "input": "case",
+      "output": "scenario"
+    },
+    {
+      "input": "wealthy",
+      "output": "rich"
+    },
+    {
+      "input": "lackluster",
+      "output": "dull"
+    },
+    {
+      "input": "layer",
+      "output": "tier"
+    },
+    {
+      "input": "wardrobe",
+      "output": "closet"
+    },
+    {
+      "input": "havoc",
+      "output": "chaos"
+    },
+    {
+      "input": "quality",
+      "output": "standard"
+    },
+    {
+      "input": "orthodox",
+      "output": "traditional"
+    },
+    {
+      "input": "closed",
+      "output": "shut"
+    },
+    {
+      "input": "substantive",
+      "output": "material"
+    },
+    {
+      "input": "costly",
+      "output": "expensive"
+    },
+    {
+      "input": "stark",
+      "output": "bare"
+    },
+    {
+      "input": "radical",
+      "output": "extreme"
+    },
+    {
+      "input": "glory",
+      "output": "honor"
+    },
+    {
+      "input": "treaty",
+      "output": "agreement"
+    },
+    {
+      "input": "gorgeous",
+      "output": "stunning"
+    },
+    {
+      "input": "mansion",
+      "output": "estate"
+    },
+    {
+      "input": "challenge",
+      "output": "difficulty"
+    },
+    {
+      "input": "disposition",
+      "output": "temperament"
+    },
+    {
+      "input": "peculiar",
+      "output": "strange"
+    },
+    {
+      "input": "report",
+      "output": "document"
+    },
+    {
+      "input": "compete",
+      "output": "contest"
+    },
+    {
+      "input": "unable",
+      "output": "incapable"
+    },
+    {
+      "input": "begin",
+      "output": "start"
+    },
+    {
+      "input": "tart",
+      "output": "sour"
+    },
+    {
+      "input": "complement",
+      "output": "praise"
+    },
+    {
+      "input": "bitter",
+      "output": "sour"
+    },
+    {
+      "input": "supply",
+      "output": "provide"
+    },
+    {
+      "input": "sore",
+      "output": "painful"
+    },
+    {
+      "input": "disadvantage",
+      "output": "drawback"
+    },
+    {
+      "input": "manifest",
+      "output": "display"
+    },
+    {
+      "input": "betray",
+      "output": "deceive"
+    },
+    {
+      "input": "robust",
+      "output": "sturdy"
+    },
+    {
+      "input": "imitate",
+      "output": "mimic"
+    },
+    {
+      "input": "purchase",
+      "output": "buy"
+    },
+    {
+      "input": "noisy",
+      "output": "loud"
+    },
+    {
+      "input": "pointer",
+      "output": "indicator"
+    },
+    {
+      "input": "seasonal",
+      "output": "periodic"
+    },
+    {
+      "input": "senseless",
+      "output": "meaningless"
+    },
+    {
+      "input": "considerable",
+      "output": "significant"
+    },
+    {
+      "input": "divine",
+      "output": "heavenly"
+    },
+    {
+      "input": "kill",
+      "output": "murder"
+    },
+    {
+      "input": "enthusiastic",
+      "output": "passionate"
+    },
+    {
+      "input": "deliberate",
+      "output": "intentional"
+    },
+    {
+      "input": "distress",
+      "output": "suffering"
+    },
+    {
+      "input": "hop",
+      "output": "jump"
+    },
+    {
+      "input": "succeed",
+      "output": "achieve"
+    },
+    {
+      "input": "disposed",
+      "output": "inclined"
+    },
+    {
+      "input": "valley",
+      "output": "gorge"
+    },
+    {
+      "input": "purge",
+      "output": "cleanse"
+    },
+    {
+      "input": "trail",
+      "output": "path"
+    },
+    {
+      "input": "stray",
+      "output": "wander"
+    },
+    {
+      "input": "sum",
+      "output": "total"
+    },
+    {
+      "input": "vast",
+      "output": "immense"
+    },
+    {
+      "input": "drum",
+      "output": "percussion"
+    },
+    {
+      "input": "pale",
+      "output": "fair"
+    },
+    {
+      "input": "alone",
+      "output": "solitary"
+    },
+    {
+      "input": "pact",
+      "output": "agreement"
+    },
+    {
+      "input": "absolute",
+      "output": "definite"
+    },
+    {
+      "input": "nervous",
+      "output": "anxious"
+    },
+    {
+      "input": "enforce",
+      "output": "implement"
+    },
+    {
+      "input": "transfer",
+      "output": "move"
+    },
+    {
+      "input": "pursuit",
+      "output": "chase"
+    },
+    {
+      "input": "enormous",
+      "output": "huge"
+    },
+    {
+      "input": "mold",
+      "output": "shape"
+    },
+    {
+      "input": "conceive",
+      "output": "imagine"
+    },
+    {
+      "input": "bottom",
+      "output": "base"
+    },
+    {
+      "input": "groom",
+      "output": "bride"
+    },
+    {
+      "input": "differential",
+      "output": "complex"
+    },
+    {
+      "input": "awe",
+      "output": "wonder"
+    },
+    {
+      "input": "uneven",
+      "output": "irregular"
+    },
+    {
+      "input": "strip",
+      "output": "remove"
+    },
+    {
+      "input": "backup",
+      "output": "support"
+    },
+    {
+      "input": "goodbye",
+      "output": "farewell"
+    },
+    {
+      "input": "annoyance",
+      "output": "irritation"
+    },
+    {
+      "input": "monarch",
+      "output": "sovereign"
+    },
+    {
+      "input": "cherish",
+      "output": "treasure"
+    },
+    {
+      "input": "garner",
+      "output": "collect"
+    },
+    {
+      "input": "overdue",
+      "output": "late"
+    },
+    {
+      "input": "sour",
+      "output": "tart"
+    },
+    {
+      "input": "follower",
+      "output": "disciple"
+    },
+    {
+      "input": "canonical",
+      "output": "standardized"
+    },
+    {
+      "input": "measure",
+      "output": "gauge"
+    },
+    {
+      "input": "efficacy",
+      "output": "effectiveness"
+    },
+    {
+      "input": "delay",
+      "output": "postpone"
+    },
+    {
+      "input": "adventurous",
+      "output": "daring"
+    },
+    {
+      "input": "practice",
+      "output": "train"
+    },
+    {
+      "input": "depot",
+      "output": "warehouse"
+    },
+    {
+      "input": "explorer",
+      "output": "adventurer"
+    },
+    {
+      "input": "sincere",
+      "output": "honest"
+    },
+    {
+      "input": "test",
+      "output": "exam"
+    },
+    {
+      "input": "lumber",
+      "output": "timber"
+    },
+    {
+      "input": "finish",
+      "output": "complete"
+    },
+    {
+      "input": "accumulation",
+      "output": "collection"
+    },
+    {
+      "input": "prisoner",
+      "output": "inmate"
+    },
+    {
+      "input": "establish",
+      "output": "found"
+    },
+    {
+      "input": "blink",
+      "output": "wink"
+    },
+    {
+      "input": "restoration",
+      "output": "renewal"
+    },
+    {
+      "input": "apparel",
+      "output": "clothing"
+    },
+    {
+      "input": "moderate",
+      "output": "balanced"
+    },
+    {
+      "input": "inconsistent",
+      "output": "unreliable"
+    },
+    {
+      "input": "strain",
+      "output": "stress"
+    },
+    {
+      "input": "urgency",
+      "output": "emergency"
+    },
+    {
+      "input": "confidential",
+      "output": "private"
+    },
+    {
+      "input": "cool",
+      "output": "awesome"
+    },
+    {
+      "input": "contain",
+      "output": "include"
+    },
+    {
+      "input": "coin",
+      "output": "currency"
+    },
+    {
+      "input": "stern",
+      "output": "strict"
+    },
+    {
+      "input": "disguise",
+      "output": "camouflage"
+    },
+    {
+      "input": "drag",
+      "output": "pull"
+    },
+    {
+      "input": "unconscious",
+      "output": "unaware"
+    },
+    {
+      "input": "distressed",
+      "output": "upset"
+    },
+    {
+      "input": "quest",
+      "output": "journey"
+    },
+    {
+      "input": "excessive",
+      "output": "extreme"
+    },
+    {
+      "input": "medal",
+      "output": "award"
+    },
+    {
+      "input": "elevated",
+      "output": "raised"
+    },
+    {
+      "input": "lead",
+      "output": "guide"
+    },
+    {
+      "input": "qualified",
+      "output": "competent"
+    },
+    {
+      "input": "sport",
+      "output": "athletics"
+    },
+    {
+      "input": "dead",
+      "output": "deceased"
+    },
+    {
+      "input": "elder",
+      "output": "older"
+    },
+    {
+      "input": "record",
+      "output": "document"
+    },
+    {
+      "input": "adjust",
+      "output": "modify"
+    },
+    {
+      "input": "coherent",
+      "output": "logical"
+    },
+    {
+      "input": "launching",
+      "output": "initiating"
+    },
+    {
+      "input": "demeanor",
+      "output": "behavior"
+    },
+    {
+      "input": "destructive",
+      "output": "damaging"
+    },
+    {
+      "input": "word",
+      "output": "term"
+    },
+    {
+      "input": "focus",
+      "output": "concentrate"
+    },
+    {
+      "input": "liberal",
+      "output": "progressive"
+    },
+    {
+      "input": "exposed",
+      "output": "uncovered"
+    },
+    {
+      "input": "cheer",
+      "output": "encourage"
+    },
+    {
+      "input": "embrace",
+      "output": "hug"
+    },
+    {
+      "input": "age",
+      "output": "years"
+    },
+    {
+      "input": "shut",
+      "output": "close"
+    },
+    {
+      "input": "notification",
+      "output": "alert"
+    },
+    {
+      "input": "industry",
+      "output": "business"
+    },
+    {
+      "input": "stuff",
+      "output": "things"
+    },
+    {
+      "input": "awkward",
+      "output": "clumsy"
+    },
+    {
+      "input": "add",
+      "output": "increase"
+    },
+    {
+      "input": "grace",
+      "output": "elegance"
+    },
+    {
+      "input": "lavish",
+      "output": "luxurious"
+    },
+    {
+      "input": "truthful",
+      "output": "honest"
+    },
+    {
+      "input": "idle",
+      "output": "inactive"
+    },
+    {
+      "input": "educate",
+      "output": "teach"
+    },
+    {
+      "input": "mesh",
+      "output": "net"
+    },
+    {
+      "input": "way",
+      "output": "route"
+    },
+    {
+      "input": "muscular",
+      "output": "strong"
+    },
+    {
+      "input": "interpretation",
+      "output": "explanation"
+    },
+    {
+      "input": "cure",
+      "output": "heal"
+    },
+    {
+      "input": "correct",
+      "output": "right"
+    },
+    {
+      "input": "coarse",
+      "output": "rough"
+    },
+    {
+      "input": "various",
+      "output": "diverse"
+    },
+    {
+      "input": "teen",
+      "output": "adolescent"
+    },
+    {
+      "input": "assert",
+      "output": "claim"
+    },
+    {
+      "input": "vulgar",
+      "output": "obscene"
+    },
+    {
+      "input": "gang",
+      "output": "crew"
+    },
+    {
+      "input": "dissolution",
+      "output": "termination"
+    },
+    {
+      "input": "innovation",
+      "output": "invention"
+    },
+    {
+      "input": "reduce",
+      "output": "decrease"
+    },
+    {
+      "input": "limited",
+      "output": "restricted"
+    },
+    {
+      "input": "venture",
+      "output": "adventure"
+    },
+    {
+      "input": "mighty",
+      "output": "powerful"
+    },
+    {
+      "input": "concentrate",
+      "output": "focus"
+    },
+    {
+      "input": "zip",
+      "output": "unzip"
+    },
+    {
+      "input": "sandy",
+      "output": "gritty"
+    },
+    {
+      "input": "like",
+      "output": "enjoy"
+    },
+    {
+      "input": "advise",
+      "output": "recommend"
+    },
+    {
+      "input": "estimate",
+      "output": "approximate"
+    },
+    {
+      "input": "undefined",
+      "output": "ambiguous"
+    },
+    {
+      "input": "express",
+      "output": "convey"
+    },
+    {
+      "input": "perpendicular",
+      "output": "vertical"
+    },
+    {
+      "input": "experience",
+      "output": "encounter"
+    },
+    {
+      "input": "pitch",
+      "output": "throw"
+    },
+    {
+      "input": "safe",
+      "output": "secure"
+    },
+    {
+      "input": "inner",
+      "output": "internal"
+    },
+    {
+      "input": "sham",
+      "output": "fraud"
+    },
+    {
+      "input": "prepared",
+      "output": "ready"
+    },
+    {
+      "input": "functioning",
+      "output": "operating"
+    },
+    {
+      "input": "infection",
+      "output": "disease"
+    },
+    {
+      "input": "mediocre",
+      "output": "average"
+    },
+    {
+      "input": "register",
+      "output": "enroll"
+    },
+    {
+      "input": "writer",
+      "output": "author"
+    },
+    {
+      "input": "succinct",
+      "output": "concise"
+    },
+    {
+      "input": "switch",
+      "output": "change"
+    },
+    {
+      "input": "delete",
+      "output": "remove"
+    },
+    {
+      "input": "passive",
+      "output": "inactive"
+    },
+    {
+      "input": "prime",
+      "output": "primary"
+    },
+    {
+      "input": "numerous",
+      "output": "many"
+    },
+    {
+      "input": "bogus",
+      "output": "fake"
+    },
+    {
+      "input": "common",
+      "output": "usual"
+    },
+    {
+      "input": "distinguish",
+      "output": "differentiate"
+    },
+    {
+      "input": "injunction",
+      "output": "prohibition"
+    },
+    {
+      "input": "possible",
+      "output": "feasible"
+    },
+    {
+      "input": "murderous",
+      "output": "lethal"
+    },
+    {
+      "input": "try",
+      "output": "attempt"
+    },
+    {
+      "input": "authorization",
+      "output": "permission"
+    },
+    {
+      "input": "hilarious",
+      "output": "funny"
+    },
+    {
+      "input": "accept",
+      "output": "agree"
+    },
+    {
+      "input": "master",
+      "output": "expert"
+    },
+    {
+      "input": "horizontal",
+      "output": "parallel"
+    },
+    {
+      "input": "attack",
+      "output": "assault"
+    },
+    {
+      "input": "doll",
+      "output": "toy"
+    },
+    {
+      "input": "lining",
+      "output": "covering"
+    },
+    {
+      "input": "anatomy",
+      "output": "physiology"
+    },
+    {
+      "input": "picture",
+      "output": "image"
+    },
+    {
+      "input": "mythical",
+      "output": "legendary"
+    },
+    {
+      "input": "works",
+      "output": "functions"
+    },
+    {
+      "input": "restrain",
+      "output": "constrain"
+    },
+    {
+      "input": "succession",
+      "output": "sequence"
+    },
+    {
+      "input": "inactive",
+      "output": "dormant"
+    },
+    {
+      "input": "icy",
+      "output": "frozen"
+    },
+    {
+      "input": "carnage",
+      "output": "slaughter"
+    },
+    {
+      "input": "separate",
+      "output": "divide"
+    },
+    {
+      "input": "pronounced",
+      "output": "articulated"
+    },
+    {
+      "input": "chain",
+      "output": "link"
+    },
+    {
+      "input": "late",
+      "output": "delayed"
+    },
+    {
+      "input": "exhibit",
+      "output": "display"
+    },
+    {
+      "input": "hefty",
+      "output": "substantial"
+    },
+    {
+      "input": "salvage",
+      "output": "recover"
+    },
+    {
+      "input": "discipline",
+      "output": "control"
+    },
+    {
+      "input": "stripe",
+      "output": "band"
+    },
+    {
+      "input": "grandmother",
+      "output": "grandma"
+    },
+    {
+      "input": "classy",
+      "output": "elegant"
+    },
+    {
+      "input": "judge",
+      "output": "evaluate"
+    },
+    {
+      "input": "solve",
+      "output": "resolve"
+    },
+    {
+      "input": "tolerate",
+      "output": "endure"
+    },
+    {
+      "input": "tackle",
+      "output": "confront"
+    },
+    {
+      "input": "round",
+      "output": "circular"
+    },
+    {
+      "input": "dispatch",
+      "output": "send"
+    },
+    {
+      "input": "victorious",
+      "output": "successful"
+    },
+    {
+      "input": "suit",
+      "output": "outfit"
+    },
+    {
+      "input": "derive",
+      "output": "extract"
+    },
+    {
+      "input": "leak",
+      "output": "drip"
+    },
+    {
+      "input": "hairy",
+      "output": "furry"
+    },
+    {
+      "input": "plain",
+      "output": "simple"
+    },
+    {
+      "input": "comprehensive",
+      "output": "thorough"
+    },
+    {
+      "input": "shore",
+      "output": "coast"
+    },
+    {
+      "input": "integral",
+      "output": "essential"
+    },
+    {
+      "input": "dear",
+      "output": "beloved"
+    },
+    {
+      "input": "retaliation",
+      "output": "revenge"
+    },
+    {
+      "input": "extraordinary",
+      "output": "remarkable"
+    },
+    {
+      "input": "troop",
+      "output": "squad"
+    },
+    {
+      "input": "diffuse",
+      "output": "spread"
+    },
+    {
+      "input": "region",
+      "output": "area"
+    },
+    {
+      "input": "judgment",
+      "output": "assessment"
+    },
+    {
+      "input": "category",
+      "output": "classification"
+    },
+    {
+      "input": "death",
+      "output": "demise"
+    },
+    {
+      "input": "primary",
+      "output": "fundamental"
+    },
+    {
+      "input": "suppose",
+      "output": "assume"
+    },
+    {
+      "input": "reply",
+      "output": "respond"
+    },
+    {
+      "input": "factual",
+      "output": "accurate"
+    },
+    {
+      "input": "similar",
+      "output": "alike"
+    },
+    {
+      "input": "fame",
+      "output": "celebrity"
+    },
+    {
+      "input": "dispose",
+      "output": "discard"
+    },
+    {
+      "input": "order",
+      "output": "command"
+    },
+    {
+      "input": "explain",
+      "output": "clarify"
+    },
+    {
+      "input": "importance",
+      "output": "significance"
+    },
+    {
+      "input": "quaint",
+      "output": "charming"
+    },
+    {
+      "input": "clothing",
+      "output": "apparel"
+    },
+    {
+      "input": "glad",
+      "output": "pleased"
+    },
+    {
+      "input": "say",
+      "output": "speak"
+    },
+    {
+      "input": "eccentric",
+      "output": "unconventional"
+    },
+    {
+      "input": "tired",
+      "output": "exhausted"
+    },
+    {
+      "input": "revival",
+      "output": "renewal"
+    },
+    {
+      "input": "story",
+      "output": "tale"
+    },
+    {
+      "input": "club",
+      "output": "society"
+    },
+    {
+      "input": "prince",
+      "output": "king"
+    },
+    {
+      "input": "characterization",
+      "output": "portrayal"
+    },
+    {
+      "input": "reciprocal",
+      "output": "mutual"
+    },
+    {
+      "input": "expensive",
+      "output": "costly"
+    },
+    {
+      "input": "sure",
+      "output": "certain"
+    },
+    {
+      "input": "legitimate",
+      "output": "lawful"
+    },
+    {
+      "input": "contemplate",
+      "output": "ponder"
+    },
+    {
+      "input": "feel",
+      "output": "sense"
+    },
+    {
+      "input": "amazed",
+      "output": "astonished"
+    },
+    {
+      "input": "usual",
+      "output": "common"
+    },
+    {
+      "input": "triumph",
+      "output": "victory"
+    },
+    {
+      "input": "degree",
+      "output": "diploma"
+    },
+    {
+      "input": "oral",
+      "output": "spoken"
+    },
+    {
+      "input": "grave",
+      "output": "serious"
+    },
+    {
+      "input": "mobile",
+      "output": "portable"
+    },
+    {
+      "input": "caution",
+      "output": "warning"
+    },
+    {
+      "input": "paramount",
+      "output": "supreme"
+    },
+    {
+      "input": "ambition",
+      "output": "aspiration"
+    },
+    {
+      "input": "anniversary",
+      "output": "celebration"
+    },
+    {
+      "input": "gift",
+      "output": "present"
+    },
+    {
+      "input": "inform",
+      "output": "notify"
+    },
+    {
+      "input": "initiative",
+      "output": "proactive"
+    },
+    {
+      "input": "form",
+      "output": "shape"
+    },
+    {
+      "input": "automobile",
+      "output": "car"
+    },
+    {
+      "input": "constitute",
+      "output": "comprise"
+    },
+    {
+      "input": "permanent",
+      "output": "enduring"
+    },
+    {
+      "input": "equipped",
+      "output": "furnished"
+    },
+    {
+      "input": "deem",
+      "output": "consider"
+    },
+    {
+      "input": "designate",
+      "output": "appoint"
+    },
+    {
+      "input": "rush",
+      "output": "hurry"
+    },
+    {
+      "input": "implant",
+      "output": "embed"
+    },
+    {
+      "input": "violet",
+      "output": "purple"
+    },
+    {
+      "input": "minded",
+      "output": "thoughtful"
+    },
+    {
+      "input": "leave",
+      "output": "depart"
+    },
+    {
+      "input": "husband",
+      "output": "spouse"
+    },
+    {
+      "input": "narrative",
+      "output": "story"
+    },
+    {
+      "input": "makeup",
+      "output": "cosmetics"
+    },
+    {
+      "input": "popular",
+      "output": "famous"
+    },
+    {
+      "input": "engagement",
+      "output": "commitment"
+    },
+    {
+      "input": "binary",
+      "output": "digital"
+    },
+    {
+      "input": "stone",
+      "output": "rock"
+    },
+    {
+      "input": "impart",
+      "output": "convey"
+    },
+    {
+      "input": "next",
+      "output": "following"
+    },
+    {
+      "input": "colour",
+      "output": "hue"
+    },
+    {
+      "input": "overt",
+      "output": "explicit"
+    },
+    {
+      "input": "flourish",
+      "output": "thrive"
+    },
+    {
+      "input": "show",
+      "output": "display"
+    },
+    {
+      "input": "propose",
+      "output": "suggest"
+    },
+    {
+      "input": "rid",
+      "output": "remove"
+    },
+    {
+      "input": "cosmic",
+      "output": "universal"
+    },
+    {
+      "input": "odds",
+      "output": "chances"
+    },
+    {
+      "input": "parcel",
+      "output": "package"
+    },
+    {
+      "input": "fight",
+      "output": "battle"
+    },
+    {
+      "input": "realm",
+      "output": "kingdom"
+    },
+    {
+      "input": "bad",
+      "output": "poor"
+    },
+    {
+      "input": "airplane",
+      "output": "aircraft"
+    },
+    {
+      "input": "loud",
+      "output": "noisy"
+    },
+    {
+      "input": "interrupted",
+      "output": "disrupted"
+    },
+    {
+      "input": "helpful",
+      "output": "useful"
+    },
+    {
+      "input": "goodness",
+      "output": "virtue"
+    },
+    {
+      "input": "cite",
+      "output": "quote"
+    },
+    {
+      "input": "organisation",
+      "output": "company"
+    },
+    {
+      "input": "moral",
+      "output": "ethical"
+    },
+    {
+      "input": "subsistence",
+      "output": "survival"
+    },
+    {
+      "input": "pupil",
+      "output": "student"
+    },
+    {
+      "input": "crest",
+      "output": "peak"
+    },
+    {
+      "input": "compact",
+      "output": "small"
+    },
+    {
+      "input": "establishment",
+      "output": "institution"
+    },
+    {
+      "input": "ample",
+      "output": "plentiful"
+    },
+    {
+      "input": "respect",
+      "output": "honor"
+    },
+    {
+      "input": "regular",
+      "output": "normal"
+    },
+    {
+      "input": "announce",
+      "output": "declare"
+    },
+    {
+      "input": "axle",
+      "output": "shaft"
+    },
+    {
+      "input": "shop",
+      "output": "store"
+    },
+    {
+      "input": "demise",
+      "output": "death"
+    },
+    {
+      "input": "resurrect",
+      "output": "revive"
+    },
+    {
+      "input": "induce",
+      "output": "provoke"
+    },
+    {
+      "input": "nonviolent",
+      "output": "peaceful"
+    },
+    {
+      "input": "opposite",
+      "output": "contrary"
+    },
+    {
+      "input": "irritated",
+      "output": "annoyed"
+    },
+    {
+      "input": "middle",
+      "output": "center"
+    },
+    {
+      "input": "just",
+      "output": "fair"
+    },
+    {
+      "input": "significance",
+      "output": "importance"
+    },
+    {
+      "input": "humid",
+      "output": "damp"
+    },
+    {
+      "input": "wonderful",
+      "output": "fantastic"
+    },
+    {
+      "input": "optimistic",
+      "output": "positive"
+    },
+    {
+      "input": "achieve",
+      "output": "accomplish"
+    },
+    {
+      "input": "message",
+      "output": "communication"
+    },
+    {
+      "input": "whip",
+      "output": "lash"
+    },
+    {
+      "input": "sharp",
+      "output": "pointed"
+    },
+    {
+      "input": "hunting",
+      "output": "pursuing"
+    },
+    {
+      "input": "parole",
+      "output": "release"
+    },
+    {
+      "input": "contradict",
+      "output": "oppose"
+    },
+    {
+      "input": "crime",
+      "output": "offense"
+    },
+    {
+      "input": "conclude",
+      "output": "end"
+    },
+    {
+      "input": "experienced",
+      "output": "skilled"
+    },
+    {
+      "input": "shopping",
+      "output": "purchasing"
+    },
+    {
+      "input": "concentrated",
+      "output": "focused"
+    },
+    {
+      "input": "subdued",
+      "output": "quiet"
+    },
+    {
+      "input": "pertinent",
+      "output": "relevant"
+    },
+    {
+      "input": "tear",
+      "output": "rip"
+    },
+    {
+      "input": "summary",
+      "output": "overview"
+    },
+    {
+      "input": "solicit",
+      "output": "request"
+    },
+    {
+      "input": "characteristic",
+      "output": "trait"
+    },
+    {
+      "input": "aroma",
+      "output": "scent"
+    },
+    {
+      "input": "rational",
+      "output": "logical"
+    },
+    {
+      "input": "dictate",
+      "output": "command"
+    },
+    {
+      "input": "unfair",
+      "output": "unjust"
+    },
+    {
+      "input": "brilliant",
+      "output": "genius"
+    },
+    {
+      "input": "marvelous",
+      "output": "wonderful"
+    },
+    {
+      "input": "prosper",
+      "output": "thrive"
+    },
+    {
+      "input": "pop",
+      "output": "burst"
+    },
+    {
+      "input": "towering",
+      "output": "lofty"
+    },
+    {
+      "input": "become",
+      "output": "transform"
+    },
+    {
+      "input": "verge",
+      "output": "edge"
+    },
+    {
+      "input": "chat",
+      "output": "converse"
+    },
+    {
+      "input": "cope",
+      "output": "manage"
+    },
+    {
+      "input": "light",
+      "output": "bright"
+    },
+    {
+      "input": "comparable",
+      "output": "similar"
+    },
+    {
+      "input": "inn",
+      "output": "hotel"
+    },
+    {
+      "input": "learn",
+      "output": "study"
+    },
+    {
+      "input": "infinite",
+      "output": "endless"
+    },
+    {
+      "input": "bearing",
+      "output": "carrying"
+    },
+    {
+      "input": "better",
+      "output": "superior"
+    },
+    {
+      "input": "waterfall",
+      "output": "cascade"
+    },
+    {
+      "input": "loaf",
+      "output": "bread"
+    },
+    {
+      "input": "introduce",
+      "output": "present"
+    },
+    {
+      "input": "rough",
+      "output": "coarse"
+    },
+    {
+      "input": "insecure",
+      "output": "uncertain"
+    },
+    {
+      "input": "regulate",
+      "output": "control"
+    },
+    {
+      "input": "superior",
+      "output": "supreme"
+    },
+    {
+      "input": "serious",
+      "output": "solemn"
+    },
+    {
+      "input": "thrust",
+      "output": "push"
+    },
+    {
+      "input": "tavern",
+      "output": "pub"
+    },
+    {
+      "input": "disciplinary",
+      "output": "punitive"
+    },
+    {
+      "input": "stamp",
+      "output": "seal"
+    },
+    {
+      "input": "inquest",
+      "output": "investigation"
+    },
+    {
+      "input": "nature",
+      "output": "environment"
+    },
+    {
+      "input": "have",
+      "output": "possess"
+    },
+    {
+      "input": "single",
+      "output": "unmarried"
+    },
+    {
+      "input": "worried",
+      "output": "anxious"
+    },
+    {
+      "input": "lodge",
+      "output": "cabin"
+    },
+    {
+      "input": "gross",
+      "output": "disgusting"
+    },
+    {
+      "input": "dock",
+      "output": "pier"
+    },
+    {
+      "input": "usable",
+      "output": "functional"
+    },
+    {
+      "input": "reservation",
+      "output": "booking"
+    },
+    {
+      "input": "ornament",
+      "output": "decoration"
+    },
+    {
+      "input": "remain",
+      "output": "stay"
+    },
+    {
+      "input": "wrath",
+      "output": "anger"
+    },
+    {
+      "input": "cord",
+      "output": "wire"
+    },
+    {
+      "input": "persistent",
+      "output": "determined"
+    },
+    {
+      "input": "pose",
+      "output": "position"
+    },
+    {
+      "input": "desolate",
+      "output": "lonely"
+    },
+    {
+      "input": "same",
+      "output": "identical"
+    },
+    {
+      "input": "strange",
+      "output": "unusual"
+    },
+    {
+      "input": "idea",
+      "output": "concept"
+    },
+    {
+      "input": "guitar",
+      "output": "instrument"
+    },
+    {
+      "input": "crash",
+      "output": "collision"
+    },
+    {
+      "input": "alternative",
+      "output": "option"
+    },
+    {
+      "input": "incomplete",
+      "output": "unfinished"
+    },
+    {
+      "input": "naked",
+      "output": "bare"
+    },
+    {
+      "input": "induct",
+      "output": "initiate"
+    },
+    {
+      "input": "romantic",
+      "output": "loving"
+    },
+    {
+      "input": "exclude",
+      "output": "omit"
+    },
+    {
+      "input": "hood",
+      "output": "neighborhood"
+    },
+    {
+      "input": "time",
+      "output": "moment"
+    },
+    {
+      "input": "situation",
+      "output": "circumstance"
+    },
+    {
+      "input": "free",
+      "output": "unrestricted"
+    },
+    {
+      "input": "convenient",
+      "output": "practical"
+    },
+    {
+      "input": "objective",
+      "output": "goal"
+    },
+    {
+      "input": "molecule",
+      "output": "atom"
+    },
+    {
+      "input": "regain",
+      "output": "recover"
+    },
+    {
+      "input": "daring",
+      "output": "adventurous"
+    },
+    {
+      "input": "alley",
+      "output": "lane"
+    },
+    {
+      "input": "maiden",
+      "output": "virgin"
+    },
+    {
+      "input": "procedure",
+      "output": "process"
+    },
+    {
+      "input": "devoted",
+      "output": "committed"
+    },
+    {
+      "input": "sphere",
+      "output": "ball"
+    },
+    {
+      "input": "stick",
+      "output": "rod"
+    },
+    {
+      "input": "intellect",
+      "output": "intelligence"
+    },
+    {
+      "input": "mid",
+      "output": "central"
+    },
+    {
+      "input": "violation",
+      "output": "infringement"
+    },
+    {
+      "input": "person",
+      "output": "individual"
+    },
+    {
+      "input": "invalid",
+      "output": "unacceptable"
+    },
+    {
+      "input": "sort",
+      "output": "organize"
+    },
+    {
+      "input": "substantial",
+      "output": "significant"
+    },
+    {
+      "input": "unlawful",
+      "output": "illegal"
+    },
+    {
+      "input": "clash",
+      "output": "conflict"
+    },
+    {
+      "input": "manipulate",
+      "output": "control"
+    },
+    {
+      "input": "trip",
+      "output": "journey"
+    },
+    {
+      "input": "blight",
+      "output": "disease"
+    },
+    {
+      "input": "protect",
+      "output": "defend"
+    },
+    {
+      "input": "roll",
+      "output": "spin"
+    },
+    {
+      "input": "unlucky",
+      "output": "unfortunate"
+    },
+    {
+      "input": "employment",
+      "output": "job"
+    },
+    {
+      "input": "realize",
+      "output": "understand"
+    },
+    {
+      "input": "flash",
+      "output": "blink"
+    },
+    {
+      "input": "perfect",
+      "output": "ideal"
+    },
+    {
+      "input": "eyes",
+      "output": "vision"
+    },
+    {
+      "input": "wisdom",
+      "output": "knowledge"
+    },
+    {
+      "input": "delight",
+      "output": "pleasure"
+    },
+    {
+      "input": "dispute",
+      "output": "argument"
+    },
+    {
+      "input": "found",
+      "output": "discovered"
+    },
+    {
+      "input": "important",
+      "output": "crucial"
+    },
+    {
+      "input": "accordance",
+      "output": "agreement"
+    },
+    {
+      "input": "open",
+      "output": "unlocked"
+    },
+    {
+      "input": "conventional",
+      "output": "traditional"
+    },
+    {
+      "input": "consecutive",
+      "output": "sequential"
+    },
+    {
+      "input": "consult",
+      "output": "advise"
+    },
+    {
+      "input": "fear",
+      "output": "terror"
+    },
+    {
+      "input": "intent",
+      "output": "purpose"
+    },
+    {
+      "input": "manage",
+      "output": "handle"
+    },
+    {
+      "input": "impressive",
+      "output": "remarkable"
+    },
+    {
+      "input": "prison",
+      "output": "jail"
+    },
+    {
+      "input": "clumsy",
+      "output": "awkward"
+    },
+    {
+      "input": "bribe",
+      "output": "corrupt"
+    },
+    {
+      "input": "reach",
+      "output": "attain"
+    },
+    {
+      "input": "flux",
+      "output": "change"
+    },
+    {
+      "input": "local",
+      "output": "regional"
+    },
+    {
+      "input": "imaginative",
+      "output": "creative"
+    },
+    {
+      "input": "candid",
+      "output": "honest"
+    },
+    {
+      "input": "bag",
+      "output": "sack"
+    },
+    {
+      "input": "insure",
+      "output": "guarantee"
+    },
+    {
+      "input": "due",
+      "output": "payable"
+    },
+    {
+      "input": "dull",
+      "output": "boring"
+    },
+    {
+      "input": "controversy",
+      "output": "dispute"
+    },
+    {
+      "input": "erroneous",
+      "output": "incorrect"
+    },
+    {
+      "input": "northern",
+      "output": "southern"
+    },
+    {
+      "input": "apparatus",
+      "output": "equipment"
+    },
+    {
+      "input": "advantageous",
+      "output": "beneficial"
+    },
+    {
+      "input": "kind",
+      "output": "generous"
+    },
+    {
+      "input": "outbreak",
+      "output": "epidemic"
+    },
+    {
+      "input": "accuracy",
+      "output": "precision"
+    },
+    {
+      "input": "thank",
+      "output": "appreciate"
+    },
+    {
+      "input": "fresh",
+      "output": "new"
+    },
+    {
+      "input": "senate",
+      "output": "congress"
+    },
+    {
+      "input": "transport",
+      "output": "convey"
+    },
+    {
+      "input": "photo",
+      "output": "picture"
+    },
+    {
+      "input": "capable",
+      "output": "able"
+    },
+    {
+      "input": "king",
+      "output": "monarch"
+    },
+    {
+      "input": "discharge",
+      "output": "release"
+    },
+    {
+      "input": "walk",
+      "output": "stroll"
+    },
+    {
+      "input": "stretch",
+      "output": "extend"
+    },
+    {
+      "input": "bodily",
+      "output": "physical"
+    },
+    {
+      "input": "drop",
+      "output": "fall"
+    },
+    {
+      "input": "cannabis",
+      "output": "marijuana"
+    },
+    {
+      "input": "crowded",
+      "output": "packed"
+    },
+    {
+      "input": "improper",
+      "output": "inappropriate"
+    },
+    {
+      "input": "relic",
+      "output": "artifact"
+    },
+    {
+      "input": "optional",
+      "output": "voluntary"
+    },
+    {
+      "input": "value",
+      "output": "worth"
+    },
+    {
+      "input": "horny",
+      "output": "aroused"
+    },
+    {
+      "input": "leap",
+      "output": "jump"
+    },
+    {
+      "input": "deep",
+      "output": "profound"
+    },
+    {
+      "input": "intentional",
+      "output": "deliberate"
+    },
+    {
+      "input": "secret",
+      "output": "confidential"
+    },
+    {
+      "input": "terrestrial",
+      "output": "earthly"
+    },
+    {
+      "input": "revolt",
+      "output": "rebel"
+    },
+    {
+      "input": "count",
+      "output": "calculate"
+    },
+    {
+      "input": "love",
+      "output": "affection"
+    },
+    {
+      "input": "implicit",
+      "output": "implied"
+    },
+    {
+      "input": "valid",
+      "output": "legitimate"
+    },
+    {
+      "input": "addict",
+      "output": "dependent"
+    },
+    {
+      "input": "fair",
+      "output": "just"
+    },
+    {
+      "input": "more",
+      "output": "additional"
+    },
+    {
+      "input": "relocation",
+      "output": "moving"
+    },
+    {
+      "input": "proportional",
+      "output": "equivalent"
+    },
+    {
+      "input": "thinker",
+      "output": "intellectual"
+    },
+    {
+      "input": "note",
+      "output": "memo"
+    },
+    {
+      "input": "educated",
+      "output": "knowledgeable"
+    },
+    {
+      "input": "enjoyment",
+      "output": "pleasure"
+    },
+    {
+      "input": "deficient",
+      "output": "insufficient"
+    },
+    {
+      "input": "populated",
+      "output": "crowded"
+    },
+    {
+      "input": "communicate",
+      "output": "convey"
+    },
+    {
+      "input": "appointment",
+      "output": "meeting"
+    },
+    {
+      "input": "bulk",
+      "output": "massive"
+    },
+    {
+      "input": "litter",
+      "output": "trash"
+    },
+    {
+      "input": "correlation",
+      "output": "association"
+    },
+    {
+      "input": "northwest",
+      "output": "southwest"
+    },
+    {
+      "input": "evidence",
+      "output": "proof"
+    },
+    {
+      "input": "interested",
+      "output": "engaged"
+    },
+    {
+      "input": "brief",
+      "output": "short"
+    },
+    {
+      "input": "describe",
+      "output": "explain"
+    },
+    {
+      "input": "mind",
+      "output": "brain"
+    },
+    {
+      "input": "mate",
+      "output": "partner"
+    },
+    {
+      "input": "ledge",
+      "output": "edge"
+    },
+    {
+      "input": "kingdom",
+      "output": "realm"
+    },
+    {
+      "input": "premier",
+      "output": "first"
+    },
+    {
+      "input": "former",
+      "output": "previous"
+    },
+    {
+      "input": "vigorous",
+      "output": "energetic"
+    },
+    {
+      "input": "additional",
+      "output": "extra"
+    },
+    {
+      "input": "remote",
+      "output": "distant"
+    },
+    {
+      "input": "paint",
+      "output": "color"
+    },
+    {
+      "input": "irregular",
+      "output": "unusual"
+    },
+    {
+      "input": "calling",
+      "output": "contacting"
+    },
+    {
+      "input": "belief",
+      "output": "faith"
+    },
+    {
+      "input": "pass",
+      "output": "proceed"
+    },
+    {
+      "input": "liquor",
+      "output": "alcohol"
+    },
+    {
+      "input": "tube",
+      "output": "pipe"
+    },
+    {
+      "input": "finger",
+      "output": "digit"
+    },
+    {
+      "input": "space",
+      "output": "galaxy"
+    },
+    {
+      "input": "center",
+      "output": "middle"
+    },
+    {
+      "input": "colossal",
+      "output": "gigantic"
+    },
+    {
+      "input": "pleased",
+      "output": "satisfied"
+    },
+    {
+      "input": "party",
+      "output": "celebration"
+    },
+    {
+      "input": "giant",
+      "output": "enormous"
+    },
+    {
+      "input": "doubt",
+      "output": "uncertainty"
+    },
+    {
+      "input": "ultra",
+      "output": "extreme"
+    },
+    {
+      "input": "worthy",
+      "output": "valuable"
+    },
+    {
+      "input": "require",
+      "output": "need"
+    },
+    {
+      "input": "trace",
+      "output": "track"
+    },
+    {
+      "input": "hereditary",
+      "output": "genetic"
+    },
+    {
+      "input": "pious",
+      "output": "devout"
+    },
+    {
+      "input": "opposed",
+      "output": "contrary"
+    },
+    {
+      "input": "cracking",
+      "output": "breaking"
+    },
+    {
+      "input": "school",
+      "output": "education"
+    },
+    {
+      "input": "mess",
+      "output": "disorder"
+    },
+    {
+      "input": "wedge",
+      "output": "splitter"
+    },
+    {
+      "input": "satisfaction",
+      "output": "fulfillment"
+    },
+    {
+      "input": "release",
+      "output": "free"
+    },
+    {
+      "input": "awful",
+      "output": "terrible"
+    },
+    {
+      "input": "subordinate",
+      "output": "inferior"
+    },
+    {
+      "input": "dish",
+      "output": "plate"
+    },
+    {
+      "input": "explicit",
+      "output": "clear"
+    },
+    {
+      "input": "steady",
+      "output": "stable"
+    },
+    {
+      "input": "approve",
+      "output": "endorse"
+    },
+    {
+      "input": "administrator",
+      "output": "manager"
+    },
+    {
+      "input": "heartfelt",
+      "output": "sincere"
+    },
+    {
+      "input": "weird",
+      "output": "strange"
+    },
+    {
+      "input": "proceeds",
+      "output": "advances"
+    },
+    {
+      "input": "limitless",
+      "output": "infinite"
+    },
+    {
+      "input": "ingenious",
+      "output": "clever"
+    },
+    {
+      "input": "domain",
+      "output": "realm"
+    },
+    {
+      "input": "lost",
+      "output": "misplaced"
+    },
+    {
+      "input": "act",
+      "output": "perform"
+    },
+    {
+      "input": "sympathetic",
+      "output": "compassionate"
+    },
+    {
+      "input": "twist",
+      "output": "turn"
+    },
+    {
+      "input": "negative",
+      "output": "positive"
+    },
+    {
+      "input": "retail",
+      "output": "sell"
+    },
+    {
+      "input": "drift",
+      "output": "float"
+    },
+    {
+      "input": "wicked",
+      "output": "evil"
+    },
+    {
+      "input": "merge",
+      "output": "combine"
+    },
+    {
+      "input": "mail",
+      "output": "post"
+    },
+    {
+      "input": "cruel",
+      "output": "brutal"
+    },
+    {
+      "input": "egregious",
+      "output": "outrageous"
+    },
+    {
+      "input": "pin",
+      "output": "needle"
+    },
+    {
+      "input": "defect",
+      "output": "flaw"
+    },
+    {
+      "input": "minimum",
+      "output": "least"
+    },
+    {
+      "input": "buy",
+      "output": "purchase"
+    },
+    {
+      "input": "recreate",
+      "output": "rebuild"
+    },
+    {
+      "input": "carbohydrate",
+      "output": "starch"
+    },
+    {
+      "input": "basic",
+      "output": "fundamental"
+    },
+    {
+      "input": "pride",
+      "output": "arrogance"
+    },
+    {
+      "input": "reluctant",
+      "output": "hesitant"
+    },
+    {
+      "input": "disturbance",
+      "output": "disruption"
+    },
+    {
+      "input": "thrill",
+      "output": "excitement"
+    },
+    {
+      "input": "delighted",
+      "output": "pleased"
+    },
+    {
+      "input": "converge",
+      "output": "merge"
+    },
+    {
+      "input": "disruption",
+      "output": "interruption"
+    },
+    {
+      "input": "glossy",
+      "output": "shiny"
+    },
+    {
+      "input": "wedding",
+      "output": "marriage"
+    },
+    {
+      "input": "organic",
+      "output": "natural"
+    },
+    {
+      "input": "ally",
+      "output": "friend"
+    },
+    {
+      "input": "pardon",
+      "output": "forgive"
+    },
+    {
+      "input": "knock",
+      "output": "tap"
+    },
+    {
+      "input": "migration",
+      "output": "relocation"
+    },
+    {
+      "input": "early",
+      "output": "premature"
+    },
+    {
+      "input": "allowable",
+      "output": "permissible"
+    },
+    {
+      "input": "immense",
+      "output": "huge"
+    },
+    {
+      "input": "full",
+      "output": "packed"
+    },
+    {
+      "input": "concoct",
+      "output": "devise"
+    },
+    {
+      "input": "meaningless",
+      "output": "pointless"
+    },
+    {
+      "input": "blame",
+      "output": "accuse"
+    },
+    {
+      "input": "passage",
+      "output": "corridor"
+    },
+    {
+      "input": "point",
+      "output": "indicate"
+    },
+    {
+      "input": "unhappy",
+      "output": "sad"
+    },
+    {
+      "input": "conspiracy",
+      "output": "plot"
+    },
+    {
+      "input": "sarcastic",
+      "output": "ironic"
+    },
+    {
+      "input": "soil",
+      "output": "dirt"
+    },
+    {
+      "input": "arise",
+      "output": "emerge"
+    },
+    {
+      "input": "slick",
+      "output": "smooth"
+    },
+    {
+      "input": "lament",
+      "output": "mourn"
+    },
+    {
+      "input": "disastrous",
+      "output": "catastrophic"
+    },
+    {
+      "input": "rev",
+      "output": "accelerate"
+    },
+    {
+      "input": "affiliation",
+      "output": "association"
+    },
+    {
+      "input": "cause",
+      "output": "reason"
+    },
+    {
+      "input": "membrane",
+      "output": "barrier"
+    },
+    {
+      "input": "fatty",
+      "output": "obese"
+    },
+    {
+      "input": "football",
+      "output": "soccer"
+    },
+    {
+      "input": "compound",
+      "output": "complex"
+    },
+    {
+      "input": "chemical",
+      "output": "substance"
+    },
+    {
+      "input": "unequal",
+      "output": "disproportionate"
+    },
+    {
+      "input": "ordinary",
+      "output": "common"
+    },
+    {
+      "input": "nice",
+      "output": "kind"
+    },
+    {
+      "input": "municipal",
+      "output": "local"
+    },
+    {
+      "input": "raft",
+      "output": "boat"
+    },
+    {
+      "input": "disperse",
+      "output": "scatter"
+    },
+    {
+      "input": "circle",
+      "output": "round"
+    },
+    {
+      "input": "placement",
+      "output": "position"
+    },
+    {
+      "input": "quit",
+      "output": "stop"
+    },
+    {
+      "input": "exciting",
+      "output": "thrilling"
+    },
+    {
+      "input": "risky",
+      "output": "dangerous"
+    },
+    {
+      "input": "permissible",
+      "output": "allowable"
+    },
+    {
+      "input": "document",
+      "output": "paperwork"
+    },
+    {
+      "input": "everyday",
+      "output": "daily"
+    },
+    {
+      "input": "specific",
+      "output": "particular"
+    },
+    {
+      "input": "prominent",
+      "output": "notable"
+    },
+    {
+      "input": "employ",
+      "output": "hire"
+    },
+    {
+      "input": "jump",
+      "output": "leap"
+    },
+    {
+      "input": "suggest",
+      "output": "recommend"
+    },
+    {
+      "input": "circular",
+      "output": "round"
+    },
+    {
+      "input": "decent",
+      "output": "respectable"
+    },
+    {
+      "input": "preservation",
+      "output": "conservation"
+    },
+    {
+      "input": "laughable",
+      "output": "funny"
+    },
+    {
+      "input": "audience",
+      "output": "spectators"
+    },
+    {
+      "input": "plentiful",
+      "output": "abundant"
+    },
+    {
+      "input": "type",
+      "output": "write"
+    },
+    {
+      "input": "true",
+      "output": "accurate"
+    },
+    {
+      "input": "parting",
+      "output": "separation"
+    },
+    {
+      "input": "immoral",
+      "output": "unethical"
+    },
+    {
+      "input": "shadow",
+      "output": "silhouette"
+    },
+    {
+      "input": "present",
+      "output": "gift"
+    },
+    {
+      "input": "narrow",
+      "output": "slim"
+    },
+    {
+      "input": "prompt",
+      "output": "immediate"
+    },
+    {
+      "input": "give",
+      "output": "donate"
+    },
+    {
+      "input": "understanding",
+      "output": "comprehension"
+    },
+    {
+      "input": "store",
+      "output": "shop"
+    },
+    {
+      "input": "collateral",
+      "output": "security"
+    },
+    {
+      "input": "gas",
+      "output": "fuel"
+    },
+    {
+      "input": "bit",
+      "output": "piece"
+    },
+    {
+      "input": "atmospheric",
+      "output": "ambient"
+    },
+    {
+      "input": "process",
+      "output": "procedure"
+    },
+    {
+      "input": "missing",
+      "output": "lost"
+    },
+    {
+      "input": "number",
+      "output": "digit"
+    },
+    {
+      "input": "trustworthy",
+      "output": "reliable"
+    },
+    {
+      "input": "tab",
+      "output": "sheet"
+    },
+    {
+      "input": "shaft",
+      "output": "pole"
+    },
+    {
+      "input": "venom",
+      "output": "poison"
+    },
+    {
+      "input": "majority",
+      "output": "plurality"
+    },
+    {
+      "input": "century",
+      "output": "era"
+    },
+    {
+      "input": "frank",
+      "output": "honest"
+    },
+    {
+      "input": "certain",
+      "output": "sure"
+    },
+    {
+      "input": "preserve",
+      "output": "maintain"
+    },
+    {
+      "input": "reasonable",
+      "output": "fair"
+    },
+    {
+      "input": "handy",
+      "output": "useful"
+    },
+    {
+      "input": "endless",
+      "output": "infinite"
+    },
+    {
+      "input": "ridicule",
+      "output": "mock"
+    },
+    {
+      "input": "acid",
+      "output": "sour"
+    },
+    {
+      "input": "deliver",
+      "output": "distribute"
+    },
+    {
+      "input": "successful",
+      "output": "prosperous"
+    },
+    {
+      "input": "financial",
+      "output": "monetary"
+    },
+    {
+      "input": "modify",
+      "output": "alter"
+    },
+    {
+      "input": "affairs",
+      "output": "business"
+    },
+    {
+      "input": "contagious",
+      "output": "infectious"
+    },
+    {
+      "input": "unsafe",
+      "output": "dangerous"
+    },
+    {
+      "input": "throw",
+      "output": "toss"
+    },
+    {
+      "input": "place",
+      "output": "location"
+    },
+    {
+      "input": "slip",
+      "output": "slide"
+    },
+    {
+      "input": "convinced",
+      "output": "persuaded"
+    },
+    {
+      "input": "genuine",
+      "output": "authentic"
+    },
+    {
+      "input": "overlook",
+      "output": "ignore"
+    },
+    {
+      "input": "tight",
+      "output": "snug"
+    },
+    {
+      "input": "inept",
+      "output": "incompetent"
+    },
+    {
+      "input": "sturdy",
+      "output": "robust"
+    },
+    {
+      "input": "discourse",
+      "output": "conversation"
+    },
+    {
+      "input": "collected",
+      "output": "gathered"
+    },
+    {
+      "input": "virtue",
+      "output": "goodness"
+    },
+    {
+      "input": "innovative",
+      "output": "creative"
+    },
+    {
+      "input": "plat",
+      "output": "map"
+    },
+    {
+      "input": "questionable",
+      "output": "doubtful"
+    },
+    {
+      "input": "come",
+      "output": "arrive"
+    },
+    {
+      "input": "north",
+      "output": "south"
+    },
+    {
+      "input": "dome",
+      "output": "hemisphere"
+    },
+    {
+      "input": "grasp",
+      "output": "understand"
+    },
+    {
+      "input": "terrifying",
+      "output": "frightening"
+    },
+    {
+      "input": "dominant",
+      "output": "commanding"
+    },
+    {
+      "input": "exquisite",
+      "output": "elegant"
+    },
+    {
+      "input": "step",
+      "output": "stride"
+    },
+    {
+      "input": "sway",
+      "output": "rock"
+    },
+    {
+      "input": "press",
+      "output": "push"
+    },
+    {
+      "input": "long",
+      "output": "lengthy"
+    },
+    {
+      "input": "visible",
+      "output": "apparent"
+    },
+    {
+      "input": "list",
+      "output": "catalogue"
+    },
+    {
+      "input": "silly",
+      "output": "foolish"
+    },
+    {
+      "input": "optic",
+      "output": "visual"
+    },
+    {
+      "input": "gown",
+      "output": "dress"
+    },
+    {
+      "input": "wet",
+      "output": "damp"
+    },
+    {
+      "input": "lasting",
+      "output": "enduring"
+    },
+    {
+      "input": "geographical",
+      "output": "territorial"
+    },
+    {
+      "input": "amuse",
+      "output": "entertain"
+    },
+    {
+      "input": "wit",
+      "output": "humor"
+    },
+    {
+      "input": "debris",
+      "output": "rubble"
+    },
+    {
+      "input": "childish",
+      "output": "immature"
+    },
+    {
+      "input": "construct",
+      "output": "build"
+    },
+    {
+      "input": "angular",
+      "output": "sharp"
+    },
+    {
+      "input": "witty",
+      "output": "clever"
+    },
+    {
+      "input": "fixed",
+      "output": "stable"
+    },
+    {
+      "input": "enhance",
+      "output": "improve"
+    },
+    {
+      "input": "jam",
+      "output": "preserve"
+    },
+    {
+      "input": "home",
+      "output": "house"
+    },
+    {
+      "input": "escort",
+      "output": "accompany"
+    },
+    {
+      "input": "noted",
+      "output": "recorded"
+    },
+    {
+      "input": "office",
+      "output": "workplace"
+    },
+    {
+      "input": "assorted",
+      "output": "varied"
+    },
+    {
+      "input": "southern",
+      "output": "northern"
+    },
+    {
+      "input": "use",
+      "output": "utilize"
+    },
+    {
+      "input": "sustain",
+      "output": "maintain"
+    },
+    {
+      "input": "happy",
+      "output": "cheerful"
+    },
+    {
+      "input": "rock",
+      "output": "stone"
+    },
+    {
+      "input": "upright",
+      "output": "vertical"
+    },
+    {
+      "input": "stream",
+      "output": "river"
+    },
+    {
+      "input": "get",
+      "output": "obtain"
+    },
+    {
+      "input": "other",
+      "output": "alternative"
+    },
+    {
+      "input": "exit",
+      "output": "leave"
+    },
+    {
+      "input": "food",
+      "output": "meal"
+    },
+    {
+      "input": "careful",
+      "output": "cautious"
+    },
+    {
+      "input": "repression",
+      "output": "suppression"
+    },
+    {
+      "input": "analogous",
+      "output": "similar"
+    },
+    {
+      "input": "curse",
+      "output": "swear"
+    },
+    {
+      "input": "marijuana",
+      "output": "cannabis"
+    },
+    {
+      "input": "puff",
+      "output": "blow"
+    },
+    {
+      "input": "doctrine",
+      "output": "teaching"
+    },
+    {
+      "input": "brawl",
+      "output": "fight"
+    },
+    {
+      "input": "chicken",
+      "output": "poultry"
+    },
+    {
+      "input": "dodge",
+      "output": "evade"
+    },
+    {
+      "input": "unsure",
+      "output": "uncertain"
+    },
+    {
+      "input": "marked",
+      "output": "labeled"
+    },
+    {
+      "input": "empty",
+      "output": "vacant"
+    },
+    {
+      "input": "brood",
+      "output": "hatch"
+    },
+    {
+      "input": "reduced",
+      "output": "diminished"
+    },
+    {
+      "input": "remark",
+      "output": "comment"
+    },
+    {
+      "input": "exclusive",
+      "output": "unique"
+    },
+    {
+      "input": "accommodate",
+      "output": "host"
+    },
+    {
+      "input": "edition",
+      "output": "version"
+    },
+    {
+      "input": "imperial",
+      "output": "royal"
+    },
+    {
+      "input": "advanced",
+      "output": "sophisticated"
+    },
+    {
+      "input": "tax",
+      "output": "levy"
+    },
+    {
+      "input": "injure",
+      "output": "hurt"
+    },
+    {
+      "input": "mean",
+      "output": "cruel"
+    },
+    {
+      "input": "concrete",
+      "output": "solid"
+    },
+    {
+      "input": "bare",
+      "output": "naked"
+    },
+    {
+      "input": "relevant",
+      "output": "pertinent"
+    },
+    {
+      "input": "decade",
+      "output": "century"
+    },
+    {
+      "input": "observation",
+      "output": "inspection"
+    },
+    {
+      "input": "passionate",
+      "output": "enthusiastic"
+    },
+    {
+      "input": "dwelling",
+      "output": "residence"
+    },
+    {
+      "input": "gag",
+      "output": "joke"
+    },
+    {
+      "input": "exclaim",
+      "output": "shout"
+    },
+    {
+      "input": "serve",
+      "output": "provide"
+    },
+    {
+      "input": "fix",
+      "output": "repair"
+    },
+    {
+      "input": "weak",
+      "output": "frail"
+    },
+    {
+      "input": "dubious",
+      "output": "uncertain"
+    },
+    {
+      "input": "prudent",
+      "output": "wise"
+    },
+    {
+      "input": "land",
+      "output": "ground"
+    },
+    {
+      "input": "exceptional",
+      "output": "extraordinary"
+    },
+    {
+      "input": "sting",
+      "output": "bite"
+    },
+    {
+      "input": "stumble",
+      "output": "trip"
+    },
+    {
+      "input": "look",
+      "output": "observe"
+    },
+    {
+      "input": "tidy",
+      "output": "neat"
+    },
+    {
+      "input": "connection",
+      "output": "link"
+    },
+    {
+      "input": "brown",
+      "output": "chocolate"
+    },
+    {
+      "input": "earnest",
+      "output": "sincere"
+    },
+    {
+      "input": "neighborhood",
+      "output": "community"
+    },
+    {
+      "input": "position",
+      "output": "location"
+    },
+    {
+      "input": "request",
+      "output": "ask"
+    },
+    {
+      "input": "bulky",
+      "output": "large"
+    },
+    {
+      "input": "false",
+      "output": "untrue"
+    },
+    {
+      "input": "profession",
+      "output": "occupation"
+    },
+    {
+      "input": "check",
+      "output": "verify"
+    },
+    {
+      "input": "rope",
+      "output": "cord"
+    },
+    {
+      "input": "people",
+      "output": "individuals"
+    },
+    {
+      "input": "continuity",
+      "output": "consistency"
+    },
+    {
+      "input": "wrap",
+      "output": "package"
+    },
+    {
+      "input": "bent",
+      "output": "curved"
+    },
+    {
+      "input": "compartment",
+      "output": "section"
+    },
+    {
+      "input": "commonplace",
+      "output": "ordinary"
+    },
+    {
+      "input": "tie",
+      "output": "bind"
+    },
+    {
+      "input": "expel",
+      "output": "eject"
+    },
+    {
+      "input": "address",
+      "output": "location"
+    },
+    {
+      "input": "station",
+      "output": "terminal"
+    },
+    {
+      "input": "opinion",
+      "output": "viewpoint"
+    },
+    {
+      "input": "proverb",
+      "output": "saying"
+    },
+    {
+      "input": "display",
+      "output": "show"
+    },
+    {
+      "input": "trade",
+      "output": "exchange"
+    },
+    {
+      "input": "charter",
+      "output": "lease"
+    },
+    {
+      "input": "identify",
+      "output": "recognize"
+    },
+    {
+      "input": "creep",
+      "output": "sneak"
+    },
+    {
+      "input": "intact",
+      "output": "whole"
+    },
+    {
+      "input": "wary",
+      "output": "cautious"
+    },
+    {
+      "input": "evil",
+      "output": "wicked"
+    },
+    {
+      "input": "terrible",
+      "output": "awful"
+    },
+    {
+      "input": "scripture",
+      "output": "bible"
+    },
+    {
+      "input": "small",
+      "output": "tiny"
+    },
+    {
+      "input": "counter",
+      "output": "oppose"
+    },
+    {
+      "input": "research",
+      "output": "investigate"
+    },
+    {
+      "input": "realise",
+      "output": "understand"
+    },
+    {
+      "input": "theme",
+      "output": "topic"
+    },
+    {
+      "input": "abrupt",
+      "output": "sudden"
+    },
+    {
+      "input": "endure",
+      "output": "persist"
+    },
+    {
+      "input": "regard",
+      "output": "consider"
+    },
+    {
+      "input": "output",
+      "output": "result"
+    },
+    {
+      "input": "less",
+      "output": "fewer"
+    },
+    {
+      "input": "last",
+      "output": "final"
+    },
+    {
+      "input": "blank",
+      "output": "empty"
+    },
+    {
+      "input": "adjoining",
+      "output": "adjacent"
+    },
+    {
+      "input": "unveiling",
+      "output": "revealing"
+    },
+    {
+      "input": "apology",
+      "output": "remorse"
+    },
+    {
+      "input": "advance",
+      "output": "progress"
+    },
+    {
+      "input": "strike",
+      "output": "hit"
+    },
+    {
+      "input": "silent",
+      "output": "quiet"
+    },
+    {
+      "input": "hospital",
+      "output": "clinic"
+    },
+    {
+      "input": "wake",
+      "output": "arise"
+    },
+    {
+      "input": "protocol",
+      "output": "procedure"
+    },
+    {
+      "input": "disclaim",
+      "output": "deny"
+    },
+    {
+      "input": "very",
+      "output": "extremely"
+    },
+    {
+      "input": "linear",
+      "output": "straightforward"
+    },
+    {
+      "input": "inherent",
+      "output": "intrinsic"
+    },
+    {
+      "input": "equivalent",
+      "output": "equal"
+    },
+    {
+      "input": "secretive",
+      "output": "mysterious"
+    },
+    {
+      "input": "item",
+      "output": "product"
+    },
+    {
+      "input": "logical",
+      "output": "rational"
+    },
+    {
+      "input": "pocket",
+      "output": "pouch"
+    },
+    {
+      "input": "mild",
+      "output": "gentle"
+    },
+    {
+      "input": "plot",
+      "output": "storyline"
+    },
+    {
+      "input": "morality",
+      "output": "ethics"
+    },
+    {
+      "input": "specify",
+      "output": "define"
+    },
+    {
+      "input": "apparent",
+      "output": "obvious"
+    },
+    {
+      "input": "collection",
+      "output": "gathering"
+    },
+    {
+      "input": "while",
+      "output": "during"
+    },
+    {
+      "input": "continue",
+      "output": "proceed"
+    },
+    {
+      "input": "change",
+      "output": "alter"
+    },
+    {
+      "input": "prospect",
+      "output": "opportunity"
+    },
+    {
+      "input": "rampage",
+      "output": "frenzy"
+    },
+    {
+      "input": "expand",
+      "output": "enlarge"
+    },
+    {
+      "input": "nation",
+      "output": "country"
+    },
+    {
+      "input": "prospective",
+      "output": "potential"
+    },
+    {
+      "input": "dependency",
+      "output": "reliance"
+    },
+    {
+      "input": "temper",
+      "output": "anger"
+    },
+    {
+      "input": "wee",
+      "output": "tiny"
+    },
+    {
+      "input": "actual",
+      "output": "real"
+    },
+    {
+      "input": "condition",
+      "output": "situation"
+    },
+    {
+      "input": "convent",
+      "output": "monastery"
+    },
+    {
+      "input": "find",
+      "output": "discover"
+    },
+    {
+      "input": "missile",
+      "output": "rocket"
+    },
+    {
+      "input": "little",
+      "output": "small"
+    },
+    {
+      "input": "postpone",
+      "output": "delay"
+    },
+    {
+      "input": "seed",
+      "output": "kernel"
+    },
+    {
+      "input": "oppress",
+      "output": "suppress"
+    },
+    {
+      "input": "mystical",
+      "output": "magical"
+    },
+    {
+      "input": "evade",
+      "output": "avoid"
+    },
+    {
+      "input": "enrol",
+      "output": "register"
+    },
+    {
+      "input": "willful",
+      "output": "determined"
+    },
+    {
+      "input": "union",
+      "output": "association"
+    },
+    {
+      "input": "cosmetic",
+      "output": "makeup"
+    },
+    {
+      "input": "remember",
+      "output": "recall"
+    },
+    {
+      "input": "warp",
+      "output": "distort"
+    },
+    {
+      "input": "enough",
+      "output": "sufficient"
+    },
+    {
+      "input": "hundred",
+      "output": "century"
+    },
+    {
+      "input": "tell",
+      "output": "inform"
+    },
+    {
+      "input": "replication",
+      "output": "duplication"
+    },
+    {
+      "input": "posting",
+      "output": "publishing"
+    },
+    {
+      "input": "push",
+      "output": "shove"
+    },
+    {
+      "input": "stem",
+      "output": "branch"
+    },
+    {
+      "input": "herald",
+      "output": "announce"
+    },
+    {
+      "input": "appoint",
+      "output": "assign"
+    },
+    {
+      "input": "opportunity",
+      "output": "chance"
+    },
+    {
+      "input": "feral",
+      "output": "wild"
+    },
+    {
+      "input": "administer",
+      "output": "manage"
+    },
+    {
+      "input": "likely",
+      "output": "probable"
+    },
+    {
+      "input": "wield",
+      "output": "handle"
+    },
+    {
+      "input": "institute",
+      "output": "establishment"
+    },
+    {
+      "input": "lawful",
+      "output": "legal"
+    },
+    {
+      "input": "decline",
+      "output": "refuse"
+    },
+    {
+      "input": "differentiate",
+      "output": "distinguish"
+    },
+    {
+      "input": "fellow",
+      "output": "companion"
+    },
+    {
+      "input": "price",
+      "output": "cost"
+    },
+    {
+      "input": "unusual",
+      "output": "extraordinary"
+    },
+    {
+      "input": "sign",
+      "output": "symbol"
+    },
+    {
+      "input": "virgin",
+      "output": "pure"
+    },
+    {
+      "input": "kinetic",
+      "output": "dynamic"
+    },
+    {
+      "input": "eminent",
+      "output": "distinguished"
+    },
+    {
+      "input": "rounded",
+      "output": "circular"
+    },
+    {
+      "input": "peer",
+      "output": "colleague"
+    },
+    {
+      "input": "odd",
+      "output": "strange"
+    },
+    {
+      "input": "wealth",
+      "output": "riches"
+    },
+    {
+      "input": "controlling",
+      "output": "dominant"
+    },
+    {
+      "input": "respond",
+      "output": "reply"
+    },
+    {
+      "input": "route",
+      "output": "path"
+    },
+    {
+      "input": "depend",
+      "output": "rely"
+    },
+    {
+      "input": "pamphlet",
+      "output": "brochure"
+    },
+    {
+      "input": "internal",
+      "output": "inside"
+    },
+    {
+      "input": "active",
+      "output": "energetic"
+    },
+    {
+      "input": "bead",
+      "output": "pearl"
+    },
+    {
+      "input": "drain",
+      "output": "empty"
+    },
+    {
+      "input": "medial",
+      "output": "intermediate"
+    },
+    {
+      "input": "routine",
+      "output": "habitual"
+    },
+    {
+      "input": "adapt",
+      "output": "adjust"
+    },
+    {
+      "input": "incidental",
+      "output": "accidental"
+    },
+    {
+      "input": "ability",
+      "output": "capability"
+    },
+    {
+      "input": "individual",
+      "output": "person"
+    },
+    {
+      "input": "sick",
+      "output": "ill"
+    },
+    {
+      "input": "duty",
+      "output": "responsibility"
+    },
+    {
+      "input": "image",
+      "output": "picture"
+    },
+    {
+      "input": "handler",
+      "output": "manager"
+    },
+    {
+      "input": "petty",
+      "output": "trivial"
+    },
+    {
+      "input": "replica",
+      "output": "copy"
+    },
+    {
+      "input": "funny",
+      "output": "humorous"
+    },
+    {
+      "input": "renown",
+      "output": "fame"
+    },
+    {
+      "input": "guess",
+      "output": "speculate"
+    },
+    {
+      "input": "vacant",
+      "output": "empty"
+    },
+    {
+      "input": "partial",
+      "output": "incomplete"
+    },
+    {
+      "input": "disappoint",
+      "output": "dismay"
+    },
+    {
+      "input": "voluntary",
+      "output": "optional"
+    },
+    {
+      "input": "reason",
+      "output": "cause"
+    },
+    {
+      "input": "unite",
+      "output": "join"
+    },
+    {
+      "input": "faulty",
+      "output": "defective"
+    },
+    {
+      "input": "useful",
+      "output": "beneficial"
+    },
+    {
+      "input": "rule",
+      "output": "law"
+    },
+    {
+      "input": "hinder",
+      "output": "obstruct"
+    },
+    {
+      "input": "feeling",
+      "output": "emotion"
+    },
+    {
+      "input": "casual",
+      "output": "informal"
+    },
+    {
+      "input": "sling",
+      "output": "throw"
+    },
+    {
+      "input": "proud",
+      "output": "arrogant"
+    },
+    {
+      "input": "bend",
+      "output": "flex"
+    },
+    {
+      "input": "dwarf",
+      "output": "short"
+    },
+    {
+      "input": "straight",
+      "output": "direct"
+    },
+    {
+      "input": "metaphysical",
+      "output": "spiritual"
+    },
+    {
+      "input": "solemn",
+      "output": "serious"
+    },
+    {
+      "input": "slay",
+      "output": "kill"
+    },
+    {
+      "input": "accommodation",
+      "output": "lodging"
+    },
+    {
+      "input": "significant",
+      "output": "important"
+    },
+    {
+      "input": "warn",
+      "output": "alert"
+    },
+    {
+      "input": "survey",
+      "output": "poll"
+    },
+    {
+      "input": "saline",
+      "output": "salty"
+    },
+    {
+      "input": "murder",
+      "output": "kill"
+    },
+    {
+      "input": "efficient",
+      "output": "productive"
+    },
+    {
+      "input": "closet",
+      "output": "wardrobe"
+    },
+    {
+      "input": "entertainment",
+      "output": "amusement"
+    },
+    {
+      "input": "sampling",
+      "output": "collecting"
+    },
+    {
+      "input": "initiation",
+      "output": "beginning"
+    },
+    {
+      "input": "blur",
+      "output": "unclear"
+    },
+    {
+      "input": "difficult",
+      "output": "challenging"
+    },
+    {
+      "input": "endurance",
+      "output": "stamina"
+    },
+    {
+      "input": "save",
+      "output": "preserve"
+    },
+    {
+      "input": "scared",
+      "output": "frightened"
+    },
+    {
+      "input": "illness",
+      "output": "disease"
+    },
+    {
+      "input": "possess",
+      "output": "own"
+    },
+    {
+      "input": "offend",
+      "output": "insult"
+    },
+    {
+      "input": "right",
+      "output": "correct"
+    },
+    {
+      "input": "perpetual",
+      "output": "endless"
+    },
+    {
+      "input": "mere",
+      "output": "simple"
+    },
+    {
+      "input": "proper",
+      "output": "appropriate"
+    },
+    {
+      "input": "disclose",
+      "output": "reveal"
+    },
+    {
+      "input": "hoop",
+      "output": "ring"
+    },
+    {
+      "input": "skip",
+      "output": "jump"
+    },
+    {
+      "input": "poison",
+      "output": "toxin"
+    },
+    {
+      "input": "serpent",
+      "output": "snake"
+    },
+    {
+      "input": "inevitable",
+      "output": "unavoidable"
+    },
+    {
+      "input": "cold",
+      "output": "chilly"
+    },
+    {
+      "input": "convention",
+      "output": "gathering"
+    },
+    {
+      "input": "incorrect",
+      "output": "wrong"
+    },
+    {
+      "input": "unprotected",
+      "output": "vulnerable"
+    },
+    {
+      "input": "grant",
+      "output": "award"
+    },
+    {
+      "input": "extra",
+      "output": "additional"
+    },
+    {
+      "input": "revoke",
+      "output": "withdraw"
+    },
+    {
+      "input": "vision",
+      "output": "sight"
+    },
+    {
+      "input": "fitting",
+      "output": "suitable"
+    },
+    {
+      "input": "kindness",
+      "output": "generosity"
+    },
+    {
+      "input": "foundational",
+      "output": "basic"
+    },
+    {
+      "input": "wound",
+      "output": "injury"
+    },
+    {
+      "input": "acidic",
+      "output": "sour"
+    },
+    {
+      "input": "crippled",
+      "output": "disabled"
+    },
+    {
+      "input": "aim",
+      "output": "target"
+    },
+    {
+      "input": "needless",
+      "output": "unnecessary"
+    },
+    {
+      "input": "bond",
+      "output": "connection"
+    },
+    {
+      "input": "perform",
+      "output": "execute"
+    },
+    {
+      "input": "stock",
+      "output": "inventory"
+    },
+    {
+      "input": "recent",
+      "output": "latest"
+    },
+    {
+      "input": "will",
+      "output": "determination"
+    },
+    {
+      "input": "massive",
+      "output": "huge"
+    },
+    {
+      "input": "piece",
+      "output": "segment"
+    },
+    {
+      "input": "dash",
+      "output": "sprint"
+    },
+    {
+      "input": "comment",
+      "output": "remark"
+    },
+    {
+      "input": "send",
+      "output": "dispatch"
+    },
+    {
+      "input": "employee",
+      "output": "worker"
+    },
+    {
+      "input": "proportion",
+      "output": "ratio"
+    },
+    {
+      "input": "spell",
+      "output": "cast"
+    },
+    {
+      "input": "evident",
+      "output": "obvious"
+    },
+    {
+      "input": "sinister",
+      "output": "evil"
+    },
+    {
+      "input": "protest",
+      "output": "demonstrate"
+    },
+    {
+      "input": "keeping",
+      "output": "maintaining"
+    },
+    {
+      "input": "lower",
+      "output": "reduce"
+    },
+    {
+      "input": "decide",
+      "output": "choose"
+    },
+    {
+      "input": "fraudulent",
+      "output": "deceptive"
+    },
+    {
+      "input": "favorable",
+      "output": "advantageous"
+    },
+    {
+      "input": "character",
+      "output": "personality"
+    },
+    {
+      "input": "art",
+      "output": "craft"
+    },
+    {
+      "input": "court",
+      "output": "tribunal"
+    },
+    {
+      "input": "design",
+      "output": "create"
+    },
+    {
+      "input": "compressed",
+      "output": "condensed"
+    },
+    {
+      "input": "constant",
+      "output": "steady"
+    },
+    {
+      "input": "streetcar",
+      "output": "tram"
+    },
+    {
+      "input": "recurrent",
+      "output": "repeated"
+    },
+    {
+      "input": "preparation",
+      "output": "planning"
+    },
+    {
+      "input": "speed",
+      "output": "velocity"
+    },
+    {
+      "input": "skate",
+      "output": "glide"
+    },
+    {
+      "input": "triumphant",
+      "output": "victorious"
+    },
+    {
+      "input": "frenzy",
+      "output": "madness"
+    },
+    {
+      "input": "lady",
+      "output": "woman"
+    },
+    {
+      "input": "color",
+      "output": "hue"
+    },
+    {
+      "input": "pinch",
+      "output": "squeeze"
+    },
+    {
+      "input": "expire",
+      "output": "perish"
+    },
+    {
+      "input": "pull",
+      "output": "drag"
+    },
+    {
+      "input": "race",
+      "output": "competition"
+    },
+    {
+      "input": "eternal",
+      "output": "everlasting"
+    },
+    {
+      "input": "abusive",
+      "output": "harmful"
+    },
+    {
+      "input": "monstrous",
+      "output": "terrifying"
+    },
+    {
+      "input": "river",
+      "output": "stream"
+    },
+    {
+      "input": "flick",
+      "output": "snap"
+    },
+    {
+      "input": "violent",
+      "output": "aggressive"
+    },
+    {
+      "input": "indefinite",
+      "output": "uncertain"
+    },
+    {
+      "input": "polite",
+      "output": "courteous"
+    },
+    {
+      "input": "respectable",
+      "output": "honorable"
+    },
+    {
+      "input": "insulting",
+      "output": "offensive"
+    },
+    {
+      "input": "silver",
+      "output": "gray"
+    },
+    {
+      "input": "phase",
+      "output": "stage"
+    },
+    {
+      "input": "firm",
+      "output": "solid"
+    },
+    {
+      "input": "teenage",
+      "output": "adolescent"
+    },
+    {
+      "input": "graphical",
+      "output": "visual"
+    },
+    {
+      "input": "new",
+      "output": "fresh"
+    },
+    {
+      "input": "artistic",
+      "output": "creative"
+    },
+    {
+      "input": "institution",
+      "output": "organization"
+    },
+    {
+      "input": "ray",
+      "output": "beam"
+    },
+    {
+      "input": "limitation",
+      "output": "restriction"
+    },
+    {
+      "input": "country",
+      "output": "nation"
+    },
+    {
+      "input": "humour",
+      "output": "comedy"
+    },
+    {
+      "input": "abundant",
+      "output": "plentiful"
+    },
+    {
+      "input": "shape",
+      "output": "form"
+    },
+    {
+      "input": "symbolic",
+      "output": "representative"
+    },
+    {
+      "input": "repair",
+      "output": "fix"
+    },
+    {
+      "input": "bash",
+      "output": "party"
+    },
+    {
+      "input": "persecution",
+      "output": "oppression"
+    },
+    {
+      "input": "vanish",
+      "output": "disappear"
+    },
+    {
+      "input": "naval",
+      "output": "maritime"
+    },
+    {
+      "input": "cute",
+      "output": "adorable"
+    },
+    {
+      "input": "award",
+      "output": "prize"
+    },
+    {
+      "input": "clothes",
+      "output": "apparel"
+    },
+    {
+      "input": "theory",
+      "output": "hypothesis"
+    },
+    {
+      "input": "numerical",
+      "output": "quantitative"
+    },
+    {
+      "input": "ardent",
+      "output": "passionate"
+    },
+    {
+      "input": "contest",
+      "output": "competition"
+    },
+    {
+      "input": "subway",
+      "output": "metro"
+    },
+    {
+      "input": "die",
+      "output": "perish"
+    },
+    {
+      "input": "speedy",
+      "output": "swift"
+    },
+    {
+      "input": "joint",
+      "output": "connection"
+    },
+    {
+      "input": "ripe",
+      "output": "mature"
+    },
+    {
+      "input": "modern",
+      "output": "contemporary"
+    },
+    {
+      "input": "battle",
+      "output": "war"
+    },
+    {
+      "input": "civilized",
+      "output": "sophisticated"
+    },
+    {
+      "input": "account",
+      "output": "profile"
+    },
+    {
+      "input": "smart",
+      "output": "clever"
+    },
+    {
+      "input": "worry",
+      "output": "concern"
+    },
+    {
+      "input": "credible",
+      "output": "believable"
+    },
+    {
+      "input": "favor",
+      "output": "benefit"
+    },
+    {
+      "input": "talk",
+      "output": "speak"
+    },
+    {
+      "input": "prevalent",
+      "output": "widespread"
+    },
+    {
+      "input": "progress",
+      "output": "advance"
+    },
+    {
+      "input": "public",
+      "output": "communal"
+    },
+    {
+      "input": "conscious",
+      "output": "aware"
+    },
+    {
+      "input": "valiant",
+      "output": "heroic"
+    },
+    {
+      "input": "direct",
+      "output": "straightforward"
+    },
+    {
+      "input": "undermine",
+      "output": "weaken"
+    },
+    {
+      "input": "redeem",
+      "output": "salvage"
+    },
+    {
+      "input": "lean",
+      "output": "slim"
+    },
+    {
+      "input": "mod",
+      "output": "modern"
+    },
+    {
+      "input": "inhuman",
+      "output": "cruel"
+    },
+    {
+      "input": "interior",
+      "output": "inside"
+    },
+    {
+      "input": "exercise",
+      "output": "workout"
+    },
+    {
+      "input": "glorious",
+      "output": "magnificent"
+    },
+    {
+      "input": "minimal",
+      "output": "limited"
+    },
+    {
+      "input": "constituent",
+      "output": "component"
+    },
+    {
+      "input": "dog",
+      "output": "puppy"
+    },
+    {
+      "input": "hollow",
+      "output": "empty"
+    },
+    {
+      "input": "tracking",
+      "output": "monitoring"
+    },
+    {
+      "input": "concise",
+      "output": "succinct"
+    },
+    {
+      "input": "smack",
+      "output": "hit"
+    },
+    {
+      "input": "slender",
+      "output": "thin"
+    },
+    {
+      "input": "unlike",
+      "output": "different"
+    },
+    {
+      "input": "back",
+      "output": "rear"
+    },
+    {
+      "input": "donate",
+      "output": "give"
+    },
+    {
+      "input": "lowly",
+      "output": "humble"
+    },
+    {
+      "input": "apply",
+      "output": "utilize"
+    },
+    {
+      "input": "strong",
+      "output": "powerful"
+    },
+    {
+      "input": "arch",
+      "output": "curve"
+    },
+    {
+      "input": "convey",
+      "output": "communicate"
+    },
+    {
+      "input": "ban",
+      "output": "prohibit"
+    },
+    {
+      "input": "awesome",
+      "output": "impressive"
+    },
+    {
+      "input": "sole",
+      "output": "unique"
+    },
+    {
+      "input": "prescribe",
+      "output": "recommend"
+    },
+    {
+      "input": "poll",
+      "output": "survey"
+    },
+    {
+      "input": "withdraw",
+      "output": "retract"
+    },
+    {
+      "input": "mixture",
+      "output": "blend"
+    },
+    {
+      "input": "organization",
+      "output": "association"
+    },
+    {
+      "input": "integrated",
+      "output": "combined"
+    },
+    {
+      "input": "qualification",
+      "output": "credential"
+    },
+    {
+      "input": "gloomy",
+      "output": "dismal"
+    },
+    {
+      "input": "seminal",
+      "output": "foundational"
+    },
+    {
+      "input": "exploitation",
+      "output": "abuse"
+    },
+    {
+      "input": "hire",
+      "output": "employ"
+    },
+    {
+      "input": "contradictory",
+      "output": "opposing"
+    },
+    {
+      "input": "protected",
+      "output": "guarded"
+    },
+    {
+      "input": "tour",
+      "output": "journey"
+    },
+    {
+      "input": "sane",
+      "output": "rational"
+    },
+    {
+      "input": "tragic",
+      "output": "catastrophic"
+    },
+    {
+      "input": "suitable",
+      "output": "appropriate"
+    },
+    {
+      "input": "recall",
+      "output": "remember"
+    },
+    {
+      "input": "intimate",
+      "output": "close"
+    },
+    {
+      "input": "central",
+      "output": "main"
+    },
+    {
+      "input": "loop",
+      "output": "circle"
+    },
+    {
+      "input": "available",
+      "output": "accessible"
+    },
+    {
+      "input": "exact",
+      "output": "precise"
+    },
+    {
+      "input": "culmination",
+      "output": "climax"
+    },
+    {
+      "input": "kit",
+      "output": "set"
+    },
+    {
+      "input": "force",
+      "output": "pressure"
+    },
+    {
+      "input": "fee",
+      "output": "charge"
+    },
+    {
+      "input": "policy",
+      "output": "strategy"
+    },
+    {
+      "input": "goofy",
+      "output": "silly"
+    },
+    {
+      "input": "forest",
+      "output": "woods"
+    },
+    {
+      "input": "match",
+      "output": "pair"
+    },
+    {
+      "input": "shallow",
+      "output": "superficial"
+    },
+    {
+      "input": "wait",
+      "output": "delay"
+    },
+    {
+      "input": "infectious",
+      "output": "contagious"
+    },
+    {
+      "input": "sporadic",
+      "output": "intermittent"
+    },
+    {
+      "input": "beneficial",
+      "output": "advantageous"
+    },
+    {
+      "input": "omit",
+      "output": "exclude"
+    },
+    {
+      "input": "overturn",
+      "output": "reverse"
+    },
+    {
+      "input": "latter",
+      "output": "former"
+    },
+    {
+      "input": "participation",
+      "output": "involvement"
+    },
+    {
+      "input": "unique",
+      "output": "distinctive"
+    },
+    {
+      "input": "fail",
+      "output": "unsuccessful"
+    },
+    {
+      "input": "increase",
+      "output": "augment"
+    },
+    {
+      "input": "destruction",
+      "output": "demolition"
+    },
+    {
+      "input": "aboriginal",
+      "output": "indigenous"
+    },
+    {
+      "input": "skeptical",
+      "output": "doubtful"
+    },
+    {
+      "input": "allow",
+      "output": "permit"
+    },
+    {
+      "input": "catch",
+      "output": "grab"
+    },
+    {
+      "input": "proceed",
+      "output": "continue"
+    },
+    {
+      "input": "urgent",
+      "output": "critical"
+    },
+    {
+      "input": "ridiculous",
+      "output": "ludicrous"
+    },
+    {
+      "input": "operation",
+      "output": "procedure"
+    },
+    {
+      "input": "fantastic",
+      "output": "wonderful"
+    },
+    {
+      "input": "plummet",
+      "output": "drop"
+    },
+    {
+      "input": "appeal",
+      "output": "attract"
+    },
+    {
+      "input": "function",
+      "output": "operate"
+    },
+    {
+      "input": "impartial",
+      "output": "unbiased"
+    },
+    {
+      "input": "uncomfortable",
+      "output": "unpleasant"
+    },
+    {
+      "input": "obtain",
+      "output": "acquire"
+    },
+    {
+      "input": "overpower",
+      "output": "dominate"
+    },
+    {
+      "input": "fulfill",
+      "output": "accomplish"
+    },
+    {
+      "input": "likeness",
+      "output": "similarity"
+    },
+    {
+      "input": "stout",
+      "output": "robust"
+    },
+    {
+      "input": "calendar",
+      "output": "schedule"
+    },
+    {
+      "input": "pest",
+      "output": "nuisance"
+    },
+    {
+      "input": "contend",
+      "output": "compete"
+    },
+    {
+      "input": "administration",
+      "output": "management"
+    },
+    {
+      "input": "disk",
+      "output": "disc"
+    },
+    {
+      "input": "producer",
+      "output": "creator"
+    },
+    {
+      "input": "lord",
+      "output": "master"
+    },
+    {
+      "input": "steal",
+      "output": "rob"
+    },
+    {
+      "input": "pan",
+      "output": "pot"
+    },
+    {
+      "input": "furnished",
+      "output": "equipped"
+    },
+    {
+      "input": "remedy",
+      "output": "solution"
+    },
+    {
+      "input": "uncertain",
+      "output": "doubtful"
+    },
+    {
+      "input": "answer",
+      "output": "reply"
+    },
+    {
+      "input": "bargain",
+      "output": "deal"
+    },
+    {
+      "input": "perception",
+      "output": "understanding"
+    },
+    {
+      "input": "end",
+      "output": "finish"
+    },
+    {
+      "input": "imminent",
+      "output": "impending"
+    },
+    {
+      "input": "immune",
+      "output": "resistant"
+    },
+    {
+      "input": "march",
+      "output": "advance"
+    },
+    {
+      "input": "undo",
+      "output": "reverse"
+    },
+    {
+      "input": "affair",
+      "output": "event"
+    },
+    {
+      "input": "sight",
+      "output": "vision"
+    },
+    {
+      "input": "desperate",
+      "output": "hopeless"
+    },
+    {
+      "input": "cut",
+      "output": "slice"
+    },
+    {
+      "input": "eastern",
+      "output": "western"
+    },
+    {
+      "input": "spirit",
+      "output": "soul"
+    },
+    {
+      "input": "maintenance",
+      "output": "upkeep"
+    },
+    {
+      "input": "produce",
+      "output": "create"
+    },
+    {
+      "input": "possession",
+      "output": "ownership"
+    },
+    {
+      "input": "intersect",
+      "output": "cross"
+    },
+    {
+      "input": "transition",
+      "output": "change"
+    },
+    {
+      "input": "tread",
+      "output": "step"
+    },
+    {
+      "input": "seem",
+      "output": "appear"
+    },
+    {
+      "input": "drunk",
+      "output": "intoxicated"
+    },
+    {
+      "input": "waiter",
+      "output": "server"
+    },
+    {
+      "input": "hot",
+      "output": "warm"
+    },
+    {
+      "input": "circumstance",
+      "output": "situation"
+    },
+    {
+      "input": "marry",
+      "output": "wed"
+    },
+    {
+      "input": "offer",
+      "output": "propose"
+    },
+    {
+      "input": "profess",
+      "output": "declare"
+    },
+    {
+      "input": "influential",
+      "output": "powerful"
+    },
+    {
+      "input": "score",
+      "output": "points"
+    },
+    {
+      "input": "left",
+      "output": "right"
+    },
+    {
+      "input": "fluid",
+      "output": "liquid"
+    },
+    {
+      "input": "advocacy",
+      "output": "support"
+    },
+    {
+      "input": "head",
+      "output": "chief"
+    },
+    {
+      "input": "affirmative",
+      "output": "positive"
+    },
+    {
+      "input": "mount",
+      "output": "climb"
+    },
+    {
+      "input": "accessible",
+      "output": "available"
+    },
+    {
+      "input": "spiritual",
+      "output": "religious"
+    },
+    {
+      "input": "grim",
+      "output": "dismal"
+    },
+    {
+      "input": "good",
+      "output": "excellent"
+    },
+    {
+      "input": "petroleum",
+      "output": "oil"
+    },
+    {
+      "input": "review",
+      "output": "evaluate"
+    },
+    {
+      "input": "inert",
+      "output": "inactive"
+    },
+    {
+      "input": "fictitious",
+      "output": "imaginary"
+    },
+    {
+      "input": "prevent",
+      "output": "stop"
+    },
+    {
+      "input": "gelatin",
+      "output": "jelly"
+    },
+    {
+      "input": "magnetic",
+      "output": "attractive"
+    },
+    {
+      "input": "compassion",
+      "output": "empathy"
+    },
+    {
+      "input": "work",
+      "output": "job"
+    },
+    {
+      "input": "wretched",
+      "output": "miserable"
+    },
+    {
+      "input": "guide",
+      "output": "direct"
+    },
+    {
+      "input": "supplemental",
+      "output": "additional"
+    },
+    {
+      "input": "massacre",
+      "output": "slaughter"
+    },
+    {
+      "input": "promote",
+      "output": "advance"
+    },
+    {
+      "input": "novel",
+      "output": "book"
+    },
+    {
+      "input": "meet",
+      "output": "encounter"
+    },
+    {
+      "input": "moist",
+      "output": "damp"
+    },
+    {
+      "input": "seat",
+      "output": "chair"
+    },
+    {
+      "input": "tender",
+      "output": "gentle"
+    },
+    {
+      "input": "bury",
+      "output": "inter"
+    },
+    {
+      "input": "hit",
+      "output": "strike"
+    },
+    {
+      "input": "boom",
+      "output": "explosion"
+    },
+    {
+      "input": "enhanced",
+      "output": "improved"
+    },
+    {
+      "input": "violence",
+      "output": "aggression"
+    },
+    {
+      "input": "quiet",
+      "output": "silent"
+    },
+    {
+      "input": "rocket",
+      "output": "missile"
+    },
+    {
+      "input": "carry",
+      "output": "hold"
+    },
+    {
+      "input": "pursue",
+      "output": "chase"
+    },
+    {
+      "input": "event",
+      "output": "occasion"
+    },
+    {
+      "input": "rightful",
+      "output": "just"
+    },
+    {
+      "input": "uncommon",
+      "output": "rare"
+    },
+    {
+      "input": "unfinished",
+      "output": "incomplete"
+    },
+    {
+      "input": "monetary",
+      "output": "financial"
+    },
+    {
+      "input": "amazing",
+      "output": "incredible"
+    },
+    {
+      "input": "hard",
+      "output": "challenging"
+    },
+    {
+      "input": "mouth",
+      "output": "lips"
+    },
+    {
+      "input": "oppose",
+      "output": "resist"
+    },
+    {
+      "input": "partition",
+      "output": "divide"
+    },
+    {
+      "input": "deposit",
+      "output": "credit"
+    },
+    {
+      "input": "plaza",
+      "output": "square"
+    },
+    {
+      "input": "dismiss",
+      "output": "release"
+    },
+    {
+      "input": "ring",
+      "output": "circle"
+    },
+    {
+      "input": "drink",
+      "output": "beverage"
+    },
+    {
+      "input": "debut",
+      "output": "premiere"
+    },
+    {
+      "input": "interesting",
+      "output": "engaging"
+    },
+    {
+      "input": "faint",
+      "output": "weak"
+    },
+    {
+      "input": "mindful",
+      "output": "aware"
+    },
+    {
+      "input": "eats",
+      "output": "consumes"
+    },
+    {
+      "input": "fatal",
+      "output": "deadly"
+    },
+    {
+      "input": "kernel",
+      "output": "core"
+    },
+    {
+      "input": "attach",
+      "output": "connect"
+    },
+    {
+      "input": "negotiate",
+      "output": "bargain"
+    },
+    {
+      "input": "confirm",
+      "output": "verify"
+    },
+    {
+      "input": "awake",
+      "output": "alert"
+    },
+    {
+      "input": "wash",
+      "output": "clean"
+    },
+    {
+      "input": "writ",
+      "output": "write"
+    },
+    {
+      "input": "row",
+      "output": "line"
+    },
+    {
+      "input": "cancel",
+      "output": "terminate"
+    },
+    {
+      "input": "tremendous",
+      "output": "enormous"
+    },
+    {
+      "input": "take",
+      "output": "grab"
+    },
+    {
+      "input": "covert",
+      "output": "secretive"
+    },
+    {
+      "input": "drive",
+      "output": "operate"
+    },
+    {
+      "input": "obscene",
+      "output": "vulgar"
+    },
+    {
+      "input": "danger",
+      "output": "peril"
+    },
+    {
+      "input": "pay",
+      "output": "compensate"
+    },
+    {
+      "input": "comfort",
+      "output": "ease"
+    },
+    {
+      "input": "key",
+      "output": "lock"
+    },
+    {
+      "input": "least",
+      "output": "minimal"
+    },
+    {
+      "input": "obedient",
+      "output": "compliant"
+    },
+    {
+      "input": "drill",
+      "output": "bore"
+    },
+    {
+      "input": "deposition",
+      "output": "testimony"
+    },
+    {
+      "input": "frame",
+      "output": "structure"
+    },
+    {
+      "input": "unified",
+      "output": "united"
+    },
+    {
+      "input": "human",
+      "output": "person"
+    },
+    {
+      "input": "news",
+      "output": "information"
+    },
+    {
+      "input": "theoretical",
+      "output": "conceptual"
+    },
+    {
+      "input": "withstand",
+      "output": "endure"
+    },
+    {
+      "input": "originate",
+      "output": "begin"
+    },
+    {
+      "input": "thick",
+      "output": "dense"
+    },
+    {
+      "input": "unnatural",
+      "output": "artificial"
+    },
+    {
+      "input": "appendix",
+      "output": "supplement"
+    },
+    {
+      "input": "beat",
+      "output": "defeat"
+    },
+    {
+      "input": "fate",
+      "output": "destiny"
+    },
+    {
+      "input": "assess",
+      "output": "evaluate"
+    },
+    {
+      "input": "dedication",
+      "output": "commitment"
+    },
+    {
+      "input": "learning",
+      "output": "studying"
+    },
+    {
+      "input": "neat",
+      "output": "tidy"
+    },
+    {
+      "input": "growth",
+      "output": "development"
+    },
+    {
+      "input": "uniform",
+      "output": "consistent"
+    },
+    {
+      "input": "chilling",
+      "output": "relaxing"
+    },
+    {
+      "input": "absurd",
+      "output": "ridiculous"
+    },
+    {
+      "input": "insufficient",
+      "output": "inadequate"
+    },
+    {
+      "input": "name",
+      "output": "identify"
+    },
+    {
+      "input": "tutor",
+      "output": "instructor"
+    },
+    {
+      "input": "labor",
+      "output": "work"
+    },
+    {
+      "input": "mastery",
+      "output": "expertise"
+    },
+    {
+      "input": "distribution",
+      "output": "dispersion"
+    },
+    {
+      "input": "obsolete",
+      "output": "outdated"
+    },
+    {
+      "input": "rainy",
+      "output": "wet"
+    },
+    {
+      "input": "swift",
+      "output": "speedy"
+    },
+    {
+      "input": "agency",
+      "output": "organization"
+    },
+    {
+      "input": "distinguished",
+      "output": "renowned"
+    },
+    {
+      "input": "authorize",
+      "output": "permit"
+    },
+    {
+      "input": "warrant",
+      "output": "authorize"
+    },
+    {
+      "input": "precise",
+      "output": "accurate"
+    },
+    {
+      "input": "keep",
+      "output": "retain"
+    },
+    {
+      "input": "first",
+      "output": "initial"
+    },
+    {
+      "input": "graceful",
+      "output": "elegant"
+    },
+    {
+      "input": "director",
+      "output": "manager"
+    },
+    {
+      "input": "functional",
+      "output": "operational"
+    },
+    {
+      "input": "antagonist",
+      "output": "protagonist"
+    },
+    {
+      "input": "occupy",
+      "output": "inhabit"
+    },
+    {
+      "input": "mortal",
+      "output": "finite"
+    },
+    {
+      "input": "noble",
+      "output": "distinguished"
+    },
+    {
+      "input": "stockpile",
+      "output": "accumulate"
+    },
+    {
+      "input": "guarantee",
+      "output": "assure"
+    },
+    {
+      "input": "swap",
+      "output": "exchange"
+    },
+    {
+      "input": "handle",
+      "output": "manage"
+    },
+    {
+      "input": "champion",
+      "output": "winner"
+    },
+    {
+      "input": "dense",
+      "output": "thick"
+    },
+    {
+      "input": "obscure",
+      "output": "unclear"
+    },
+    {
+      "input": "correlate",
+      "output": "associate"
+    },
+    {
+      "input": "burn",
+      "output": "ignite"
+    },
+    {
+      "input": "notable",
+      "output": "prominent"
+    },
+    {
+      "input": "tip",
+      "output": "advice"
+    },
+    {
+      "input": "approval",
+      "output": "endorsement"
+    },
+    {
+      "input": "include",
+      "output": "incorporate"
+    },
+    {
+      "input": "slight",
+      "output": "minor"
+    },
+    {
+      "input": "invasive",
+      "output": "intrusive"
+    },
+    {
+      "input": "centrist",
+      "output": "moderate"
+    },
+    {
+      "input": "collect",
+      "output": "gather"
+    },
+    {
+      "input": "unnamed",
+      "output": "anonymous"
+    },
+    {
+      "input": "predicate",
+      "output": "assertion"
+    },
+    {
+      "input": "desire",
+      "output": "want"
+    },
+    {
+      "input": "balance",
+      "output": "equilibrium"
+    },
+    {
+      "input": "detect",
+      "output": "identify"
+    },
+    {
+      "input": "stump",
+      "output": "confuse"
+    },
+    {
+      "input": "quote",
+      "output": "citation"
+    },
+    {
+      "input": "fragile",
+      "output": "delicate"
+    },
+    {
+      "input": "site",
+      "output": "website"
+    },
+    {
+      "input": "vicious",
+      "output": "cruel"
+    },
+    {
+      "input": "stripped",
+      "output": "bare"
+    },
+    {
+      "input": "encourage",
+      "output": "motivate"
+    },
+    {
+      "input": "piety",
+      "output": "devotion"
+    },
+    {
+      "input": "breed",
+      "output": "reproduce"
+    },
+    {
+      "input": "superstar",
+      "output": "celebrity"
+    },
+    {
+      "input": "female",
+      "output": "woman"
+    },
+    {
+      "input": "reform",
+      "output": "improve"
+    },
+    {
+      "input": "indigenous",
+      "output": "native"
+    },
+    {
+      "input": "support",
+      "output": "assist"
+    },
+    {
+      "input": "bizarre",
+      "output": "strange"
+    },
+    {
+      "input": "quarter",
+      "output": "fourth"
+    },
+    {
+      "input": "shift",
+      "output": "change"
+    },
+    {
+      "input": "announcement",
+      "output": "declaration"
+    },
+    {
+      "input": "lack",
+      "output": "deficiency"
+    },
+    {
+      "input": "gate",
+      "output": "door"
+    },
+    {
+      "input": "mute",
+      "output": "silent"
+    },
+    {
+      "input": "fundamental",
+      "output": "basic"
+    },
+    {
+      "input": "basis",
+      "output": "foundation"
+    },
+    {
+      "input": "fake",
+      "output": "counterfeit"
+    },
+    {
+      "input": "abide",
+      "output": "comply"
+    },
+    {
+      "input": "delightful",
+      "output": "pleasing"
+    },
+    {
+      "input": "yellow",
+      "output": "gold"
+    },
+    {
+      "input": "emphasize",
+      "output": "highlight"
+    },
+    {
+      "input": "plead",
+      "output": "beg"
+    },
+    {
+      "input": "war",
+      "output": "conflict"
+    },
+    {
+      "input": "vacation",
+      "output": "holiday"
+    },
+    {
+      "input": "alteration",
+      "output": "change"
+    },
+    {
+      "input": "accord",
+      "output": "agree"
+    },
+    {
+      "input": "owe",
+      "output": "indebted"
+    },
+    {
+      "input": "start",
+      "output": "begin"
+    },
+    {
+      "input": "cushion",
+      "output": "pillow"
+    },
+    {
+      "input": "natural",
+      "output": "organic"
+    },
+    {
+      "input": "mystic",
+      "output": "mysterious"
+    },
+    {
+      "input": "apt",
+      "output": "suitable"
+    },
+    {
+      "input": "only",
+      "output": "solely"
+    },
+    {
+      "input": "fetch",
+      "output": "retrieve"
+    },
+    {
+      "input": "sack",
+      "output": "bag"
+    },
+    {
+      "input": "glide",
+      "output": "slide"
+    },
+    {
+      "input": "reclaim",
+      "output": "recover"
+    },
+    {
+      "input": "import",
+      "output": "export"
+    },
+    {
+      "input": "demonstrate",
+      "output": "show"
+    },
+    {
+      "input": "detection",
+      "output": "discovery"
+    },
+    {
+      "input": "adequate",
+      "output": "sufficient"
+    },
+    {
+      "input": "sentimental",
+      "output": "emotional"
+    },
+    {
+      "input": "roadway",
+      "output": "highway"
+    },
+    {
+      "input": "contrary",
+      "output": "opposite"
+    },
+    {
+      "input": "gracious",
+      "output": "courteous"
+    },
+    {
+      "input": "collective",
+      "output": "grouped"
+    },
+    {
+      "input": "fruit",
+      "output": "produce"
+    },
+    {
+      "input": "operate",
+      "output": "run"
+    },
+    {
+      "input": "drops",
+      "output": "falls"
+    },
+    {
+      "input": "unbiased",
+      "output": "impartial"
+    },
+    {
+      "input": "pleasant",
+      "output": "enjoyable"
+    },
+    {
+      "input": "din",
+      "output": "noise"
+    },
+    {
+      "input": "rise",
+      "output": "ascend"
+    },
+    {
+      "input": "examination",
+      "output": "test"
+    },
+    {
+      "input": "citation",
+      "output": "reference"
+    },
+    {
+      "input": "centre",
+      "output": "middle"
+    },
+    {
+      "input": "remove",
+      "output": "eliminate"
+    },
+    {
+      "input": "join",
+      "output": "unite"
+    },
+    {
+      "input": "vehement",
+      "output": "passionate"
+    },
+    {
+      "input": "intermediary",
+      "output": "mediator"
+    },
+    {
+      "input": "subject",
+      "output": "topic"
+    },
+    {
+      "input": "relation",
+      "output": "connection"
+    },
+    {
+      "input": "see",
+      "output": "observe"
+    },
+    {
+      "input": "buck",
+      "output": "dollar"
+    },
+    {
+      "input": "forge",
+      "output": "create"
+    },
+    {
+      "input": "reliable",
+      "output": "dependable"
+    },
+    {
+      "input": "material",
+      "output": "substance"
+    },
+    {
+      "input": "loyal",
+      "output": "faithful"
+    },
+    {
+      "input": "cultured",
+      "output": "sophisticated"
+    },
+    {
+      "input": "exchange",
+      "output": "swap"
+    },
+    {
+      "input": "peak",
+      "output": "summit"
+    },
+    {
+      "input": "suffer",
+      "output": "endure"
+    },
+    {
+      "input": "fallacy",
+      "output": "misconception"
+    },
+    {
+      "input": "fall",
+      "output": "tumble"
+    },
+    {
+      "input": "archaic",
+      "output": "ancient"
+    },
+    {
+      "input": "scream",
+      "output": "yell"
+    },
+    {
+      "input": "unfold",
+      "output": "open"
+    },
+    {
+      "input": "notebook",
+      "output": "journal"
+    },
+    {
+      "input": "majesty",
+      "output": "sovereignty"
+    },
+    {
+      "input": "starter",
+      "output": "beginner"
+    },
+    {
+      "input": "enrollment",
+      "output": "registration"
+    },
+    {
+      "input": "delicate",
+      "output": "fragile"
+    },
+    {
+      "input": "franchise",
+      "output": "chain"
+    },
+    {
+      "input": "saddle",
+      "output": "tack"
+    },
+    {
+      "input": "risk",
+      "output": "danger"
+    },
+    {
+      "input": "browse",
+      "output": "surf"
+    },
+    {
+      "input": "ideal",
+      "output": "perfect"
+    },
+    {
+      "input": "interpret",
+      "output": "translate"
+    },
+    {
+      "input": "plant",
+      "output": "flora"
+    },
+    {
+      "input": "procure",
+      "output": "obtain"
+    },
+    {
+      "input": "incapable",
+      "output": "unable"
+    },
+    {
+      "input": "luck",
+      "output": "fortune"
+    },
+    {
+      "input": "aware",
+      "output": "conscious"
+    },
+    {
+      "input": "arrangement",
+      "output": "organization"
+    },
+    {
+      "input": "restrained",
+      "output": "controlled"
+    },
+    {
+      "input": "chop",
+      "output": "cut"
+    },
+    {
+      "input": "amateur",
+      "output": "novice"
+    },
+    {
+      "input": "cultural",
+      "output": "traditional"
+    },
+    {
+      "input": "final",
+      "output": "last"
+    },
+    {
+      "input": "array",
+      "output": "collection"
+    },
+    {
+      "input": "steep",
+      "output": "sharp"
+    },
+    {
+      "input": "singular",
+      "output": "individual"
+    },
+    {
+      "input": "western",
+      "output": "eastern"
+    },
+    {
+      "input": "lovely",
+      "output": "charming"
+    },
+    {
+      "input": "appearance",
+      "output": "look"
+    },
+    {
+      "input": "accurate",
+      "output": "precise"
+    },
+    {
+      "input": "question",
+      "output": "inquiry"
+    },
+    {
+      "input": "screen",
+      "output": "display"
+    },
+    {
+      "input": "supreme",
+      "output": "ultimate"
+    },
+    {
+      "input": "operative",
+      "output": "functional"
+    },
+    {
+      "input": "remarkable",
+      "output": "extraordinary"
+    },
+    {
+      "input": "lone",
+      "output": "solitary"
+    },
+    {
+      "input": "skirt",
+      "output": "dress"
+    },
+    {
+      "input": "refuge",
+      "output": "sanctuary"
+    },
+    {
+      "input": "kick",
+      "output": "strike"
+    },
+    {
+      "input": "uphold",
+      "output": "maintain"
+    },
+    {
+      "input": "militant",
+      "output": "aggressive"
+    },
+    {
+      "input": "estate",
+      "output": "property"
+    },
+    {
+      "input": "bitters",
+      "output": "sour"
+    },
+    {
+      "input": "stringent",
+      "output": "strict"
+    },
+    {
+      "input": "threatening",
+      "output": "menacing"
+    },
+    {
+      "input": "demon",
+      "output": "devil"
+    },
+    {
+      "input": "magistrate",
+      "output": "judge"
+    },
+    {
+      "input": "effective",
+      "output": "efficient"
+    },
+    {
+      "input": "spill",
+      "output": "pour"
+    },
+    {
+      "input": "astonishing",
+      "output": "amazing"
+    },
+    {
+      "input": "mention",
+      "output": "refer"
+    },
+    {
+      "input": "flat",
+      "output": "level"
+    },
+    {
+      "input": "cheap",
+      "output": "inexpensive"
+    },
+    {
+      "input": "thesis",
+      "output": "dissertation"
+    },
+    {
+      "input": "fit",
+      "output": "healthy"
+    },
+    {
+      "input": "understand",
+      "output": "comprehend"
+    },
+    {
+      "input": "everlasting",
+      "output": "eternal"
+    },
+    {
+      "input": "thin",
+      "output": "slim"
+    },
+    {
+      "input": "favorite",
+      "output": "preferred"
+    },
+    {
+      "input": "blunt",
+      "output": "direct"
+    },
+    {
+      "input": "artificial",
+      "output": "synthetic"
+    },
+    {
+      "input": "outlandish",
+      "output": "bizarre"
+    },
+    {
+      "input": "scar",
+      "output": "wound"
+    },
+    {
+      "input": "stand",
+      "output": "upright"
+    },
+    {
+      "input": "poor",
+      "output": "impoverished"
+    },
+    {
+      "input": "brittle",
+      "output": "fragile"
+    },
+    {
+      "input": "legend",
+      "output": "myth"
+    },
+    {
+      "input": "carriage",
+      "output": "wagon"
+    },
+    {
+      "input": "able",
+      "output": "capable"
+    },
+    {
+      "input": "rhythm",
+      "output": "beat"
+    },
+    {
+      "input": "top",
+      "output": "peak"
+    },
+    {
+      "input": "pressure",
+      "output": "stress"
+    },
+    {
+      "input": "lover",
+      "output": "sweetheart"
+    },
+    {
+      "input": "optimal",
+      "output": "ideal"
+    },
+    {
+      "input": "fictional",
+      "output": "imaginary"
+    },
+    {
+      "input": "positive",
+      "output": "optimistic"
+    },
+    {
+      "input": "apprehension",
+      "output": "anxiety"
+    },
+    {
+      "input": "pretty",
+      "output": "attractive"
+    },
+    {
+      "input": "tough",
+      "output": "challenging"
+    },
+    {
+      "input": "iteration",
+      "output": "repetition"
+    },
+    {
+      "input": "leaf",
+      "output": "foliage"
+    },
+    {
+      "input": "huge",
+      "output": "gigantic"
+    },
+    {
+      "input": "correspondence",
+      "output": "communication"
+    },
+    {
+      "input": "calculate",
+      "output": "compute"
+    },
+    {
+      "input": "murky",
+      "output": "cloudy"
+    },
+    {
+      "input": "solution",
+      "output": "answer"
+    },
+    {
+      "input": "ogre",
+      "output": "monster"
+    },
+    {
+      "input": "offensive",
+      "output": "insulting"
+    },
+    {
+      "input": "damaging",
+      "output": "destructive"
+    },
+    {
+      "input": "spike",
+      "output": "point"
+    },
+    {
+      "input": "season",
+      "output": "period"
+    },
+    {
+      "input": "specification",
+      "output": "description"
+    },
+    {
+      "input": "glean",
+      "output": "harvest"
+    },
+    {
+      "input": "verify",
+      "output": "confirm"
+    },
+    {
+      "input": "boost",
+      "output": "enhance"
+    },
+    {
+      "input": "mixed",
+      "output": "combined"
+    },
+    {
+      "input": "benefit",
+      "output": "advantage"
+    },
+    {
+      "input": "tally",
+      "output": "count"
+    },
+    {
+      "input": "gain",
+      "output": "acquire"
+    },
+    {
+      "input": "flame",
+      "output": "fire"
+    },
+    {
+      "input": "wish",
+      "output": "desire"
+    },
+    {
+      "input": "devise",
+      "output": "plan"
+    },
+    {
+      "input": "blow",
+      "output": "puff"
+    },
+    {
+      "input": "vicinity",
+      "output": "proximity"
+    },
+    {
+      "input": "untrue",
+      "output": "false"
+    },
+    {
+      "input": "poisonous",
+      "output": "toxic"
+    },
+    {
+      "input": "desirable",
+      "output": "attractive"
+    },
+    {
+      "input": "exotic",
+      "output": "foreign"
+    },
+    {
+      "input": "fun",
+      "output": "enjoyable"
+    },
+    {
+      "input": "sudden",
+      "output": "unexpected"
+    },
+    {
+      "input": "thought",
+      "output": "idea"
+    }
+  ]
+}

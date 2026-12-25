@@ -1,0 +1,3302 @@
+{
+  "seed": 41,
+  "task": "english-french",
+  "test": [
+    {
+      "input": "hearing",
+      "output": "audition"
+    },
+    {
+      "input": "often",
+      "output": "souvent"
+    },
+    {
+      "input": "gray",
+      "output": "gris"
+    },
+    {
+      "input": "like",
+      "output": "comme"
+    },
+    {
+      "input": "travel",
+      "output": "voyage"
+    },
+    {
+      "input": "marine",
+      "output": "marin"
+    },
+    {
+      "input": "security",
+      "output": "sécurité"
+    },
+    {
+      "input": "games",
+      "output": "jeux"
+    },
+    {
+      "input": "broadcast",
+      "output": "diffusion"
+    },
+    {
+      "input": "was",
+      "output": "était"
+    },
+    {
+      "input": "november",
+      "output": "novembre"
+    },
+    {
+      "input": "dry",
+      "output": "sec"
+    },
+    {
+      "input": "likes",
+      "output": "aime"
+    },
+    {
+      "input": "bridge",
+      "output": "pont"
+    },
+    {
+      "input": "proposal",
+      "output": "proposition"
+    },
+    {
+      "input": "reverse",
+      "output": "inverse"
+    },
+    {
+      "input": "son",
+      "output": "fils"
+    },
+    {
+      "input": "selection",
+      "output": "sélection"
+    },
+    {
+      "input": "little",
+      "output": "petit"
+    },
+    {
+      "input": "beach",
+      "output": "plage"
+    },
+    {
+      "input": "printing",
+      "output": "impression"
+    },
+    {
+      "input": "sense",
+      "output": "sens"
+    },
+    {
+      "input": "policy",
+      "output": "politique"
+    },
+    {
+      "input": "bench",
+      "output": "banc"
+    },
+    {
+      "input": "company",
+      "output": "entreprise"
+    },
+    {
+      "input": "template",
+      "output": "modèle"
+    },
+    {
+      "input": "each",
+      "output": "chaque"
+    },
+    {
+      "input": "value",
+      "output": "valeur"
+    },
+    {
+      "input": "example",
+      "output": "exemple"
+    },
+    {
+      "input": "customer",
+      "output": "client"
+    },
+    {
+      "input": "font",
+      "output": "police"
+    },
+    {
+      "input": "businesses",
+      "output": "entreprises"
+    },
+    {
+      "input": "commentary",
+      "output": "commentaire"
+    },
+    {
+      "input": "two",
+      "output": "deux"
+    },
+    {
+      "input": "programs",
+      "output": "programmes"
+    },
+    {
+      "input": "enterprises",
+      "output": "entreprises"
+    },
+    {
+      "input": "fees",
+      "output": "frais"
+    },
+    {
+      "input": "selling",
+      "output": "vente"
+    },
+    {
+      "input": "tower",
+      "output": "tour"
+    },
+    {
+      "input": "things",
+      "output": "choses"
+    },
+    {
+      "input": "phone",
+      "output": "téléphone"
+    },
+    {
+      "input": "now",
+      "output": "maintenant"
+    },
+    {
+      "input": "lady",
+      "output": "dame"
+    },
+    {
+      "input": "either",
+      "output": "soit"
+    },
+    {
+      "input": "between",
+      "output": "entre"
+    },
+    {
+      "input": "lake",
+      "output": "lac"
+    },
+    {
+      "input": "few",
+      "output": "quelques"
+    },
+    {
+      "input": "cooking",
+      "output": "cuisine"
+    },
+    {
+      "input": "office",
+      "output": "bureau"
+    },
+    {
+      "input": "tiny",
+      "output": "petit"
+    },
+    {
+      "input": "their",
+      "output": "leur"
+    },
+    {
+      "input": "facilities",
+      "output": "installations"
+    },
+    {
+      "input": "sustainable",
+      "output": "durable"
+    },
+    {
+      "input": "strong",
+      "output": "fort"
+    },
+    {
+      "input": "account",
+      "output": "compte"
+    },
+    {
+      "input": "holes",
+      "output": "trous"
+    },
+    {
+      "input": "every",
+      "output": "chaque"
+    },
+    {
+      "input": "relevant",
+      "output": "pertinent"
+    },
+    {
+      "input": "request",
+      "output": "demande"
+    },
+    {
+      "input": "contents",
+      "output": "contenu"
+    },
+    {
+      "input": "search",
+      "output": "recherche"
+    },
+    {
+      "input": "frame",
+      "output": "cadre"
+    },
+    {
+      "input": "then",
+      "output": "alors"
+    },
+    {
+      "input": "present",
+      "output": "présent"
+    },
+    {
+      "input": "marriage",
+      "output": "mariage"
+    },
+    {
+      "input": "modify",
+      "output": "modifier"
+    },
+    {
+      "input": "fight",
+      "output": "combat"
+    },
+    {
+      "input": "sixteen",
+      "output": "seize"
+    },
+    {
+      "input": "door",
+      "output": "porte"
+    },
+    {
+      "input": "band",
+      "output": "groupe"
+    },
+    {
+      "input": "reviewer",
+      "output": "critique"
+    },
+    {
+      "input": "alone",
+      "output": "seul"
+    },
+    {
+      "input": "leo",
+      "output": "lion"
+    },
+    {
+      "input": "relationships",
+      "output": "relations"
+    },
+    {
+      "input": "under",
+      "output": "sous"
+    },
+    {
+      "input": "share",
+      "output": "partager"
+    },
+    {
+      "input": "late",
+      "output": "tard"
+    },
+    {
+      "input": "born",
+      "output": "né"
+    },
+    {
+      "input": "everything",
+      "output": "tout"
+    },
+    {
+      "input": "gender",
+      "output": "sexe"
+    },
+    {
+      "input": "fashion",
+      "output": "mode"
+    },
+    {
+      "input": "ever",
+      "output": "jamais"
+    },
+    {
+      "input": "seven",
+      "output": "sept"
+    },
+    {
+      "input": "trick",
+      "output": "tour"
+    },
+    {
+      "input": "basis",
+      "output": "base"
+    },
+    {
+      "input": "wise",
+      "output": "sage"
+    },
+    {
+      "input": "clean",
+      "output": "propre"
+    },
+    {
+      "input": "high",
+      "output": "haut"
+    },
+    {
+      "input": "man",
+      "output": "homme"
+    },
+    {
+      "input": "colour",
+      "output": "couleur"
+    },
+    {
+      "input": "courses",
+      "output": "cours"
+    },
+    {
+      "input": "axis",
+      "output": "axe"
+    },
+    {
+      "input": "tel",
+      "output": "téléphone"
+    },
+    {
+      "input": "report",
+      "output": "rapport"
+    },
+    {
+      "input": "saw",
+      "output": "vu"
+    },
+    {
+      "input": "days",
+      "output": "jours"
+    },
+    {
+      "input": "passes",
+      "output": "passe"
+    },
+    {
+      "input": "town",
+      "output": "ville"
+    },
+    {
+      "input": "qualify",
+      "output": "qualifier"
+    },
+    {
+      "input": "speak",
+      "output": "parler"
+    },
+    {
+      "input": "done",
+      "output": "fait"
+    },
+    {
+      "input": "soil",
+      "output": "sol"
+    },
+    {
+      "input": "cash",
+      "output": "argent"
+    },
+    {
+      "input": "put",
+      "output": "mettre"
+    },
+    {
+      "input": "why",
+      "output": "pourquoi"
+    },
+    {
+      "input": "pitch",
+      "output": "terrain"
+    },
+    {
+      "input": "eve",
+      "output": "soir"
+    },
+    {
+      "input": "paying",
+      "output": "payer"
+    },
+    {
+      "input": "quotes",
+      "output": "citations"
+    },
+    {
+      "input": "round",
+      "output": "rond"
+    },
+    {
+      "input": "shooting",
+      "output": "tir"
+    },
+    {
+      "input": "pure",
+      "output": "pur"
+    },
+    {
+      "input": "news",
+      "output": "nouvelles"
+    },
+    {
+      "input": "more",
+      "output": "plus"
+    },
+    {
+      "input": "item",
+      "output": "article"
+    },
+    {
+      "input": "served",
+      "output": "servi"
+    },
+    {
+      "input": "drove",
+      "output": "conduit"
+    },
+    {
+      "input": "wood",
+      "output": "bois"
+    },
+    {
+      "input": "teen",
+      "output": "adolescent"
+    },
+    {
+      "input": "award",
+      "output": "prix"
+    },
+    {
+      "input": "his",
+      "output": "son"
+    },
+    {
+      "input": "large",
+      "output": "grand"
+    },
+    {
+      "input": "could",
+      "output": "pourrait"
+    },
+    {
+      "input": "effect",
+      "output": "effet"
+    },
+    {
+      "input": "where",
+      "output": "où"
+    },
+    {
+      "input": "gang",
+      "output": "bande"
+    },
+    {
+      "input": "reviews",
+      "output": "avis"
+    },
+    {
+      "input": "quick",
+      "output": "rapide"
+    },
+    {
+      "input": "bag",
+      "output": "sac"
+    },
+    {
+      "input": "told",
+      "output": "dit"
+    },
+    {
+      "input": "project",
+      "output": "projet"
+    },
+    {
+      "input": "life",
+      "output": "vie"
+    },
+    {
+      "input": "address",
+      "output": "adresse"
+    },
+    {
+      "input": "mainland",
+      "output": "continent"
+    },
+    {
+      "input": "system",
+      "output": "système"
+    },
+    {
+      "input": "far",
+      "output": "loin"
+    },
+    {
+      "input": "after",
+      "output": "après"
+    },
+    {
+      "input": "one",
+      "output": "un"
+    },
+    {
+      "input": "passing",
+      "output": "passage"
+    },
+    {
+      "input": "center",
+      "output": "centre"
+    },
+    {
+      "input": "money",
+      "output": "argent"
+    },
+    {
+      "input": "rather",
+      "output": "plutôt"
+    },
+    {
+      "input": "boom",
+      "output": "explosion"
+    },
+    {
+      "input": "experience",
+      "output": "expérience"
+    },
+    {
+      "input": "create",
+      "output": "créer"
+    },
+    {
+      "input": "treatment",
+      "output": "traitement"
+    },
+    {
+      "input": "changing",
+      "output": "changer"
+    },
+    {
+      "input": "hand",
+      "output": "main"
+    },
+    {
+      "input": "fake",
+      "output": "faux"
+    },
+    {
+      "input": "consciousness",
+      "output": "conscience"
+    },
+    {
+      "input": "know",
+      "output": "savoir"
+    },
+    {
+      "input": "your",
+      "output": "votre"
+    },
+    {
+      "input": "nicholas",
+      "output": "Nicolas"
+    },
+    {
+      "input": "able",
+      "output": "capable"
+    },
+    {
+      "input": "pattern",
+      "output": "motif"
+    },
+    {
+      "input": "you",
+      "output": "vous"
+    },
+    {
+      "input": "breast",
+      "output": "sein"
+    },
+    {
+      "input": "see",
+      "output": "voir"
+    },
+    {
+      "input": "number",
+      "output": "numéro"
+    },
+    {
+      "input": "since",
+      "output": "depuis"
+    },
+    {
+      "input": "during",
+      "output": "pendant"
+    },
+    {
+      "input": "feeling",
+      "output": "sentiment"
+    },
+    {
+      "input": "those",
+      "output": "ceux"
+    },
+    {
+      "input": "fast",
+      "output": "rapide"
+    },
+    {
+      "input": "breaks",
+      "output": "pauses"
+    },
+    {
+      "input": "conducted",
+      "output": "conduit"
+    },
+    {
+      "input": "would",
+      "output": "serait"
+    },
+    {
+      "input": "earth",
+      "output": "terre"
+    },
+    {
+      "input": "land",
+      "output": "terre"
+    },
+    {
+      "input": "produced",
+      "output": "produit"
+    },
+    {
+      "input": "measurement",
+      "output": "mesure"
+    },
+    {
+      "input": "suit",
+      "output": "costume"
+    },
+    {
+      "input": "merger",
+      "output": "fusion"
+    },
+    {
+      "input": "area",
+      "output": "zone"
+    },
+    {
+      "input": "talk",
+      "output": "parler"
+    },
+    {
+      "input": "turns",
+      "output": "tours"
+    },
+    {
+      "input": "ground",
+      "output": "sol"
+    },
+    {
+      "input": "daughters",
+      "output": "filles"
+    },
+    {
+      "input": "already",
+      "output": "déjà"
+    },
+    {
+      "input": "home",
+      "output": "maison"
+    },
+    {
+      "input": "output",
+      "output": "sortie"
+    },
+    {
+      "input": "wind",
+      "output": "vent"
+    },
+    {
+      "input": "proposals",
+      "output": "propositions"
+    },
+    {
+      "input": "contained",
+      "output": "contenu"
+    },
+    {
+      "input": "top",
+      "output": "haut"
+    },
+    {
+      "input": "hundred",
+      "output": "cent"
+    },
+    {
+      "input": "finding",
+      "output": "trouver"
+    },
+    {
+      "input": "even",
+      "output": "même"
+    },
+    {
+      "input": "speaking",
+      "output": "parler"
+    },
+    {
+      "input": "first",
+      "output": "premier"
+    },
+    {
+      "input": "mistake",
+      "output": "erreur"
+    },
+    {
+      "input": "thus",
+      "output": "ainsi"
+    },
+    {
+      "input": "silver",
+      "output": "argent"
+    },
+    {
+      "input": "cases",
+      "output": "cas"
+    },
+    {
+      "input": "tea",
+      "output": "thé"
+    },
+    {
+      "input": "creating",
+      "output": "création"
+    },
+    {
+      "input": "viola",
+      "output": "alto"
+    },
+    {
+      "input": "view",
+      "output": "vue"
+    },
+    {
+      "input": "practice",
+      "output": "pratique"
+    },
+    {
+      "input": "wave",
+      "output": "vague"
+    },
+    {
+      "input": "edge",
+      "output": "bord"
+    },
+    {
+      "input": "bond",
+      "output": "lien"
+    },
+    {
+      "input": "connecting",
+      "output": "reliant"
+    },
+    {
+      "input": "deal",
+      "output": "accord"
+    },
+    {
+      "input": "well",
+      "output": "bien"
+    },
+    {
+      "input": "arrives",
+      "output": "arrive"
+    },
+    {
+      "input": "members",
+      "output": "membres"
+    },
+    {
+      "input": "shares",
+      "output": "actions"
+    },
+    {
+      "input": "framework",
+      "output": "cadre"
+    },
+    {
+      "input": "searching",
+      "output": "recherche"
+    },
+    {
+      "input": "order",
+      "output": "commande"
+    },
+    {
+      "input": "only",
+      "output": "seulement"
+    },
+    {
+      "input": "wrote",
+      "output": "écrit"
+    },
+    {
+      "input": "june",
+      "output": "juin"
+    },
+    {
+      "input": "civilian",
+      "output": "civil"
+    },
+    {
+      "input": "truly",
+      "output": "vraiment"
+    },
+    {
+      "input": "law",
+      "output": "loi"
+    },
+    {
+      "input": "comes",
+      "output": "vient"
+    },
+    {
+      "input": "yet",
+      "output": "encore"
+    },
+    {
+      "input": "user",
+      "output": "utilisateur"
+    },
+    {
+      "input": "shot",
+      "output": "tir"
+    },
+    {
+      "input": "frank",
+      "output": "franc"
+    },
+    {
+      "input": "side",
+      "output": "côté"
+    },
+    {
+      "input": "critical",
+      "output": "critique"
+    },
+    {
+      "input": "chief",
+      "output": "chef"
+    },
+    {
+      "input": "crash",
+      "output": "accident"
+    },
+    {
+      "input": "leaving",
+      "output": "partir"
+    },
+    {
+      "input": "here",
+      "output": "ici"
+    },
+    {
+      "input": "people",
+      "output": "gens"
+    },
+    {
+      "input": "loves",
+      "output": "aime"
+    },
+    {
+      "input": "values",
+      "output": "valeurs"
+    },
+    {
+      "input": "room",
+      "output": "chambre"
+    },
+    {
+      "input": "pound",
+      "output": "livre"
+    },
+    {
+      "input": "voltage",
+      "output": "tension"
+    },
+    {
+      "input": "centers",
+      "output": "centres"
+    },
+    {
+      "input": "error",
+      "output": "erreur"
+    },
+    {
+      "input": "necessary",
+      "output": "nécessaire"
+    },
+    {
+      "input": "must",
+      "output": "doit"
+    },
+    {
+      "input": "friends",
+      "output": "amis"
+    },
+    {
+      "input": "voting",
+      "output": "vote"
+    },
+    {
+      "input": "tons",
+      "output": "tonnes"
+    },
+    {
+      "input": "south",
+      "output": "sud"
+    },
+    {
+      "input": "chorus",
+      "output": "refrain"
+    },
+    {
+      "input": "enough",
+      "output": "assez"
+    },
+    {
+      "input": "gate",
+      "output": "porte"
+    },
+    {
+      "input": "field",
+      "output": "champ"
+    },
+    {
+      "input": "criticism",
+      "output": "critique"
+    },
+    {
+      "input": "fire",
+      "output": "feu"
+    },
+    {
+      "input": "were",
+      "output": "étaient"
+    },
+    {
+      "input": "floor",
+      "output": "sol"
+    },
+    {
+      "input": "expanding",
+      "output": "expansion"
+    },
+    {
+      "input": "net",
+      "output": "réseau"
+    },
+    {
+      "input": "premiere",
+      "output": "première"
+    },
+    {
+      "input": "landmarks",
+      "output": "monuments"
+    },
+    {
+      "input": "same",
+      "output": "même"
+    },
+    {
+      "input": "development",
+      "output": "développement"
+    },
+    {
+      "input": "better",
+      "output": "mieux"
+    },
+    {
+      "input": "general",
+      "output": "général"
+    },
+    {
+      "input": "offering",
+      "output": "offre"
+    },
+    {
+      "input": "various",
+      "output": "divers"
+    },
+    {
+      "input": "stack",
+      "output": "pile"
+    },
+    {
+      "input": "king",
+      "output": "roi"
+    },
+    {
+      "input": "alexander",
+      "output": "Alexandre"
+    },
+    {
+      "input": "quote",
+      "output": "citation"
+    },
+    {
+      "input": "serial",
+      "output": "série"
+    },
+    {
+      "input": "story",
+      "output": "histoire"
+    },
+    {
+      "input": "file",
+      "output": "fichier"
+    },
+    {
+      "input": "guidelines",
+      "output": "directives"
+    },
+    {
+      "input": "hour",
+      "output": "heure"
+    },
+    {
+      "input": "writes",
+      "output": "écrit"
+    },
+    {
+      "input": "flight",
+      "output": "vol"
+    },
+    {
+      "input": "bread",
+      "output": "pain"
+    },
+    {
+      "input": "bodies",
+      "output": "corps"
+    },
+    {
+      "input": "method",
+      "output": "méthode"
+    },
+    {
+      "input": "assertion",
+      "output": "affirmation"
+    },
+    {
+      "input": "processing",
+      "output": "traitement"
+    },
+    {
+      "input": "monitoring",
+      "output": "surveillance"
+    },
+    {
+      "input": "counts",
+      "output": "compte"
+    },
+    {
+      "input": "girl",
+      "output": "fille"
+    },
+    {
+      "input": "disorders",
+      "output": "troubles"
+    },
+    {
+      "input": "data",
+      "output": "données"
+    },
+    {
+      "input": "network",
+      "output": "réseau"
+    },
+    {
+      "input": "included",
+      "output": "inclus"
+    },
+    {
+      "input": "lasted",
+      "output": "dernier"
+    },
+    {
+      "input": "past",
+      "output": "passé"
+    },
+    {
+      "input": "expensive",
+      "output": "cher"
+    },
+    {
+      "input": "yes",
+      "output": "oui"
+    },
+    {
+      "input": "dress",
+      "output": "robe"
+    },
+    {
+      "input": "careful",
+      "output": "prudent"
+    },
+    {
+      "input": "broadcasting",
+      "output": "diffusion"
+    },
+    {
+      "input": "take",
+      "output": "prendre"
+    },
+    {
+      "input": "words",
+      "output": "mots"
+    },
+    {
+      "input": "connection",
+      "output": "connexion"
+    },
+    {
+      "input": "simply",
+      "output": "simplement"
+    },
+    {
+      "input": "jail",
+      "output": "prison"
+    },
+    {
+      "input": "reason",
+      "output": "raison"
+    },
+    {
+      "input": "president",
+      "output": "président"
+    },
+    {
+      "input": "coffee",
+      "output": "café"
+    },
+    {
+      "input": "special",
+      "output": "spécial"
+    },
+    {
+      "input": "debut",
+      "output": "début"
+    },
+    {
+      "input": "serving",
+      "output": "service"
+    },
+    {
+      "input": "quebec",
+      "output": "Québec"
+    },
+    {
+      "input": "delay",
+      "output": "retard"
+    },
+    {
+      "input": "physics",
+      "output": "physique"
+    },
+    {
+      "input": "exit",
+      "output": "sortie"
+    },
+    {
+      "input": "strength",
+      "output": "force"
+    },
+    {
+      "input": "countries",
+      "output": "pays"
+    },
+    {
+      "input": "practical",
+      "output": "pratique"
+    },
+    {
+      "input": "wearing",
+      "output": "porter"
+    },
+    {
+      "input": "summer",
+      "output": "été"
+    },
+    {
+      "input": "reading",
+      "output": "lecture"
+    },
+    {
+      "input": "towers",
+      "output": "tours"
+    },
+    {
+      "input": "sound",
+      "output": "son"
+    },
+    {
+      "input": "died",
+      "output": "mort"
+    },
+    {
+      "input": "begins",
+      "output": "commence"
+    },
+    {
+      "input": "time",
+      "output": "temps"
+    },
+    {
+      "input": "thing",
+      "output": "chose"
+    },
+    {
+      "input": "preservation",
+      "output": "conservation"
+    },
+    {
+      "input": "finds",
+      "output": "trouve"
+    },
+    {
+      "input": "neck",
+      "output": "cou"
+    },
+    {
+      "input": "sea",
+      "output": "mer"
+    },
+    {
+      "input": "creation",
+      "output": "création"
+    },
+    {
+      "input": "kids",
+      "output": "enfants"
+    },
+    {
+      "input": "employment",
+      "output": "emploi"
+    },
+    {
+      "input": "together",
+      "output": "ensemble"
+    },
+    {
+      "input": "years",
+      "output": "années"
+    },
+    {
+      "input": "adults",
+      "output": "adultes"
+    },
+    {
+      "input": "pink",
+      "output": "rose"
+    },
+    {
+      "input": "dirty",
+      "output": "sale"
+    },
+    {
+      "input": "discover",
+      "output": "découvrir"
+    },
+    {
+      "input": "made",
+      "output": "fait"
+    },
+    {
+      "input": "latest",
+      "output": "dernier"
+    },
+    {
+      "input": "purple",
+      "output": "violet"
+    },
+    {
+      "input": "fine",
+      "output": "bien"
+    },
+    {
+      "input": "genera",
+      "output": "genre"
+    },
+    {
+      "input": "united",
+      "output": "uni"
+    },
+    {
+      "input": "very",
+      "output": "très"
+    },
+    {
+      "input": "females",
+      "output": "femmes"
+    },
+    {
+      "input": "complete",
+      "output": "complet"
+    },
+    {
+      "input": "front",
+      "output": "devant"
+    },
+    {
+      "input": "involvement",
+      "output": "implication"
+    },
+    {
+      "input": "towards",
+      "output": "vers"
+    },
+    {
+      "input": "others",
+      "output": "autres"
+    },
+    {
+      "input": "says",
+      "output": "dit"
+    },
+    {
+      "input": "down",
+      "output": "bas"
+    },
+    {
+      "input": "fresh",
+      "output": "frais"
+    },
+    {
+      "input": "cast",
+      "output": "distribution"
+    },
+    {
+      "input": "hole",
+      "output": "trou"
+    },
+    {
+      "input": "continues",
+      "output": "continue"
+    },
+    {
+      "input": "recognition",
+      "output": "reconnaissance"
+    },
+    {
+      "input": "wrong",
+      "output": "faux"
+    },
+    {
+      "input": "some",
+      "output": "quelques"
+    },
+    {
+      "input": "appeal",
+      "output": "appel"
+    },
+    {
+      "input": "perfect",
+      "output": "parfait"
+    },
+    {
+      "input": "husband",
+      "output": "mari"
+    },
+    {
+      "input": "common",
+      "output": "commun"
+    },
+    {
+      "input": "january",
+      "output": "janvier"
+    },
+    {
+      "input": "taken",
+      "output": "pris"
+    },
+    {
+      "input": "new",
+      "output": "nouveau"
+    },
+    {
+      "input": "relationship",
+      "output": "relation"
+    },
+    {
+      "input": "nest",
+      "output": "nid"
+    },
+    {
+      "input": "doing",
+      "output": "faire"
+    },
+    {
+      "input": "mesa",
+      "output": "table"
+    },
+    {
+      "input": "smart",
+      "output": "intelligent"
+    },
+    {
+      "input": "viewed",
+      "output": "vu"
+    },
+    {
+      "input": "humor",
+      "output": "humour"
+    },
+    {
+      "input": "not",
+      "output": "pas"
+    },
+    {
+      "input": "how",
+      "output": "comment"
+    },
+    {
+      "input": "head",
+      "output": "tête"
+    },
+    {
+      "input": "picture",
+      "output": "image"
+    },
+    {
+      "input": "salt",
+      "output": "sel"
+    },
+    {
+      "input": "timber",
+      "output": "bois"
+    },
+    {
+      "input": "house",
+      "output": "maison"
+    },
+    {
+      "input": "dear",
+      "output": "cher"
+    },
+    {
+      "input": "weight",
+      "output": "poids"
+    },
+    {
+      "input": "needed",
+      "output": "nécessaire"
+    },
+    {
+      "input": "month",
+      "output": "mois"
+    },
+    {
+      "input": "player",
+      "output": "joueur"
+    },
+    {
+      "input": "skiing",
+      "output": "ski"
+    },
+    {
+      "input": "dam",
+      "output": "barrage"
+    },
+    {
+      "input": "revenge",
+      "output": "vengeance"
+    },
+    {
+      "input": "written",
+      "output": "écrit"
+    },
+    {
+      "input": "diary",
+      "output": "journal"
+    },
+    {
+      "input": "physical",
+      "output": "physique"
+    },
+    {
+      "input": "foot",
+      "output": "pied"
+    },
+    {
+      "input": "journey",
+      "output": "voyage"
+    },
+    {
+      "input": "medium",
+      "output": "moyen"
+    },
+    {
+      "input": "choose",
+      "output": "choisir"
+    },
+    {
+      "input": "ending",
+      "output": "fin"
+    },
+    {
+      "input": "such",
+      "output": "tel"
+    },
+    {
+      "input": "from",
+      "output": "de"
+    },
+    {
+      "input": "apr",
+      "output": "avril"
+    },
+    {
+      "input": "results",
+      "output": "résultats"
+    },
+    {
+      "input": "videos",
+      "output": "vidéos"
+    },
+    {
+      "input": "topic",
+      "output": "sujet"
+    },
+    {
+      "input": "participating",
+      "output": "participant"
+    },
+    {
+      "input": "harbour",
+      "output": "port"
+    },
+    {
+      "input": "feelings",
+      "output": "sentiments"
+    },
+    {
+      "input": "low",
+      "output": "bas"
+    },
+    {
+      "input": "without",
+      "output": "sans"
+    }
+  ],
+  "dev": [
+    {
+      "input": "multiple",
+      "output": "plusieurs"
+    },
+    {
+      "input": "believed",
+      "output": "cru"
+    },
+    {
+      "input": "russian",
+      "output": "russe"
+    },
+    {
+      "input": "bit",
+      "output": "peu"
+    },
+    {
+      "input": "pictures",
+      "output": "images"
+    },
+    {
+      "input": "book",
+      "output": "livre"
+    },
+    {
+      "input": "for",
+      "output": "pour"
+    },
+    {
+      "input": "totally",
+      "output": "totalement"
+    },
+    {
+      "input": "feel",
+      "output": "sentir"
+    },
+    {
+      "input": "these",
+      "output": "ces"
+    },
+    {
+      "input": "nothing",
+      "output": "rien"
+    },
+    {
+      "input": "universe",
+      "output": "univers"
+    },
+    {
+      "input": "word",
+      "output": "mot"
+    },
+    {
+      "input": "financial",
+      "output": "financier"
+    },
+    {
+      "input": "raw",
+      "output": "cru"
+    },
+    {
+      "input": "race",
+      "output": "course"
+    },
+    {
+      "input": "warm",
+      "output": "chaud"
+    },
+    {
+      "input": "seems",
+      "output": "semble"
+    },
+    {
+      "input": "come",
+      "output": "venir"
+    },
+    {
+      "input": "makes",
+      "output": "fait"
+    },
+    {
+      "input": "broad",
+      "output": "large"
+    },
+    {
+      "input": "merging",
+      "output": "fusion"
+    },
+    {
+      "input": "model",
+      "output": "modèle"
+    },
+    {
+      "input": "solo",
+      "output": "seul"
+    },
+    {
+      "input": "contract",
+      "output": "contrat"
+    },
+    {
+      "input": "responsible",
+      "output": "responsable"
+    },
+    {
+      "input": "insurance",
+      "output": "assurance"
+    },
+    {
+      "input": "pre",
+      "output": "avant"
+    },
+    {
+      "input": "night",
+      "output": "nuit"
+    },
+    {
+      "input": "chairman",
+      "output": "président"
+    },
+    {
+      "input": "aim",
+      "output": "but"
+    },
+    {
+      "input": "blade",
+      "output": "lame"
+    },
+    {
+      "input": "driven",
+      "output": "conduit"
+    },
+    {
+      "input": "good",
+      "output": "bon"
+    },
+    {
+      "input": "small",
+      "output": "petit"
+    },
+    {
+      "input": "might",
+      "output": "pourrait"
+    },
+    {
+      "input": "movie",
+      "output": "film"
+    },
+    {
+      "input": "opinion",
+      "output": "avis"
+    },
+    {
+      "input": "said",
+      "output": "dit"
+    },
+    {
+      "input": "design",
+      "output": "conception"
+    },
+    {
+      "input": "woman",
+      "output": "femme"
+    },
+    {
+      "input": "identifying",
+      "output": "identifier"
+    },
+    {
+      "input": "make",
+      "output": "faire"
+    },
+    {
+      "input": "rights",
+      "output": "droits"
+    },
+    {
+      "input": "genus",
+      "output": "genre"
+    },
+    {
+      "input": "sole",
+      "output": "seul"
+    },
+    {
+      "input": "english",
+      "output": "anglais"
+    },
+    {
+      "input": "wedding",
+      "output": "mariage"
+    },
+    {
+      "input": "handling",
+      "output": "manipulation"
+    },
+    {
+      "input": "numbers",
+      "output": "nombres"
+    },
+    {
+      "input": "touring",
+      "output": "visite"
+    },
+    {
+      "input": "organizations",
+      "output": "organisations"
+    },
+    {
+      "input": "audience",
+      "output": "public"
+    },
+    {
+      "input": "against",
+      "output": "contre"
+    },
+    {
+      "input": "customers",
+      "output": "clients"
+    },
+    {
+      "input": "girls",
+      "output": "filles"
+    },
+    {
+      "input": "gone",
+      "output": "parti"
+    },
+    {
+      "input": "play",
+      "output": "jouer"
+    },
+    {
+      "input": "notably",
+      "output": "notamment"
+    },
+    {
+      "input": "debt",
+      "output": "dette"
+    },
+    {
+      "input": "talking",
+      "output": "parler"
+    },
+    {
+      "input": "easy",
+      "output": "facile"
+    },
+    {
+      "input": "fairly",
+      "output": "assez"
+    },
+    {
+      "input": "announcement",
+      "output": "annonce"
+    },
+    {
+      "input": "east",
+      "output": "est"
+    },
+    {
+      "input": "street",
+      "output": "rue"
+    },
+    {
+      "input": "safety",
+      "output": "sécurité"
+    },
+    {
+      "input": "bow",
+      "output": "arc"
+    },
+    {
+      "input": "edits",
+      "output": "modifications"
+    },
+    {
+      "input": "license",
+      "output": "licence"
+    },
+    {
+      "input": "areas",
+      "output": "zones"
+    },
+    {
+      "input": "answer",
+      "output": "réponse"
+    },
+    {
+      "input": "angel",
+      "output": "ange"
+    },
+    {
+      "input": "critic",
+      "output": "critique"
+    },
+    {
+      "input": "season",
+      "output": "saison"
+    },
+    {
+      "input": "object",
+      "output": "objet"
+    },
+    {
+      "input": "arch",
+      "output": "arc"
+    },
+    {
+      "input": "title",
+      "output": "titre"
+    },
+    {
+      "input": "enterprise",
+      "output": "entreprise"
+    },
+    {
+      "input": "function",
+      "output": "fonction"
+    },
+    {
+      "input": "day",
+      "output": "jour"
+    },
+    {
+      "input": "boss",
+      "output": "patron"
+    },
+    {
+      "input": "cat",
+      "output": "chat"
+    },
+    {
+      "input": "offer",
+      "output": "offre"
+    },
+    {
+      "input": "deck",
+      "output": "pont"
+    },
+    {
+      "input": "car",
+      "output": "voiture"
+    },
+    {
+      "input": "wants",
+      "output": "veut"
+    },
+    {
+      "input": "men",
+      "output": "hommes"
+    },
+    {
+      "input": "tale",
+      "output": "conte"
+    },
+    {
+      "input": "when",
+      "output": "quand"
+    },
+    {
+      "input": "bowl",
+      "output": "bol"
+    },
+    {
+      "input": "holder",
+      "output": "porte"
+    },
+    {
+      "input": "rating",
+      "output": "notation"
+    },
+    {
+      "input": "diverse",
+      "output": "divers"
+    },
+    {
+      "input": "four",
+      "output": "quatre"
+    },
+    {
+      "input": "say",
+      "output": "dire"
+    },
+    {
+      "input": "health",
+      "output": "santé"
+    },
+    {
+      "input": "crops",
+      "output": "cultures"
+    },
+    {
+      "input": "staff",
+      "output": "personnel"
+    },
+    {
+      "input": "available",
+      "output": "disponible"
+    }
+  ],
+  "pool": [
+    {
+      "input": "women",
+      "output": "femmes"
+    },
+    {
+      "input": "saying",
+      "output": "dire"
+    },
+    {
+      "input": "wine",
+      "output": "vin"
+    },
+    {
+      "input": "away",
+      "output": "loin"
+    },
+    {
+      "input": "prior",
+      "output": "avant"
+    },
+    {
+      "input": "remember",
+      "output": "souvenir"
+    },
+    {
+      "input": "dead",
+      "output": "mort"
+    },
+    {
+      "input": "music",
+      "output": "musique"
+    },
+    {
+      "input": "sale",
+      "output": "vente"
+    },
+    {
+      "input": "him",
+      "output": "lui"
+    },
+    {
+      "input": "exists",
+      "output": "existe"
+    },
+    {
+      "input": "purpose",
+      "output": "but"
+    },
+    {
+      "input": "telephone",
+      "output": "téléphone"
+    },
+    {
+      "input": "court",
+      "output": "tribunal"
+    },
+    {
+      "input": "edit",
+      "output": "modifier"
+    },
+    {
+      "input": "soccer",
+      "output": "football"
+    },
+    {
+      "input": "newspaper",
+      "output": "journal"
+    },
+    {
+      "input": "what",
+      "output": "quoi"
+    },
+    {
+      "input": "reply",
+      "output": "réponse"
+    },
+    {
+      "input": "endings",
+      "output": "fins"
+    },
+    {
+      "input": "blood",
+      "output": "sang"
+    },
+    {
+      "input": "ace",
+      "output": "as"
+    },
+    {
+      "input": "companies",
+      "output": "entreprises"
+    },
+    {
+      "input": "includes",
+      "output": "comprend"
+    },
+    {
+      "input": "products",
+      "output": "produits"
+    },
+    {
+      "input": "trading",
+      "output": "commerce"
+    },
+    {
+      "input": "remains",
+      "output": "reste"
+    },
+    {
+      "input": "chiefs",
+      "output": "chefs"
+    },
+    {
+      "input": "link",
+      "output": "lien"
+    },
+    {
+      "input": "transportation",
+      "output": "transport"
+    },
+    {
+      "input": "quality",
+      "output": "qualité"
+    },
+    {
+      "input": "months",
+      "output": "mois"
+    },
+    {
+      "input": "quickly",
+      "output": "rapidement"
+    },
+    {
+      "input": "posts",
+      "output": "publications"
+    },
+    {
+      "input": "venue",
+      "output": "lieu"
+    },
+    {
+      "input": "gas",
+      "output": "gaz"
+    },
+    {
+      "input": "professional",
+      "output": "professionnel"
+    },
+    {
+      "input": "old",
+      "output": "vieux"
+    },
+    {
+      "input": "arm",
+      "output": "bras"
+    },
+    {
+      "input": "march",
+      "output": "mars"
+    },
+    {
+      "input": "wire",
+      "output": "fil"
+    },
+    {
+      "input": "response",
+      "output": "réponse"
+    },
+    {
+      "input": "she",
+      "output": "elle"
+    },
+    {
+      "input": "attempt",
+      "output": "tentative"
+    },
+    {
+      "input": "three",
+      "output": "trois"
+    },
+    {
+      "input": "training",
+      "output": "formation"
+    },
+    {
+      "input": "peter",
+      "output": "Pierre"
+    },
+    {
+      "input": "block",
+      "output": "bloc"
+    },
+    {
+      "input": "speedy",
+      "output": "rapide"
+    },
+    {
+      "input": "awareness",
+      "output": "conscience"
+    },
+    {
+      "input": "gold",
+      "output": "or"
+    },
+    {
+      "input": "flow",
+      "output": "flux"
+    },
+    {
+      "input": "who",
+      "output": "qui"
+    },
+    {
+      "input": "left",
+      "output": "gauche"
+    },
+    {
+      "input": "red",
+      "output": "rouge"
+    },
+    {
+      "input": "departed",
+      "output": "parti"
+    },
+    {
+      "input": "are",
+      "output": "sont"
+    },
+    {
+      "input": "them",
+      "output": "eux"
+    },
+    {
+      "input": "love",
+      "output": "amour"
+    },
+    {
+      "input": "path",
+      "output": "chemin"
+    },
+    {
+      "input": "year",
+      "output": "année"
+    },
+    {
+      "input": "may",
+      "output": "peut"
+    },
+    {
+      "input": "many",
+      "output": "beaucoup"
+    },
+    {
+      "input": "faith",
+      "output": "foi"
+    },
+    {
+      "input": "white",
+      "output": "blanc"
+    },
+    {
+      "input": "deletion",
+      "output": "suppression"
+    },
+    {
+      "input": "last",
+      "output": "dernier"
+    },
+    {
+      "input": "log",
+      "output": "journal"
+    },
+    {
+      "input": "unable",
+      "output": "incapable"
+    },
+    {
+      "input": "again",
+      "output": "encore"
+    },
+    {
+      "input": "week",
+      "output": "semaine"
+    },
+    {
+      "input": "cheers",
+      "output": "santé"
+    },
+    {
+      "input": "acres",
+      "output": "hectares"
+    },
+    {
+      "input": "empty",
+      "output": "vide"
+    },
+    {
+      "input": "family",
+      "output": "famille"
+    },
+    {
+      "input": "pine",
+      "output": "pin"
+    },
+    {
+      "input": "essay",
+      "output": "dissertation"
+    },
+    {
+      "input": "much",
+      "output": "beaucoup"
+    },
+    {
+      "input": "winds",
+      "output": "vents"
+    },
+    {
+      "input": "cats",
+      "output": "chats"
+    },
+    {
+      "input": "bed",
+      "output": "lit"
+    },
+    {
+      "input": "exposure",
+      "output": "exposition"
+    },
+    {
+      "input": "persons",
+      "output": "personnes"
+    },
+    {
+      "input": "use",
+      "output": "utiliser"
+    },
+    {
+      "input": "body",
+      "output": "corps"
+    },
+    {
+      "input": "developing",
+      "output": "développement"
+    },
+    {
+      "input": "fair",
+      "output": "juste"
+    },
+    {
+      "input": "free",
+      "output": "gratuit"
+    },
+    {
+      "input": "society",
+      "output": "société"
+    },
+    {
+      "input": "have",
+      "output": "avoir"
+    },
+    {
+      "input": "aids",
+      "output": "aides"
+    },
+    {
+      "input": "hours",
+      "output": "heures"
+    },
+    {
+      "input": "cannon",
+      "output": "canon"
+    },
+    {
+      "input": "fee",
+      "output": "frais"
+    },
+    {
+      "input": "kitchen",
+      "output": "cuisine"
+    },
+    {
+      "input": "commitment",
+      "output": "engagement"
+    },
+    {
+      "input": "tributary",
+      "output": "affluent"
+    },
+    {
+      "input": "hell",
+      "output": "enfer"
+    },
+    {
+      "input": "refuses",
+      "output": "refuse"
+    },
+    {
+      "input": "bottom",
+      "output": "fond"
+    },
+    {
+      "input": "times",
+      "output": "fois"
+    },
+    {
+      "input": "false",
+      "output": "faux"
+    },
+    {
+      "input": "too",
+      "output": "aussi"
+    },
+    {
+      "input": "patron",
+      "output": "client"
+    },
+    {
+      "input": "feat",
+      "output": "exploit"
+    },
+    {
+      "input": "fate",
+      "output": "destin"
+    },
+    {
+      "input": "buy",
+      "output": "acheter"
+    },
+    {
+      "input": "had",
+      "output": "avait"
+    },
+    {
+      "input": "movies",
+      "output": "films"
+    },
+    {
+      "input": "that",
+      "output": "cela"
+    },
+    {
+      "input": "trade",
+      "output": "commerce"
+    },
+    {
+      "input": "canvas",
+      "output": "toile"
+    },
+    {
+      "input": "threat",
+      "output": "menace"
+    },
+    {
+      "input": "none",
+      "output": "aucun"
+    },
+    {
+      "input": "less",
+      "output": "moins"
+    },
+    {
+      "input": "breed",
+      "output": "race"
+    },
+    {
+      "input": "around",
+      "output": "autour"
+    },
+    {
+      "input": "kiss",
+      "output": "baiser"
+    },
+    {
+      "input": "required",
+      "output": "nécessaire"
+    },
+    {
+      "input": "deleting",
+      "output": "suppression"
+    },
+    {
+      "input": "full",
+      "output": "plein"
+    },
+    {
+      "input": "park",
+      "output": "parc"
+    },
+    {
+      "input": "analysis",
+      "output": "analyse"
+    },
+    {
+      "input": "seen",
+      "output": "vu"
+    },
+    {
+      "input": "grid",
+      "output": "grille"
+    },
+    {
+      "input": "hands",
+      "output": "mains"
+    },
+    {
+      "input": "our",
+      "output": "notre"
+    },
+    {
+      "input": "grace",
+      "output": "grâce"
+    },
+    {
+      "input": "encounter",
+      "output": "rencontre"
+    },
+    {
+      "input": "aware",
+      "output": "conscient"
+    },
+    {
+      "input": "still",
+      "output": "encore"
+    },
+    {
+      "input": "game",
+      "output": "jeu"
+    },
+    {
+      "input": "leader",
+      "output": "chef"
+    },
+    {
+      "input": "hot",
+      "output": "chaud"
+    },
+    {
+      "input": "gaming",
+      "output": "jeu"
+    },
+    {
+      "input": "meet",
+      "output": "rencontrer"
+    },
+    {
+      "input": "numerous",
+      "output": "nombreux"
+    },
+    {
+      "input": "hook",
+      "output": "crochet"
+    },
+    {
+      "input": "case",
+      "output": "cas"
+    },
+    {
+      "input": "knowing",
+      "output": "savoir"
+    },
+    {
+      "input": "blank",
+      "output": "vide"
+    },
+    {
+      "input": "motorcycle",
+      "output": "moto"
+    },
+    {
+      "input": "tail",
+      "output": "queue"
+    },
+    {
+      "input": "occupation",
+      "output": "profession"
+    },
+    {
+      "input": "show",
+      "output": "spectacle"
+    },
+    {
+      "input": "product",
+      "output": "produit"
+    },
+    {
+      "input": "map",
+      "output": "carte"
+    },
+    {
+      "input": "true",
+      "output": "vrai"
+    },
+    {
+      "input": "garden",
+      "output": "jardin"
+    },
+    {
+      "input": "success",
+      "output": "succès"
+    },
+    {
+      "input": "give",
+      "output": "donner"
+    },
+    {
+      "input": "peer",
+      "output": "pair"
+    },
+    {
+      "input": "fighting",
+      "output": "combat"
+    },
+    {
+      "input": "color",
+      "output": "couleur"
+    },
+    {
+      "input": "fat",
+      "output": "gras"
+    },
+    {
+      "input": "market",
+      "output": "marché"
+    },
+    {
+      "input": "wall",
+      "output": "mur"
+    },
+    {
+      "input": "publishing",
+      "output": "publication"
+    },
+    {
+      "input": "black",
+      "output": "noir"
+    },
+    {
+      "input": "set",
+      "output": "ensemble"
+    },
+    {
+      "input": "sounds",
+      "output": "sons"
+    },
+    {
+      "input": "daughter",
+      "output": "fille"
+    },
+    {
+      "input": "playing",
+      "output": "jouer"
+    },
+    {
+      "input": "always",
+      "output": "toujours"
+    },
+    {
+      "input": "personal",
+      "output": "personnel"
+    },
+    {
+      "input": "size",
+      "output": "taille"
+    },
+    {
+      "input": "naked",
+      "output": "nu"
+    },
+    {
+      "input": "exhibition",
+      "output": "exposition"
+    },
+    {
+      "input": "biased",
+      "output": "partial"
+    },
+    {
+      "input": "research",
+      "output": "recherche"
+    },
+    {
+      "input": "freight",
+      "output": "fret"
+    },
+    {
+      "input": "bone",
+      "output": "os"
+    },
+    {
+      "input": "corner",
+      "output": "coin"
+    },
+    {
+      "input": "all",
+      "output": "tous"
+    },
+    {
+      "input": "best",
+      "output": "meilleur"
+    },
+    {
+      "input": "middle",
+      "output": "milieu"
+    },
+    {
+      "input": "leave",
+      "output": "partir"
+    },
+    {
+      "input": "roads",
+      "output": "routes"
+    },
+    {
+      "input": "agreement",
+      "output": "accord"
+    },
+    {
+      "input": "outline",
+      "output": "contour"
+    },
+    {
+      "input": "tough",
+      "output": "difficile"
+    },
+    {
+      "input": "sensitive",
+      "output": "sensible"
+    },
+    {
+      "input": "help",
+      "output": "aide"
+    },
+    {
+      "input": "really",
+      "output": "vraiment"
+    },
+    {
+      "input": "mark",
+      "output": "marque"
+    },
+    {
+      "input": "notice",
+      "output": "avis"
+    },
+    {
+      "input": "wear",
+      "output": "porter"
+    },
+    {
+      "input": "difficult",
+      "output": "difficile"
+    },
+    {
+      "input": "young",
+      "output": "jeune"
+    },
+    {
+      "input": "motto",
+      "output": "devise"
+    },
+    {
+      "input": "departure",
+      "output": "départ"
+    },
+    {
+      "input": "identify",
+      "output": "identifier"
+    },
+    {
+      "input": "chile",
+      "output": "Chili"
+    },
+    {
+      "input": "but",
+      "output": "mais"
+    },
+    {
+      "input": "having",
+      "output": "avoir"
+    },
+    {
+      "input": "snake",
+      "output": "serpent"
+    },
+    {
+      "input": "enters",
+      "output": "entre"
+    },
+    {
+      "input": "fields",
+      "output": "champs"
+    },
+    {
+      "input": "carolina",
+      "output": "Caroline"
+    },
+    {
+      "input": "choice",
+      "output": "choix"
+    },
+    {
+      "input": "content",
+      "output": "contenu"
+    },
+    {
+      "input": "several",
+      "output": "plusieurs"
+    },
+    {
+      "input": "assists",
+      "output": "aide"
+    },
+    {
+      "input": "right",
+      "output": "droit"
+    },
+    {
+      "input": "experiment",
+      "output": "expérience"
+    },
+    {
+      "input": "picks",
+      "output": "choix"
+    },
+    {
+      "input": "manufacturing",
+      "output": "fabrication"
+    },
+    {
+      "input": "males",
+      "output": "hommes"
+    },
+    {
+      "input": "fun",
+      "output": "amusement"
+    },
+    {
+      "input": "grey",
+      "output": "gris"
+    },
+    {
+      "input": "never",
+      "output": "jamais"
+    },
+    {
+      "input": "politics",
+      "output": "politique"
+    },
+    {
+      "input": "varying",
+      "output": "variant"
+    },
+    {
+      "input": "different",
+      "output": "différent"
+    },
+    {
+      "input": "exhibit",
+      "output": "exposition"
+    },
+    {
+      "input": "price",
+      "output": "prix"
+    },
+    {
+      "input": "ends",
+      "output": "fins"
+    },
+    {
+      "input": "can",
+      "output": "peut"
+    },
+    {
+      "input": "rest",
+      "output": "repos"
+    },
+    {
+      "input": "rank",
+      "output": "rang"
+    },
+    {
+      "input": "organization",
+      "output": "organisation"
+    },
+    {
+      "input": "country",
+      "output": "pays"
+    },
+    {
+      "input": "found",
+      "output": "trouvé"
+    },
+    {
+      "input": "management",
+      "output": "gestion"
+    },
+    {
+      "input": "city",
+      "output": "ville"
+    },
+    {
+      "input": "dual",
+      "output": "double"
+    },
+    {
+      "input": "shape",
+      "output": "forme"
+    },
+    {
+      "input": "letter",
+      "output": "lettre"
+    },
+    {
+      "input": "series",
+      "output": "série"
+    },
+    {
+      "input": "approximately",
+      "output": "environ"
+    },
+    {
+      "input": "holy",
+      "output": "saint"
+    },
+    {
+      "input": "break",
+      "output": "pause"
+    },
+    {
+      "input": "work",
+      "output": "travail"
+    },
+    {
+      "input": "wide",
+      "output": "large"
+    },
+    {
+      "input": "arms",
+      "output": "bras"
+    },
+    {
+      "input": "world",
+      "output": "monde"
+    },
+    {
+      "input": "north",
+      "output": "nord"
+    },
+    {
+      "input": "before",
+      "output": "avant"
+    },
+    {
+      "input": "with",
+      "output": "avec"
+    },
+    {
+      "input": "protests",
+      "output": "manifestations"
+    },
+    {
+      "input": "load",
+      "output": "charger"
+    },
+    {
+      "input": "big",
+      "output": "grand"
+    },
+    {
+      "input": "region",
+      "output": "région"
+    },
+    {
+      "input": "subject",
+      "output": "sujet"
+    },
+    {
+      "input": "beginning",
+      "output": "début"
+    },
+    {
+      "input": "slow",
+      "output": "lent"
+    },
+    {
+      "input": "bones",
+      "output": "os"
+    },
+    {
+      "input": "end",
+      "output": "fin"
+    },
+    {
+      "input": "eleven",
+      "output": "onze"
+    },
+    {
+      "input": "call",
+      "output": "appel"
+    },
+    {
+      "input": "green",
+      "output": "vert"
+    },
+    {
+      "input": "stuff",
+      "output": "choses"
+    },
+    {
+      "input": "allows",
+      "output": "permet"
+    },
+    {
+      "input": "ladies",
+      "output": "dames"
+    },
+    {
+      "input": "signing",
+      "output": "signer"
+    },
+    {
+      "input": "races",
+      "output": "courses"
+    },
+    {
+      "input": "other",
+      "output": "autre"
+    },
+    {
+      "input": "course",
+      "output": "cours"
+    },
+    {
+      "input": "heath",
+      "output": "santé"
+    },
+    {
+      "input": "level",
+      "output": "niveau"
+    },
+    {
+      "input": "line",
+      "output": "ligne"
+    },
+    {
+      "input": "crazy",
+      "output": "fou"
+    },
+    {
+      "input": "french",
+      "output": "français"
+    },
+    {
+      "input": "september",
+      "output": "septembre"
+    },
+    {
+      "input": "bet",
+      "output": "pari"
+    },
+    {
+      "input": "thread",
+      "output": "fil"
+    },
+    {
+      "input": "being",
+      "output": "être"
+    },
+    {
+      "input": "trip",
+      "output": "voyage"
+    },
+    {
+      "input": "trouble",
+      "output": "problème"
+    },
+    {
+      "input": "sons",
+      "output": "fils"
+    },
+    {
+      "input": "sentences",
+      "output": "phrases"
+    },
+    {
+      "input": "filed",
+      "output": "champ"
+    },
+    {
+      "input": "tour",
+      "output": "visite"
+    },
+    {
+      "input": "and",
+      "output": "et"
+    },
+    {
+      "input": "way",
+      "output": "chemin"
+    },
+    {
+      "input": "children",
+      "output": "enfants"
+    },
+    {
+      "input": "mary",
+      "output": "Marie"
+    },
+    {
+      "input": "airing",
+      "output": "diffusion"
+    },
+    {
+      "input": "april",
+      "output": "avril"
+    },
+    {
+      "input": "history",
+      "output": "histoire"
+    },
+    {
+      "input": "problem",
+      "output": "problème"
+    },
+    {
+      "input": "unlikely",
+      "output": "improbable"
+    },
+    {
+      "input": "evil",
+      "output": "mal"
+    },
+    {
+      "input": "also",
+      "output": "aussi"
+    },
+    {
+      "input": "continuous",
+      "output": "continu"
+    },
+    {
+      "input": "need",
+      "output": "besoin"
+    },
+    {
+      "input": "language",
+      "output": "langue"
+    },
+    {
+      "input": "tone",
+      "output": "ton"
+    },
+    {
+      "input": "bonus",
+      "output": "prime"
+    },
+    {
+      "input": "brand",
+      "output": "marque"
+    },
+    {
+      "input": "safe",
+      "output": "sûr"
+    },
+    {
+      "input": "iron",
+      "output": "fer"
+    },
+    {
+      "input": "find",
+      "output": "trouver"
+    },
+    {
+      "input": "navy",
+      "output": "marine"
+    },
+    {
+      "input": "critics",
+      "output": "critiques"
+    },
+    {
+      "input": "road",
+      "output": "route"
+    },
+    {
+      "input": "takes",
+      "output": "prend"
+    },
+    {
+      "input": "crop",
+      "output": "culture"
+    },
+    {
+      "input": "bears",
+      "output": "ours"
+    },
+    {
+      "input": "friend",
+      "output": "ami"
+    },
+    {
+      "input": "main",
+      "output": "principal"
+    },
+    {
+      "input": "death",
+      "output": "mort"
+    },
+    {
+      "input": "name",
+      "output": "nom"
+    },
+    {
+      "input": "bid",
+      "output": "offre"
+    },
+    {
+      "input": "video",
+      "output": "vidéo"
+    },
+    {
+      "input": "profile",
+      "output": "profil"
+    },
+    {
+      "input": "rape",
+      "output": "viol"
+    },
+    {
+      "input": "back",
+      "output": "dos"
+    },
+    {
+      "input": "short",
+      "output": "court"
+    },
+    {
+      "input": "read",
+      "output": "lire"
+    },
+    {
+      "input": "plot",
+      "output": "intrigue"
+    },
+    {
+      "input": "racing",
+      "output": "course"
+    },
+    {
+      "input": "nobody",
+      "output": "personne"
+    },
+    {
+      "input": "prices",
+      "output": "prix"
+    },
+    {
+      "input": "luck",
+      "output": "chance"
+    },
+    {
+      "input": "registration",
+      "output": "inscription"
+    },
+    {
+      "input": "technical",
+      "output": "technique"
+    },
+    {
+      "input": "facility",
+      "output": "installation"
+    },
+    {
+      "input": "sentence",
+      "output": "phrase"
+    },
+    {
+      "input": "hard",
+      "output": "difficile"
+    },
+    {
+      "input": "follows",
+      "output": "suites"
+    },
+    {
+      "input": "bear",
+      "output": "ours"
+    },
+    {
+      "input": "tanks",
+      "output": "chars"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+三个新的 a 任务已经跑完。五档都有结果。方法和反义词、英译法相同：Hendel 的 5-shot，最后一个 token 的 residual 直接替换。
+
+任务：
+- synonym 同义词。测试 400 题。
+- english-spanish 英译西。测试 400 题。
+- present-past 现在式到过去式。题量较少，测试约 190 题。
+
+顺序：Base、SFT、DPO、RLVR、Olmo-3.1。
+
+
+一、同义词 synonym
+
+阶段        层    零样本    任务向量    打乱    5-shot    base 向量迁入    transfer ratio
+Base        22    0.022     0.355       0.168   0.510     —               —
+SFT         21    0.015     0.295       0.212   0.470     0.278           0.94
+DPO         21    0.020     0.307       0.210   0.460     0.290           0.94
+RLVR        21    0.020     0.310       0.180   0.468     0.280           0.90
+Olmo-3.1    21    0.020     0.297       0.147   0.427     0.268           0.89
+
+同义词本身比反义词难，5-shot 只有大约一半对。形状一样：base 上向量最强，SFT 之后变弱并稳住，base 向量迁过去的比例大约 0.9。
+
+
+二、英译西 english-spanish
+
+阶段        层    零样本    任务向量    打乱    5-shot    base 向量迁入    transfer ratio
+Base        21    0.000     0.733       0.608   0.858     —               —
+SFT         20    0.000     0.530       0.223   0.820     0.543           1.02
+DPO         21    0.000     0.550       0.273   0.823     0.548           1.00
+RLVR        20    0.000     0.555       0.285   0.823     0.560           1.01
+Olmo-3.1    20    0.000     0.552       0.335   0.795     0.553           1.00
+
+和英译法几乎同一张图。Base 上向量 0.73，接近 5-shot 的 0.86。后训练之后向量掉到 0.53–0.56，5-shot 仍在 0.80 左右。Base 向量迁入的 transfer ratio 约等于 1。
+
+
+三、现在式到过去式 present-past
+
+阶段        层    零样本    任务向量    打乱    5-shot    base 向量迁入    transfer ratio
+Base        24    0.000     0.827       0.000   1.000     —               —
+SFT         24    0.000     0.445       0.000   0.995     0.387           0.87
+DPO         24    0.000     0.429       0.000   0.995     0.387           0.90
+RLVR        24    0.000     0.424       0.000   0.995     0.387           0.91
+Olmo-3.1    24    0.000     0.366       0.000   0.995     0.366           1.00
+
+这一组最干净。打乱向量全程是 0，5-shot 几乎全对。Base 上替换向量能到 0.83。一进 SFT 就掉到 0.45 左右，Olmo-3.1 再降到 0.37。迁入的 base 向量和该档自己抽的向量一样。
+
+
+四、和前两个任务放在一起
+
+            Base 向量    后训练向量（大约）    5-shot 是否稳住    transfer ratio
+反义词      0.70         和 base 接近          是                 以前那次也高
+英译法      0.74         0.45                  是，约 0.80        0.92–1.00
+同义词      0.36         0.30                  是，约 0.46        0.89–0.94
+英译西      0.73         0.54                  是，约 0.82        1.00
+过去式      0.83         0.37–0.45             是，约 1.00        0.87–1.00
+
+同样的规律：
+1. 零样本几乎不会做。
+2. 真 5-shot 从 base 到 Olmo-3.1 差不多。
+3. 任务向量在 base 上就能抽出来，而且通常就在第 19–24 层。
+4. 后训练之后，替换向量的绝对效果变弱，然后稳住。方向还在。
+5. 把 base 的向量原样搬到后面每一档，效果和那一档自己抽的几乎一样。
+
+过去式说明这种变弱不是翻译特有的。同义词说明在更难、更含糊的词义任务上，形状也一样，只是整体更低。
+
+把这些向量打进反义词零样本，准确率仍接近 0，没有串到反义词上。
+
+
+结果文件
+
+data/a_icl/results/synonym_base_results.json
+data/a_icl/results/synonym_sft_results.json
+data/a_icl/results/synonym_dpo_results.json
+data/a_icl/results/synonym_rlvr_results.json
+data/a_icl/results/synonym_olmo31_results.json
+
+data/a_icl/results/english_spanish_base_results.json
+data/a_icl/results/english_spanish_sft_results.json
+data/a_icl/results/english_spanish_dpo_results.json
+data/a_icl/results/english_spanish_rlvr_results.json
+data/a_icl/results/english_spanish_olmo31_results.json
+
+data/a_icl/results/present_past_base_results.json
+data/a_icl/results/present_past_sft_results.json
+data/a_icl/results/present_past_dpo_results.json
+data/a_icl/results/present_past_rlvr_results.json
+data/a_icl/results/present_past_olmo31_results.json

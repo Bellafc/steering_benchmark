@@ -1,0 +1,4593 @@
+{
+  "task": "english-french",
+  "tag": "base",
+  "model": "allenai/Olmo-3-1125-32B",
+  "protocol": "Bigoulaeva et al. 2026 code: one instruction sentence, last-token residual, replaced into the bare query at the first token (paper heatmap) and the last token. Search window is prior best 19 ±5. Dev ranks every single and pair. Test keeps all singles and the top 10 pairs by dev reciprocal-rank lift.",
+  "instruction": "Given an English word, state its French translation.",
+  "paraphrases": [
+    "Given an English word, state its French translation.",
+    "Translate the English word into French.",
+    "What is the French word for the following?",
+    "Write the French equivalent of the English word."
+  ],
+  "mismatch": "Given a word, repeat the word.",
+  "prior_best_layer": 19,
+  "window": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "edge": false,
+  "best_dev_single": [
+    15,
+    15
+  ],
+  "best_dev_pair": [
+    15,
+    19
+  ],
+  "n_dev": 100,
+  "n_test": 400,
+  "unpatched_test": {
+    "decode_accuracy": 0.0,
+    "ci95": [
+      0.0,
+      0.009512640599680667
+    ],
+    "n": 400,
+    "n_correct": 0,
+    "mean_gold_logit": 2.5828053951263428,
+    "mean_rr": 0.00115845852997154,
+    "examples": [
+      {
+        "gold": "audition",
+        "pred": "loss"
+      },
+      {
+        "gold": "souvent",
+        "pred": "asked"
+      },
+      {
+        "gold": "gris",
+        "pred": "fox"
+      },
+      {
+        "gold": "comme",
+        "pred": "a"
+      },
+      {
+        "gold": "voyage",
+        "pred": "ing"
+      },
+      {
+        "gold": "marin",
+        "pred": "life"
+      }
+    ]
+  },
+  "dev_grid_first_token": [
+    {
+      "layers": [
+        14,
+        14
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.299019813537598,
+      "mean_drr": -3.4521817724453285e-05,
+      "se_dlogit": 0.8416116833686829,
+      "se_drr": 0.0002320384664926678
+    },
+    {
+      "layers": [
+        15,
+        15
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.041997909545898,
+      "mean_drr": -2.9428621928673238e-05,
+      "se_dlogit": 0.8820987939834595,
+      "se_drr": 0.00024050314095802605
+    },
+    {
+      "layers": [
+        16,
+        16
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.410650253295898,
+      "mean_drr": -7.957733032526448e-05,
+      "se_dlogit": 0.9038488268852234,
+      "se_drr": 0.0002115257375407964
+    },
+    {
+      "layers": [
+        17,
+        17
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.924166679382324,
+      "mean_drr": -0.00010497225594008341,
+      "se_dlogit": 0.9507064819335938,
+      "se_drr": 0.00018345759599469602
+    },
+    {
+      "layers": [
+        18,
+        18
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.139239311218262,
+      "mean_drr": -0.00013556217891164124,
+      "se_dlogit": 0.9682857394218445,
+      "se_drr": 0.00017386957188136876
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.161476135253906,
+      "mean_drr": -0.00010984504478983581,
+      "se_dlogit": 0.975241482257843,
+      "se_drr": 0.0001873932487796992
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.403677940368652,
+      "mean_drr": -0.00014709035167470574,
+      "se_dlogit": 0.9816320538520813,
+      "se_drr": 0.00017988987383432686
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.357120513916016,
+      "mean_drr": -0.00014977628597989678,
+      "se_dlogit": 0.9705845713615417,
+      "se_drr": 0.00017504108836874366
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.052718162536621,
+      "mean_drr": -0.00017961733101401478,
+      "se_dlogit": 0.9422388076782227,
+      "se_drr": 0.0001683716254774481
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.996382713317871,
+      "mean_drr": -0.00023840248468331993,
+      "se_dlogit": 0.9391195178031921,
+      "se_drr": 0.00016131623124238104
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.853401184082031,
+      "mean_drr": -0.00025111911236308515,
+      "se_dlogit": 0.8797566294670105,
+      "se_drr": 0.00016377925931010395
+    },
+    {
+      "layers": [
+        14,
+        15
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.033247947692871,
+      "mean_drr": -4.433113645063713e-05,
+      "se_dlogit": 0.8832317590713501,
+      "se_drr": 0.00023168561165221035
+    },
+    {
+      "layers": [
+        14,
+        16
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.394266128540039,
+      "mean_drr": -9.348469029646367e-05,
+      "se_dlogit": 0.9058223962783813,
+      "se_drr": 0.00020333922293502837
+    },
+    {
+      "layers": [
+        14,
+        17
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.910064697265625,
+      "mean_drr": -5.129134297021665e-05,
+      "se_dlogit": 0.952795147895813,
+      "se_drr": 0.00021514638501685113
+    },
+    {
+      "layers": [
+        14,
+        18
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.117691993713379,
+      "mean_drr": -3.57288408849854e-05,
+      "se_dlogit": 0.9719937443733215,
+      "se_drr": 0.00023511634208261967
+    },
+    {
+      "layers": [
+        14,
+        19
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.167359352111816,
+      "mean_drr": -6.9286020334402565e-06,
+      "se_dlogit": 0.9754828214645386,
+      "se_drr": 0.0002503016439732164
+    },
+    {
+      "layers": [
+        14,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.406216621398926,
+      "mean_drr": -2.538004810048733e-05,
+      "se_dlogit": 0.9821584820747375,
+      "se_drr": 0.00025077839381992817
+    },
+    {
+      "layers": [
+        14,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.393013954162598,
+      "mean_drr": -1.62077703862451e-05,
+      "se_dlogit": 0.9665859341621399,
+      "se_drr": 0.00024877834948711097
+    },
+    {
+      "layers": [
+        14,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.082310676574707,
+      "mean_drr": -3.150117481709458e-05,
+      "se_dlogit": 0.9393590688705444,
+      "se_drr": 0.0002500531845726073
+    },
+    {
+      "layers": [
+        14,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.016959190368652,
+      "mean_drr": -6.26246546744369e-05,
+      "se_dlogit": 0.9376444816589355,
+      "se_drr": 0.00024933222448453307
+    },
+    {
+      "layers": [
+        14,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.892799377441406,
+      "mean_drr": -6.723865953972563e-05,
+      "se_dlogit": 0.8761246800422668,
+      "se_drr": 0.0002656030119396746
+    },
+    {
+      "layers": [
+        15,
+        16
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.413579940795898,
+      "mean_drr": -7.419670873787254e-05,
+      "se_dlogit": 0.9032034873962402,
+      "se_drr": 0.0002152090601157397
+    },
+    {
+      "layers": [
+        15,
+        17
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.936588287353516,
+      "mean_drr": -2.5962870495277457e-05,
+      "se_dlogit": 0.9494064450263977,
+      "se_drr": 0.0002309199917363003
+    },
+    {
+      "layers": [
+        15,
+        18
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.141256332397461,
+      "mean_drr": -1.077885644917842e-05,
+      "se_dlogit": 0.9690254330635071,
+      "se_drr": 0.0002502834249753505
+    },
+    {
+      "layers": [
+        15,
+        19
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.196333885192871,
+      "mean_drr": 2.1157029550522566e-05,
+      "se_dlogit": 0.9716870188713074,
+      "se_drr": 0.0002684136270545423
+    },
+    {
+      "layers": [
+        15,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.448385238647461,
+      "mean_drr": -8.75306886882754e-06,
+      "se_dlogit": 0.9765516519546509,
+      "se_drr": 0.0002610988449305296
+    },
+    {
+      "layers": [
+        15,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.446881294250488,
+      "mean_drr": 3.7528247958107386e-06,
+      "se_dlogit": 0.9594538807868958,
+      "se_drr": 0.00026205566246062517
+    },
+    {
+      "layers": [
+        15,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.13996696472168,
+      "mean_drr": -1.1276594705122989e-05,
+      "se_dlogit": 0.9317651987075806,
+      "se_drr": 0.00026410238933749497
+    },
+    {
+      "layers": [
+        15,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.073394775390625,
+      "mean_drr": -3.3527016057632864e-05,
+      "se_dlogit": 0.9299705624580383,
+      "se_drr": 0.0002702295023482293
+    },
+    {
+      "layers": [
+        15,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.960406303405762,
+      "mean_drr": -6.220360955921933e-05,
+      "se_dlogit": 0.8671420216560364,
+      "se_drr": 0.00026958974194712937
+    },
+    {
+      "layers": [
+        16,
+        17
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.941187858581543,
+      "mean_drr": -2.3495356799685396e-05,
+      "se_dlogit": 0.9489070177078247,
+      "se_drr": 0.00023597574909217656
+    },
+    {
+      "layers": [
+        16,
+        18
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.148482322692871,
+      "mean_drr": -7.261424343596445e-06,
+      "se_dlogit": 0.9683518409729004,
+      "se_drr": 0.0002536532119847834
+    },
+    {
+      "layers": [
+        16,
+        19
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.196857452392578,
+      "mean_drr": 1.8634824300534092e-05,
+      "se_dlogit": 0.9718062281608582,
+      "se_drr": 0.0002682643535081297
+    },
+    {
+      "layers": [
+        16,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.444458961486816,
+      "mean_drr": -1.0372140422987286e-05,
+      "se_dlogit": 0.9773558378219604,
+      "se_drr": 0.0002609897346701473
+    },
+    {
+      "layers": [
+        16,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.445943832397461,
+      "mean_drr": -6.511807441711426e-06,
+      "se_dlogit": 0.9598895311355591,
+      "se_drr": 0.000255123944953084
+    },
+    {
+      "layers": [
+        16,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.123404502868652,
+      "mean_drr": -2.545429924794007e-05,
+      "se_dlogit": 0.9343876838684082,
+      "se_drr": 0.00025345192989334464
+    },
+    {
+      "layers": [
+        16,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.071412086486816,
+      "mean_drr": -5.9158672229386866e-05,
+      "se_dlogit": 0.9304391741752625,
+      "se_drr": 0.0002496412780601531
+    },
+    {
+      "layers": [
+        16,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.959217071533203,
+      "mean_drr": -7.84991862019524e-05,
+      "se_dlogit": 0.8674811124801636,
+      "se_drr": 0.0002552777878008783
+    },
+    {
+      "layers": [
+        17,
+        18
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.120016098022461,
+      "mean_drr": -8.44567475724034e-05,
+      "se_dlogit": 0.9718818664550781,
+      "se_drr": 0.0002002967958105728
+    },
+    {
+      "layers": [
+        17,
+        19
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.152867317199707,
+      "mean_drr": -5.763484296039678e-05,
+      "se_dlogit": 0.9773510694503784,
+      "se_drr": 0.00021586904767900705
+    },
+    {
+      "layers": [
+        17,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.390650749206543,
+      "mean_drr": -6.826547178206965e-05,
+      "se_dlogit": 0.9843766093254089,
+      "se_drr": 0.00022160192020237446
+    },
+    {
+      "layers": [
+        17,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.365260124206543,
+      "mean_drr": -4.88145014969632e-05,
+      "se_dlogit": 0.9706192016601562,
+      "se_drr": 0.0002286068192915991
+    },
+    {
+      "layers": [
+        17,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.049185752868652,
+      "mean_drr": -6.717089854646474e-05,
+      "se_dlogit": 0.9442758560180664,
+      "se_drr": 0.00022670494217891246
+    },
+    {
+      "layers": [
+        17,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.003482818603516,
+      "mean_drr": -0.00010112315067090094,
+      "se_dlogit": 0.9394890666007996,
+      "se_drr": 0.00022176129277795553
+    },
+    {
+      "layers": [
+        17,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.881783485412598,
+      "mean_drr": -0.0001417469175066799,
+      "se_dlogit": 0.8773254156112671,
+      "se_drr": 0.00021279507200233638
+    },
+    {
+      "layers": [
+        18,
+        19
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.168731689453125,
+      "mean_drr": -0.00010519001807551831,
+      "se_dlogit": 0.9742670059204102,
+      "se_drr": 0.00019100887584500015
+    },
+    {
+      "layers": [
+        18,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.404417991638184,
+      "mean_drr": -0.0001150041789514944,
+      "se_dlogit": 0.9816619753837585,
+      "se_drr": 0.00019597215577960014
+    },
+    {
+      "layers": [
+        18,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.366588592529297,
+      "mean_drr": -8.518055983586237e-05,
+      "se_dlogit": 0.9696385264396667,
+      "se_drr": 0.0002084152802126482
+    },
+    {
+      "layers": [
+        18,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.048365592956543,
+      "mean_drr": -0.00010792858665809035,
+      "se_dlogit": 0.9435211420059204,
+      "se_drr": 0.0002025537396548316
+    },
+    {
+      "layers": [
+        18,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.010514259338379,
+      "mean_drr": -0.00013982754899188876,
+      "se_dlogit": 0.9378220438957214,
+      "se_drr": 0.0002002032269956544
+    },
+    {
+      "layers": [
+        18,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.88606071472168,
+      "mean_drr": -0.00016119156498461962,
+      "se_dlogit": 0.8757925033569336,
+      "se_drr": 0.00020345796656329185
+    },
+    {
+      "layers": [
+        19,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.391851425170898,
+      "mean_drr": -0.00011787044059019536,
+      "se_dlogit": 0.9835387468338013,
+      "se_drr": 0.00019337749108672142
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.357544898986816,
+      "mean_drr": -9.193670121021569e-05,
+      "se_dlogit": 0.9710782170295715,
+      "se_drr": 0.00020254193805158138
+    },
+    {
+      "layers": [
+        19,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.031011581420898,
+      "mean_drr": -0.0001045858662109822,
+      "se_dlogit": 0.9461636543273926,
+      "se_drr": 0.00020272540859878063
+    },
+    {
+      "layers": [
+        19,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.99803352355957,
+      "mean_drr": -0.00012710034206975251,
+      "se_dlogit": 0.9398907423019409,
+      "se_drr": 0.00020684441551566124
+    },
+    {
+      "layers": [
+        19,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.873248100280762,
+      "mean_drr": -0.00014887824363540858,
+      "se_dlogit": 0.8777378797531128,
+      "se_drr": 0.00020979667897336185
+    },
+    {
+      "layers": [
+        20,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.369268417358398,
+      "mean_drr": -0.00012410501949489117,
+      "se_dlogit": 0.9691907167434692,
+      "se_drr": 0.0001862375356722623
+    },
+    {
+      "layers": [
+        20,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.048296928405762,
+      "mean_drr": -0.00014033813204150647,
+      "se_dlogit": 0.9435166120529175,
+      "se_drr": 0.00018390141485724598
+    },
+    {
+      "layers": [
+        20,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.014361381530762,
+      "mean_drr": -0.00015935426927171648,
+      "se_dlogit": 0.9373777508735657,
+      "se_drr": 0.0001902355143101886
+    },
+    {
+      "layers": [
+        20,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.891217231750488,
+      "mean_drr": -0.00018605687364470214,
+      "se_dlogit": 0.8750885128974915,
+      "se_drr": 0.0001892201544251293
+    },
+    {
+      "layers": [
+        21,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.035250663757324,
+      "mean_drr": -0.00016128919378388673,
+      "se_dlogit": 0.9450605511665344,
+      "se_drr": 0.00017486250726506114
+    },
+    {
+      "layers": [
+        21,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -12.99945068359375,
+      "mean_drr": -0.00017853075405582786,
+      "se_dlogit": 0.939236044883728,
+      "se_drr": 0.00018104762420989573
+    },
+    {
+      "layers": [
+        21,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.876099586486816,
+      "mean_drr": -0.00020493660122156143,
+      "se_dlogit": 0.876913845539093,
+      "se_drr": 0.00018036089022643864
+    },
+    {
+      "layers": [
+        22,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -13.010846138000488,
+      "mean_drr": -0.0001975270133698359,
+      "se_dlogit": 0.9372439384460449,
+      "se_drr": 0.00017343481886200607
+    },
+    {
+      "layers": [
+        22,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.896475791931152,
+      "mean_drr": -0.0002170722436858341,
+      "se_dlogit": 0.8736274838447571,
+      "se_drr": 0.00017591900541447103
+    },
+    {
+      "layers": [
+        23,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -11.863424301147461,
+      "mean_drr": -0.00025533302687108517,
+      "se_dlogit": 0.8782040476799011,
+      "se_drr": 0.00016212931950576603
+    }
+  ],
+  "test_canonical_first": [
+    {
+      "layers": [
+        15,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.663433074951172,
+      "se_dlogit": 0.4622412323951721,
+      "mean_drr": 0.002698600059375167,
+      "se_drr": 0.0024628934916108847,
+      "mean_rr": 0.003857058472931385,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.664336204528809,
+      "se_dlogit": 0.4621391296386719,
+      "mean_drr": 0.0025882022455334663,
+      "se_drr": 0.002455497160553932,
+      "mean_rr": 0.0037466606590896845,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.914806365966797,
+      "se_dlogit": 0.464710533618927,
+      "mean_drr": 0.002540776040405035,
+      "se_drr": 0.0024541518650949,
+      "mean_rr": 0.003699234453961253,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.632511138916016,
+      "se_dlogit": 0.46094003319740295,
+      "mean_drr": 0.002514980500563979,
+      "se_drr": 0.002452694345265627,
+      "mean_rr": 0.0036734389141201973,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.913819313049316,
+      "se_dlogit": 0.4647751748561859,
+      "mean_drr": 0.0024843697901815176,
+      "se_drr": 0.0024520482402294874,
+      "mean_rr": 0.0036428284365683794,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.636124610900879,
+      "se_dlogit": 0.4606654644012451,
+      "mean_drr": 0.0024685030803084373,
+      "se_drr": 0.002451680600643158,
+      "mean_rr": 0.003626961726695299,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        15
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -12.483619689941406,
+      "se_dlogit": 0.4172399938106537,
+      "mean_drr": 0.0023787207901477814,
+      "se_drr": 0.002450666856020689,
+      "mean_rr": 0.0035371792037039995,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        16
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -12.830072402954102,
+      "se_dlogit": 0.42781001329421997,
+      "mean_drr": 0.002355482429265976,
+      "se_drr": 0.002449649153277278,
+      "mean_rr": 0.003513940377160907,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        17
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.394035339355469,
+      "se_dlogit": 0.453281968832016,
+      "mean_drr": 0.002258061431348324,
+      "se_drr": 0.0024466540198773146,
+      "mean_rr": 0.0034165200777351856,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.607592582702637,
+      "se_dlogit": 0.46639618277549744,
+      "mean_drr": 0.0021970232482999563,
+      "se_drr": 0.0024449939373880625,
+      "mean_rr": 0.003355481894686818,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.866549491882324,
+      "se_dlogit": 0.4682185649871826,
+      "mean_drr": 0.0021057561971247196,
+      "se_drr": 0.002443807665258646,
+      "mean_rr": 0.0032642153091728687,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.818533897399902,
+      "se_dlogit": 0.46307140588760376,
+      "mean_drr": 0.0020785576198250055,
+      "se_drr": 0.0024435590021312237,
+      "mean_rr": 0.0032370162662118673,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        14,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.64583969116211,
+      "se_dlogit": 0.4636717736721039,
+      "mean_drr": 0.0015425196615979075,
+      "se_drr": 0.001282854937016964,
+      "mean_rr": 0.0027009781915694475,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.927458763122559,
+      "se_dlogit": 0.4549827575683594,
+      "mean_drr": 0.001234127557836473,
+      "se_drr": 0.001254266477189958,
+      "mean_rr": 0.002392586087808013,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        14,
+        14
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.755827903747559,
+      "se_dlogit": 0.39746612310409546,
+      "mean_drr": 0.001174038159660995,
+      "se_drr": 0.0012500679586082697,
+      "mean_rr": 0.0023324964568018913,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.925719261169434,
+      "se_dlogit": 0.4551149010658264,
+      "mean_drr": 0.00116180838085711,
+      "se_drr": 0.0012488247593864799,
+      "mean_rr": 0.002320266794413328,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.628626823425293,
+      "se_dlogit": 0.44207653403282166,
+      "mean_drr": 0.001137512968853116,
+      "se_drr": 0.0012480814475566149,
+      "mean_rr": 0.0022959711495786905,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        18
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.610503196716309,
+      "se_dlogit": 0.4626311659812927,
+      "mean_drr": 0.0009377679089084268,
+      "se_drr": 0.0012369725154712796,
+      "mean_rr": 0.0020962264388799667,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.503644943237305,
+      "se_dlogit": 0.45125919580459595,
+      "mean_drr": 0.0007548566209152341,
+      "se_drr": 0.0012320970417931676,
+      "mean_rr": 0.0019133153837174177,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -13.436114311218262,
+      "se_dlogit": 0.45150846242904663,
+      "mean_drr": 7.86910968599841e-05,
+      "se_drr": 0.0006811962812207639,
+      "mean_rr": 0.0012371495831757784,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -12.214766502380371,
+      "se_dlogit": 0.4227806031703949,
+      "mean_drr": 5.8338631788501516e-05,
+      "se_drr": 0.0006808591424487531,
+      "mean_rr": 0.0012167971581220627,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    }
+  ],
+  "test_canonical_last": [
+    {
+      "layers": [
+        18,
+        18
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.093576431274414,
+      "se_dlogit": 0.23569265007972717,
+      "mean_drr": -0.0008671453106217086,
+      "se_drr": 0.00042280377238057554,
+      "mean_rr": 0.00029131313203833997,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.093576431274414,
+      "se_dlogit": 0.23569265007972717,
+      "mean_drr": -0.0008671453106217086,
+      "se_drr": 0.00042280377238057554,
+      "mean_rr": 0.00029131313203833997,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.093576431274414,
+      "se_dlogit": 0.23569265007972717,
+      "mean_drr": -0.0008671453106217086,
+      "se_drr": 0.00042280377238057554,
+      "mean_rr": 0.00029131313203833997,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        16
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -16.00072479248047,
+      "se_dlogit": 0.2275051325559616,
+      "mean_drr": -0.0008740260964259505,
+      "se_drr": 0.000419064104789868,
+      "mean_rr": 0.0002844323462340981,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        17
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -16.967233657836914,
+      "se_dlogit": 0.2245197296142578,
+      "mean_drr": -0.0008829637663438916,
+      "se_drr": 0.00042308340198360384,
+      "mean_rr": 0.00027549461810849607,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        15
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -15.236932754516602,
+      "se_dlogit": 0.24099406599998474,
+      "mean_drr": -0.0008952011121436954,
+      "se_drr": 0.00041949498699977994,
+      "mean_rr": 0.0002632574178278446,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.301048278808594,
+      "se_dlogit": 0.2260431945323944,
+      "mean_drr": -0.0009151786798611283,
+      "se_drr": 0.0004228756879456341,
+      "mean_rr": 0.00024327995197381824,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.301048278808594,
+      "se_dlogit": 0.2260431945323944,
+      "mean_drr": -0.0009151786798611283,
+      "se_drr": 0.0004228756879456341,
+      "mean_rr": 0.00024327995197381824,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.301048278808594,
+      "se_dlogit": 0.2260431945323944,
+      "mean_drr": -0.0009151786798611283,
+      "se_drr": 0.0004228756879456341,
+      "mean_rr": 0.00024327995197381824,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        14,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.301048278808594,
+      "se_dlogit": 0.2260431945323944,
+      "mean_drr": -0.0009151786798611283,
+      "se_drr": 0.0004228756879456341,
+      "mean_rr": 0.00024327995197381824,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        14,
+        14
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -14.680943489074707,
+      "se_dlogit": 0.21886691451072693,
+      "mean_drr": -0.0009265291737392545,
+      "se_drr": 0.0004207164456602186,
+      "mean_rr": 0.00023192923981696367,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.625516891479492,
+      "se_dlogit": 0.22204923629760742,
+      "mean_drr": -0.0009490910451859236,
+      "se_drr": 0.00042449962347745895,
+      "mean_rr": 0.00020936736837029457,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": ""
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.625516891479492,
+      "se_dlogit": 0.22204923629760742,
+      "mean_drr": -0.0009490910451859236,
+      "se_drr": 0.00042449962347745895,
+      "mean_rr": 0.00020936736837029457,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": ""
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.625516891479492,
+      "se_dlogit": 0.22204923629760742,
+      "mean_drr": -0.0009490910451859236,
+      "se_drr": 0.00042449962347745895,
+      "mean_rr": 0.00020936736837029457,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": ""
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.515911102294922,
+      "se_dlogit": 0.2193615436553955,
+      "mean_drr": -0.0009776087244972587,
+      "se_drr": 0.0004246373719070107,
+      "mean_rr": 0.00018084976181853563,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.515911102294922,
+      "se_dlogit": 0.2193615436553955,
+      "mean_drr": -0.0009776087244972587,
+      "se_drr": 0.0004246373719070107,
+      "mean_rr": 0.00018084976181853563,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.515911102294922,
+      "se_dlogit": 0.2193615436553955,
+      "mean_drr": -0.0009776087244972587,
+      "se_drr": 0.0004246373719070107,
+      "mean_rr": 0.00018084976181853563,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.270462036132812,
+      "se_dlogit": 0.20787425339221954,
+      "mean_drr": -0.000990155036561191,
+      "se_drr": 0.00042486866004765034,
+      "mean_rr": 0.0001683034497546032,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.270462036132812,
+      "se_dlogit": 0.20787425339221954,
+      "mean_drr": -0.000990155036561191,
+      "se_drr": 0.00042486866004765034,
+      "mean_rr": 0.0001683034497546032,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -17.598377227783203,
+      "se_dlogit": 0.18739427626132965,
+      "mean_drr": -0.00103663036134094,
+      "se_drr": 0.0004242748545948416,
+      "mean_rr": 0.0001218281322508119,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": ""
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -16.27815055847168,
+      "se_dlogit": 0.17874649167060852,
+      "mean_drr": -0.001046141842380166,
+      "se_drr": 0.0004243604780640453,
+      "mean_rr": 0.00011231674579903483,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "the"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    }
+  ],
+  "test_paraphrase_mean_first": [
+    {
+      "layers": [
+        14,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -2.0233161449432373,
+      "se_dlogit": 0.16766288876533508,
+      "mean_drr": 0.003323009703308344,
+      "se_drr": 0.002461041323840618,
+      "mean_rr": 0.004481468349695206,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        14,
+        14
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.1935300827026367,
+      "se_dlogit": 0.15857887268066406,
+      "mean_drr": 0.0031684639398008585,
+      "se_drr": 0.0024584480561316013,
+      "mean_rr": 0.004326922819018364,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -2.0455451011657715,
+      "se_dlogit": 0.16657109558582306,
+      "mean_drr": 0.0031469473615288734,
+      "se_drr": 0.0024551148526370525,
+      "mean_rr": 0.004305405542254448,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -2.024657964706421,
+      "se_dlogit": 0.16286471486091614,
+      "mean_drr": 0.0031399044673889875,
+      "se_drr": 0.0024537870194762945,
+      "mean_rr": 0.004298362880945206,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -2.050391912460327,
+      "se_dlogit": 0.16618241369724274,
+      "mean_drr": 0.0030884782318025827,
+      "se_drr": 0.002455212874338031,
+      "mean_rr": 0.004246937111020088,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -3.4690942764282227,
+      "se_dlogit": 0.17803575098514557,
+      "mean_drr": 0.003032597014680505,
+      "se_drr": 0.002452947199344635,
+      "mean_rr": 0.00419105589389801,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -2.0333847999572754,
+      "se_dlogit": 0.1620989888906479,
+      "mean_drr": 0.0030314787290990353,
+      "se_drr": 0.0024541246239095926,
+      "mean_rr": 0.00418993690982461,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.2871429920196533,
+      "se_dlogit": 0.16714148223400116,
+      "mean_drr": 0.0029808152467012405,
+      "se_drr": 0.002451659645885229,
+      "mean_rr": 0.00413927435874939,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.299027442932129,
+      "se_dlogit": 0.16651850938796997,
+      "mean_drr": 0.0029611317440867424,
+      "se_drr": 0.002452532760798931,
+      "mean_rr": 0.004119590390473604,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        15
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -0.8948694467544556,
+      "se_dlogit": 0.1581433117389679,
+      "mean_drr": 0.0029348833486437798,
+      "se_drr": 0.0024549842346459627,
+      "mean_rr": 0.0040933419950306416,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -3.468961238861084,
+      "se_dlogit": 0.17771662771701813,
+      "mean_drr": 0.0029249677900224924,
+      "se_drr": 0.002452077344059944,
+      "mean_rr": 0.004083426669239998,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        17
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": 0.29095908999443054,
+      "se_dlogit": 0.15574602782726288,
+      "mean_drr": 0.002832362661138177,
+      "se_drr": 0.0024479045532643795,
+      "mean_rr": 0.003990820609033108,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        16
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -0.552517831325531,
+      "se_dlogit": 0.15585735440254211,
+      "mean_drr": 0.0027580854948610067,
+      "se_drr": 0.0024477553088217974,
+      "mean_rr": 0.003916543908417225,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -2.054537296295166,
+      "se_dlogit": 0.16491912305355072,
+      "mean_drr": 0.002581261098384857,
+      "se_drr": 0.0024452917277812958,
+      "mean_rr": 0.0037397199776023626,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -2.0691373348236084,
+      "se_dlogit": 0.15911385416984558,
+      "mean_drr": 0.0023989747278392315,
+      "se_drr": 0.002443135716021061,
+      "mean_rr": 0.0035574331413954496,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -3.471176862716675,
+      "se_dlogit": 0.17626962065696716,
+      "mean_drr": 0.002276223385706544,
+      "se_drr": 0.0024432637728750706,
+      "mean_rr": 0.0034346815664321184,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "the"
+        },
+        {
+          "gold": "gris",
+          "pred": "the"
+        },
+        {
+          "gold": "comme",
+          "pred": "the"
+        },
+        {
+          "gold": "voyage",
+          "pred": "the"
+        },
+        {
+          "gold": "marin",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -3.3897857666015625,
+      "se_dlogit": 0.17189325392246246,
+      "mean_drr": 0.0016404048074036837,
+      "se_drr": 0.0012517201248556376,
+      "mean_rr": 0.002798862988129258,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        18
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.3538694381713867,
+      "se_dlogit": 0.16320748627185822,
+      "mean_drr": 0.0012934358092024922,
+      "se_drr": 0.001239636680111289,
+      "mean_rr": 0.002451894339174032,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -3.518244743347168,
+      "se_dlogit": 0.17437085509300232,
+      "mean_drr": 0.00044534250628203154,
+      "se_drr": 0.000850495882332325,
+      "mean_rr": 0.0016038009198382497,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -3.3908190727233887,
+      "se_dlogit": 0.170268714427948,
+      "mean_drr": 0.0002812422753777355,
+      "se_drr": 0.0006809773040004075,
+      "mean_rr": 0.0014397006016224623,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -2.64497447013855,
+      "se_dlogit": 0.15724600851535797,
+      "mean_drr": 8.196652197511867e-05,
+      "se_drr": 0.0005861971294507384,
+      "mean_rr": 0.0012404249282553792,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    }
+  ],
+  "test_mismatch_first": [
+    {
+      "layers": [
+        15,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.262467384338379,
+      "se_dlogit": 0.3928239941596985,
+      "mean_drr": 0.0007859411998651922,
+      "se_drr": 0.001232403563335538,
+      "mean_rr": 0.0019443994387984276,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.252030372619629,
+      "se_dlogit": 0.3935939371585846,
+      "mean_drr": 0.0007751011871732771,
+      "se_drr": 0.0012322368565946817,
+      "mean_rr": 0.001933559775352478,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.052228927612305,
+      "se_dlogit": 0.38793548941612244,
+      "mean_drr": 0.0007052324945107102,
+      "se_drr": 0.001231038593687117,
+      "mean_rr": 0.0018636909080669284,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.493657112121582,
+      "se_dlogit": 0.39952436089515686,
+      "mean_drr": 0.0007027611718513072,
+      "se_drr": 0.001231442322023213,
+      "mean_rr": 0.0018612195271998644,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "repeat"
+        },
+        {
+          "gold": "gris",
+          "pred": "repeat"
+        },
+        {
+          "gold": "comme",
+          "pred": "repeat"
+        },
+        {
+          "gold": "voyage",
+          "pred": "repeat"
+        },
+        {
+          "gold": "marin",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        14,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.08383560180664,
+      "se_dlogit": 0.38604795932769775,
+      "mean_drr": 0.00045202902401797473,
+      "se_drr": 0.0008565946482121944,
+      "mean_rr": 0.0016104875830933452,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        14,
+        14
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -9.85450553894043,
+      "se_dlogit": 0.35762861371040344,
+      "mean_drr": 0.00039860224933363497,
+      "se_drr": 0.0008574544335715473,
+      "mean_rr": 0.0015570607502013445,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.089716911315918,
+      "se_dlogit": 0.3855655789375305,
+      "mean_drr": 0.0003942115872632712,
+      "se_drr": 0.0008546615717932582,
+      "mean_rr": 0.0015526700299233198,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.07651138305664,
+      "se_dlogit": 0.3864843249320984,
+      "mean_drr": 0.0003773790958803147,
+      "se_drr": 0.0008543866570107639,
+      "mean_rr": 0.0015358376549556851,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.526998519897461,
+      "se_dlogit": 0.3962206542491913,
+      "mean_drr": 0.00037436961429193616,
+      "se_drr": 0.0008541446295566857,
+      "mean_rr": 0.0015328279696404934,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "repeat"
+        },
+        {
+          "gold": "gris",
+          "pred": "repeat"
+        },
+        {
+          "gold": "comme",
+          "pred": "repeat"
+        },
+        {
+          "gold": "voyage",
+          "pred": "repeat"
+        },
+        {
+          "gold": "marin",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.526147842407227,
+      "se_dlogit": 0.39764535427093506,
+      "mean_drr": 0.0003702084068208933,
+      "se_drr": 0.0008546840399503708,
+      "mean_rr": 0.0015286668203771114,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "repeat"
+        },
+        {
+          "gold": "gris",
+          "pred": "repeat"
+        },
+        {
+          "gold": "comme",
+          "pred": "repeat"
+        },
+        {
+          "gold": "voyage",
+          "pred": "repeat"
+        },
+        {
+          "gold": "marin",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.51112174987793,
+      "se_dlogit": 0.39738932251930237,
+      "mean_drr": 0.0003539814497344196,
+      "se_drr": 0.0008534165099263191,
+      "mean_rr": 0.0015124398050829768,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "repeat"
+        },
+        {
+          "gold": "gris",
+          "pred": "repeat"
+        },
+        {
+          "gold": "comme",
+          "pred": "repeat"
+        },
+        {
+          "gold": "voyage",
+          "pred": "repeat"
+        },
+        {
+          "gold": "marin",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.502676010131836,
+      "se_dlogit": 0.39939960837364197,
+      "mean_drr": 0.0003479413571767509,
+      "se_drr": 0.000853674195241183,
+      "mean_rr": 0.00150639982894063,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "repeat"
+        },
+        {
+          "gold": "gris",
+          "pred": "repeat"
+        },
+        {
+          "gold": "comme",
+          "pred": "repeat"
+        },
+        {
+          "gold": "voyage",
+          "pred": "repeat"
+        },
+        {
+          "gold": "marin",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.457742691040039,
+      "se_dlogit": 0.39739567041397095,
+      "mean_drr": 0.0003252437454648316,
+      "se_drr": 0.0008531889179721475,
+      "mean_rr": 0.0014837022172287107,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "repeat"
+        },
+        {
+          "gold": "gris",
+          "pred": "repeat"
+        },
+        {
+          "gold": "comme",
+          "pred": "repeat"
+        },
+        {
+          "gold": "voyage",
+          "pred": "repeat"
+        },
+        {
+          "gold": "marin",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        15,
+        15
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -10.841137886047363,
+      "se_dlogit": 0.3831724524497986,
+      "mean_drr": 0.0003238462668377906,
+      "se_drr": 0.0008543914300389588,
+      "mean_rr": 0.0014823045348748565,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        16,
+        16
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.000990867614746,
+      "se_dlogit": 0.3854200839996338,
+      "mean_drr": 0.00030107403290458024,
+      "se_drr": 0.0008529748884029686,
+      "mean_rr": 0.0014595326501876116,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        18
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.245980262756348,
+      "se_dlogit": 0.3937259614467621,
+      "mean_drr": 0.00028551925788633525,
+      "se_drr": 0.0008527830941602588,
+      "mean_rr": 0.0014439778169617057,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        17
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.016213417053223,
+      "se_dlogit": 0.38898593187332153,
+      "mean_drr": 0.00027929808129556477,
+      "se_drr": 0.0008526899036951363,
+      "mean_rr": 0.0014377564657479525,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "gold": "gris",
+          "pred": ""
+        },
+        {
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "gold": "voyage",
+          "pred": ""
+        },
+        {
+          "gold": "marin",
+          "pred": ""
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.519322395324707,
+      "se_dlogit": 0.3962409794330597,
+      "mean_drr": 0.00025856445427052677,
+      "se_drr": 0.0008517617243342102,
+      "mean_rr": 0.0014170228969305754,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "repeat"
+        },
+        {
+          "gold": "gris",
+          "pred": "repeat"
+        },
+        {
+          "gold": "comme",
+          "pred": "repeat"
+        },
+        {
+          "gold": "voyage",
+          "pred": "repeat"
+        },
+        {
+          "gold": "marin",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.447134017944336,
+      "se_dlogit": 0.3974933326244354,
+      "mean_drr": 0.00024307072453666478,
+      "se_drr": 0.0008518503163941205,
+      "mean_rr": 0.0014015292981639504,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "repeat"
+        },
+        {
+          "gold": "gris",
+          "pred": "repeat"
+        },
+        {
+          "gold": "comme",
+          "pred": "repeat"
+        },
+        {
+          "gold": "voyage",
+          "pred": "repeat"
+        },
+        {
+          "gold": "marin",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.558097839355469,
+      "se_dlogit": 0.401050329208374,
+      "mean_drr": 0.00022138591157272458,
+      "se_drr": 0.0008516231318935752,
+      "mean_rr": 0.0013798444997519255,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "repeat"
+        },
+        {
+          "gold": "gris",
+          "pred": "repeat"
+        },
+        {
+          "gold": "comme",
+          "pred": "repeat"
+        },
+        {
+          "gold": "voyage",
+          "pred": "repeat"
+        },
+        {
+          "gold": "marin",
+          "pred": "repeat"
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.062116622924805,
+      "se_dlogit": 0.38768088817596436,
+      "mean_drr": 1.2295535270823166e-05,
+      "se_drr": 0.0006805948214605451,
+      "mean_rr": 0.0011707540834322572,
+      "examples": [
+        {
+          "gold": "audition",
+          "pred": "loss"
+        },
+        {
+          "gold": "souvent",
+          "pred": "repeat"
+        },
+        {
+          "gold": "gris",
+          "pred": "repeat"
+        },
+        {
+          "gold": "comme",
+          "pred": "repeat"
+        },
+        {
+          "gold": "voyage",
+          "pred": "repeat"
+        },
+        {
+          "gold": "marin",
+          "pred": "repeat"
+        }
+      ]
+    }
+  ],
+  "seconds": 175.3
+}

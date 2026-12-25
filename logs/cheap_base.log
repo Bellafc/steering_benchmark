@@ -1,0 +1,29 @@
+[2026-09-28T14:07:19+00:00] START pid 7030
+weights already on shm (14 shards), skip download
+61G	/dev/shm/olmo-run
+4.0K	/dev/shm/hf-home
+[2026-09-28T14:07:19+00:00] RUN legacy
+[14:07:20] loading /dev/shm/olmo-run
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:10,  1.19it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:10,  1.19it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:08,  1.24it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:07,  1.27it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.27it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:04<00:06,  1.26it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.25it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.31it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:03,  1.32it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:07<00:02,  1.35it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:08<00:02,  1.32it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:09<00:01,  1.31it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:10<00:00,  1.27it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:10<00:00,  1.68it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:10<00:00,  1.36it/s]
+[14:07:31] === antonym base window 14-24 (prior 19) dev 99 test 400 ===
+[14:07:31] clean last token ' :' example query 'hideous'
+[14:07:31] zero-shot baseline  position_mode=legacy cheap=True
+[14:07:36] clean 5-shot cache
+[14:07:45] baselines test zero acc 0.020 5shot acc 0.740 logit 7.07 -> 7.66
+[14:07:53] CHEAP antonym base legacy L19 zero 0.020 mean 0.668 per-example 0.692 5shot 0.740
+[14:07:53] wrote /workspace/data/a_icl/results/pair_patch/antonym_base_legacy_cheap.json
+[14:07:53] TASKS_DONE
+[2026-09-28T14:07:54+00:00] RUN aligned
+[14:07:56] loading /dev/shm/olmo-run
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:11,  1.10it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:10,  1.14it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.20it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.23it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.23it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:04<00:06,  1.23it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.24it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.29it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:03,  1.31it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:07<00:02,  1.34it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:08<00:02,  1.31it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:09<00:01,  1.31it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:10<00:00,  1.27it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:10<00:00,  1.68it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:10<00:00,  1.34it/s]
+[14:08:07] === antonym base window 14-24 (prior 19) dev 99 test 400 ===
+[14:08:07] clean last token ' :' example query 'hideous'
+[14:08:07] zero-shot baseline  position_mode=aligned cheap=True
+[14:08:11] clean 5-shot cache
+[14:08:20] baselines test zero acc 0.020 5shot acc 0.743 logit 7.07 -> 7.66
+[14:08:28] CHEAP antonym base aligned L19 zero 0.020 mean 0.673 per-example 0.697 5shot 0.743
+[14:08:28] wrote /workspace/data/a_icl/results/pair_patch/antonym_base_aligned_cheap.json
+[14:08:28] TASKS_DONE
+PIPELINE_DONE
