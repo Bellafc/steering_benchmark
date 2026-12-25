@@ -1,0 +1,1134 @@
+{
+  "seed": 41,
+  "task": "present-past",
+  "test": [
+    {
+      "input": "prepare",
+      "output": "prepared"
+    },
+    {
+      "input": "relate",
+      "output": "related"
+    },
+    {
+      "input": "manage",
+      "output": "managed"
+    },
+    {
+      "input": "double",
+      "output": "doubled"
+    },
+    {
+      "input": "begin",
+      "output": "began"
+    },
+    {
+      "input": "leave",
+      "output": "left"
+    },
+    {
+      "input": "raise",
+      "output": "raised"
+    },
+    {
+      "input": "distribute",
+      "output": "distributed"
+    },
+    {
+      "input": "imply",
+      "output": "implied"
+    },
+    {
+      "input": "construct",
+      "output": "constructed"
+    },
+    {
+      "input": "describe",
+      "output": "described"
+    },
+    {
+      "input": "offer",
+      "output": "offered"
+    },
+    {
+      "input": "verify",
+      "output": "verified"
+    },
+    {
+      "input": "reduce",
+      "output": "reduced"
+    },
+    {
+      "input": "keep",
+      "output": "kept"
+    },
+    {
+      "input": "breathe",
+      "output": "breathed"
+    },
+    {
+      "input": "communicate",
+      "output": "communicated"
+    },
+    {
+      "input": "establish",
+      "output": "established"
+    },
+    {
+      "input": "define",
+      "output": "defined"
+    },
+    {
+      "input": "compose",
+      "output": "composed"
+    },
+    {
+      "input": "research",
+      "output": "researched"
+    },
+    {
+      "input": "survive",
+      "output": "survived"
+    },
+    {
+      "input": "involve",
+      "output": "involved"
+    },
+    {
+      "input": "deny",
+      "output": "denied"
+    },
+    {
+      "input": "extend",
+      "output": "extended"
+    },
+    {
+      "input": "qualify",
+      "output": "qualified"
+    },
+    {
+      "input": "replace",
+      "output": "replaced"
+    },
+    {
+      "input": "face",
+      "output": "faced"
+    },
+    {
+      "input": "value",
+      "output": "valued"
+    },
+    {
+      "input": "utilize",
+      "output": "utilized"
+    },
+    {
+      "input": "draft",
+      "output": "drafted"
+    },
+    {
+      "input": "serve",
+      "output": "served"
+    },
+    {
+      "input": "visit",
+      "output": "visited"
+    },
+    {
+      "input": "program",
+      "output": "programmed"
+    },
+    {
+      "input": "integrate",
+      "output": "integrated"
+    },
+    {
+      "input": "fill",
+      "output": "filled"
+    },
+    {
+      "input": "depend",
+      "output": "depended"
+    },
+    {
+      "input": "jump",
+      "output": "jumped"
+    },
+    {
+      "input": "join",
+      "output": "joined"
+    },
+    {
+      "input": "maintain",
+      "output": "maintained"
+    },
+    {
+      "input": "reflect",
+      "output": "reflected"
+    },
+    {
+      "input": "monitor",
+      "output": "monitored"
+    },
+    {
+      "input": "fade",
+      "output": "faded"
+    },
+    {
+      "input": "edit",
+      "output": "edited"
+    },
+    {
+      "input": "fail",
+      "output": "failed"
+    },
+    {
+      "input": "give",
+      "output": "gave"
+    },
+    {
+      "input": "wait",
+      "output": "waited"
+    },
+    {
+      "input": "deliver",
+      "output": "delivered"
+    },
+    {
+      "input": "improve",
+      "output": "improved"
+    },
+    {
+      "input": "unite",
+      "output": "united"
+    },
+    {
+      "input": "generate",
+      "output": "generated"
+    },
+    {
+      "input": "retain",
+      "output": "retained"
+    },
+    {
+      "input": "test",
+      "output": "tested"
+    },
+    {
+      "input": "expand",
+      "output": "expanded"
+    },
+    {
+      "input": "reveal",
+      "output": "revealed"
+    },
+    {
+      "input": "contain",
+      "output": "contained"
+    },
+    {
+      "input": "win",
+      "output": "won"
+    },
+    {
+      "input": "lend",
+      "output": "lent"
+    },
+    {
+      "input": "discover",
+      "output": "discovered"
+    },
+    {
+      "input": "withdraw",
+      "output": "withdrew"
+    },
+    {
+      "input": "preserve",
+      "output": "preserved"
+    },
+    {
+      "input": "initiate",
+      "output": "initiated"
+    },
+    {
+      "input": "solve",
+      "output": "solved"
+    },
+    {
+      "input": "stay",
+      "output": "stayed"
+    },
+    {
+      "input": "remember",
+      "output": "remembered"
+    },
+    {
+      "input": "start",
+      "output": "started"
+    },
+    {
+      "input": "convert",
+      "output": "converted"
+    },
+    {
+      "input": "watch",
+      "output": "watched"
+    },
+    {
+      "input": "review",
+      "output": "reviewed"
+    },
+    {
+      "input": "challenge",
+      "output": "challenged"
+    },
+    {
+      "input": "imagine",
+      "output": "imagined"
+    },
+    {
+      "input": "enhance",
+      "output": "enhanced"
+    },
+    {
+      "input": "gain",
+      "output": "gained"
+    },
+    {
+      "input": "obtain",
+      "output": "obtained"
+    },
+    {
+      "input": "exist",
+      "output": "existed"
+    },
+    {
+      "input": "form",
+      "output": "formed"
+    },
+    {
+      "input": "save",
+      "output": "saved"
+    },
+    {
+      "input": "divide",
+      "output": "divided"
+    },
+    {
+      "input": "design",
+      "output": "designed"
+    },
+    {
+      "input": "remove",
+      "output": "removed"
+    },
+    {
+      "input": "educate",
+      "output": "educated"
+    },
+    {
+      "input": "reach",
+      "output": "reached"
+    },
+    {
+      "input": "include",
+      "output": "included"
+    },
+    {
+      "input": "publish",
+      "output": "published"
+    },
+    {
+      "input": "require",
+      "output": "required"
+    },
+    {
+      "input": "fight",
+      "output": "fought"
+    },
+    {
+      "input": "simplify",
+      "output": "simplified"
+    },
+    {
+      "input": "detect",
+      "output": "detected"
+    },
+    {
+      "input": "understand",
+      "output": "understood"
+    },
+    {
+      "input": "teach",
+      "output": "taught"
+    },
+    {
+      "input": "merge",
+      "output": "merged"
+    },
+    {
+      "input": "hint",
+      "output": "hinted"
+    },
+    {
+      "input": "last",
+      "output": "lasted"
+    },
+    {
+      "input": "specify",
+      "output": "specified"
+    },
+    {
+      "input": "respond",
+      "output": "responded"
+    },
+    {
+      "input": "produce",
+      "output": "produced"
+    },
+    {
+      "input": "release",
+      "output": "released"
+    },
+    {
+      "input": "help",
+      "output": "helped"
+    },
+    {
+      "input": "transfer",
+      "output": "transferred"
+    },
+    {
+      "input": "process",
+      "output": "processed"
+    },
+    {
+      "input": "try",
+      "output": "tried"
+    },
+    {
+      "input": "schedule",
+      "output": "scheduled"
+    },
+    {
+      "input": "question",
+      "output": "questioned"
+    },
+    {
+      "input": "possess",
+      "output": "possessed"
+    },
+    {
+      "input": "translate",
+      "output": "translated"
+    },
+    {
+      "input": "attract",
+      "output": "attracted"
+    },
+    {
+      "input": "project",
+      "output": "projected"
+    },
+    {
+      "input": "turn",
+      "output": "turned"
+    },
+    {
+      "input": "conclude",
+      "output": "concluded"
+    },
+    {
+      "input": "suggest",
+      "output": "suggested"
+    },
+    {
+      "input": "execute",
+      "output": "executed"
+    },
+    {
+      "input": "worry",
+      "output": "worried"
+    },
+    {
+      "input": "pass",
+      "output": "passed"
+    },
+    {
+      "input": "aim",
+      "output": "aimed"
+    },
+    {
+      "input": "arrive",
+      "output": "arrived"
+    },
+    {
+      "input": "learn",
+      "output": "learned"
+    },
+    {
+      "input": "eliminate",
+      "output": "eliminated"
+    },
+    {
+      "input": "push",
+      "output": "pushed"
+    },
+    {
+      "input": "launch",
+      "output": "launched"
+    },
+    {
+      "input": "hold",
+      "output": "held"
+    },
+    {
+      "input": "secure",
+      "output": "secured"
+    },
+    {
+      "input": "provide",
+      "output": "provided"
+    },
+    {
+      "input": "indicate",
+      "output": "indicated"
+    },
+    {
+      "input": "carry",
+      "output": "carried"
+    },
+    {
+      "input": "compute",
+      "output": "computed"
+    },
+    {
+      "input": "change",
+      "output": "changed"
+    },
+    {
+      "input": "reward",
+      "output": "rewarded"
+    },
+    {
+      "input": "devise",
+      "output": "devised"
+    },
+    {
+      "input": "guide",
+      "output": "guided"
+    },
+    {
+      "input": "introduce",
+      "output": "introduced"
+    },
+    {
+      "input": "perform",
+      "output": "performed"
+    },
+    {
+      "input": "persuade",
+      "output": "persuaded"
+    },
+    {
+      "input": "appear",
+      "output": "appeared"
+    },
+    {
+      "input": "happen",
+      "output": "happened"
+    },
+    {
+      "input": "check",
+      "output": "checked"
+    },
+    {
+      "input": "write",
+      "output": "wrote"
+    },
+    {
+      "input": "combine",
+      "output": "combined"
+    },
+    {
+      "input": "travel",
+      "output": "traveled"
+    },
+    {
+      "input": "handle",
+      "output": "handled"
+    },
+    {
+      "input": "enter",
+      "output": "entered"
+    },
+    {
+      "input": "boost",
+      "output": "boosted"
+    },
+    {
+      "input": "restore",
+      "output": "restored"
+    },
+    {
+      "input": "remain",
+      "output": "remained"
+    },
+    {
+      "input": "search",
+      "output": "searched"
+    },
+    {
+      "input": "illustrate",
+      "output": "illustrated"
+    },
+    {
+      "input": "decide",
+      "output": "decided"
+    },
+    {
+      "input": "make",
+      "output": "made"
+    },
+    {
+      "input": "move",
+      "output": "moved"
+    },
+    {
+      "input": "apply",
+      "output": "applied"
+    },
+    {
+      "input": "notice",
+      "output": "noticed"
+    },
+    {
+      "input": "develop",
+      "output": "developed"
+    },
+    {
+      "input": "exceed",
+      "output": "exceeded"
+    },
+    {
+      "input": "earn",
+      "output": "earned"
+    },
+    {
+      "input": "believe",
+      "output": "believed"
+    },
+    {
+      "input": "criticize",
+      "output": "criticized"
+    },
+    {
+      "input": "separate",
+      "output": "separated"
+    },
+    {
+      "input": "practice",
+      "output": "practiced"
+    },
+    {
+      "input": "connect",
+      "output": "connected"
+    },
+    {
+      "input": "signal",
+      "output": "signaled"
+    },
+    {
+      "input": "clarify",
+      "output": "clarified"
+    },
+    {
+      "input": "compete",
+      "output": "competed"
+    },
+    {
+      "input": "want",
+      "output": "wanted"
+    },
+    {
+      "input": "plan",
+      "output": "planned"
+    },
+    {
+      "input": "listen",
+      "output": "listened"
+    },
+    {
+      "input": "complete",
+      "output": "completed"
+    },
+    {
+      "input": "succeed",
+      "output": "succeeded"
+    },
+    {
+      "input": "promote",
+      "output": "promoted"
+    },
+    {
+      "input": "consider",
+      "output": "considered"
+    },
+    {
+      "input": "ignore",
+      "output": "ignored"
+    },
+    {
+      "input": "look",
+      "output": "looked"
+    },
+    {
+      "input": "revise",
+      "output": "revised"
+    },
+    {
+      "input": "build",
+      "output": "built"
+    },
+    {
+      "input": "display",
+      "output": "displayed"
+    },
+    {
+      "input": "compare",
+      "output": "compared"
+    },
+    {
+      "input": "justify",
+      "output": "justified"
+    },
+    {
+      "input": "work",
+      "output": "worked"
+    },
+    {
+      "input": "order",
+      "output": "ordered"
+    },
+    {
+      "input": "enlarge",
+      "output": "enlarged"
+    },
+    {
+      "input": "evaluate",
+      "output": "evaluated"
+    },
+    {
+      "input": "satisfy",
+      "output": "satisfied"
+    },
+    {
+      "input": "assist",
+      "output": "assisted"
+    },
+    {
+      "input": "investigate",
+      "output": "investigated"
+    },
+    {
+      "input": "analyze",
+      "output": "analyzed"
+    },
+    {
+      "input": "recognize",
+      "output": "recognized"
+    },
+    {
+      "input": "lift",
+      "output": "lifted"
+    },
+    {
+      "input": "lose",
+      "output": "lost"
+    },
+    {
+      "input": "record",
+      "output": "recorded"
+    },
+    {
+      "input": "explain",
+      "output": "explained"
+    },
+    {
+      "input": "influence",
+      "output": "influenced"
+    },
+    {
+      "input": "place",
+      "output": "placed"
+    },
+    {
+      "input": "receive",
+      "output": "received"
+    }
+  ],
+  "dev": [
+    {
+      "input": "hang",
+      "output": "hung"
+    },
+    {
+      "input": "pursue",
+      "output": "pursued"
+    },
+    {
+      "input": "occur",
+      "output": "occurred"
+    },
+    {
+      "input": "calculate",
+      "output": "calculated"
+    },
+    {
+      "input": "kick",
+      "output": "kicked"
+    },
+    {
+      "input": "encourage",
+      "output": "encouraged"
+    },
+    {
+      "input": "supply",
+      "output": "supplied"
+    },
+    {
+      "input": "operate",
+      "output": "operated"
+    },
+    {
+      "input": "choose",
+      "output": "chose"
+    },
+    {
+      "input": "identify",
+      "output": "identified"
+    },
+    {
+      "input": "inform",
+      "output": "informed"
+    },
+    {
+      "input": "examine",
+      "output": "examined"
+    },
+    {
+      "input": "adapt",
+      "output": "adapted"
+    },
+    {
+      "input": "treat",
+      "output": "treated"
+    },
+    {
+      "input": "speak",
+      "output": "spoke"
+    },
+    {
+      "input": "meet",
+      "output": "met"
+    },
+    {
+      "input": "trade",
+      "output": "traded"
+    },
+    {
+      "input": "command",
+      "output": "commanded"
+    },
+    {
+      "input": "address",
+      "output": "addressed"
+    },
+    {
+      "input": "warn",
+      "output": "warned"
+    },
+    {
+      "input": "charge",
+      "output": "charged"
+    },
+    {
+      "input": "mention",
+      "output": "mentioned"
+    },
+    {
+      "input": "control",
+      "output": "controlled"
+    },
+    {
+      "input": "reject",
+      "output": "rejected"
+    },
+    {
+      "input": "trust",
+      "output": "trusted"
+    },
+    {
+      "input": "prevent",
+      "output": "prevented"
+    },
+    {
+      "input": "show",
+      "output": "showed"
+    },
+    {
+      "input": "submit",
+      "output": "submitted"
+    },
+    {
+      "input": "stand",
+      "output": "stood"
+    },
+    {
+      "input": "report",
+      "output": "reported"
+    },
+    {
+      "input": "emphasize",
+      "output": "emphasized"
+    },
+    {
+      "input": "express",
+      "output": "expressed"
+    },
+    {
+      "input": "request",
+      "output": "requested"
+    },
+    {
+      "input": "train",
+      "output": "trained"
+    },
+    {
+      "input": "install",
+      "output": "installed"
+    },
+    {
+      "input": "take",
+      "output": "took"
+    },
+    {
+      "input": "post",
+      "output": "posted"
+    },
+    {
+      "input": "view",
+      "output": "viewed"
+    },
+    {
+      "input": "measure",
+      "output": "measured"
+    },
+    {
+      "input": "hide",
+      "output": "hid"
+    }
+  ],
+  "pool": [
+    {
+      "input": "use",
+      "output": "used"
+    },
+    {
+      "input": "support",
+      "output": "supported"
+    },
+    {
+      "input": "destroy",
+      "output": "destroyed"
+    },
+    {
+      "input": "protect",
+      "output": "protected"
+    },
+    {
+      "input": "transform",
+      "output": "transformed"
+    },
+    {
+      "input": "manipulate",
+      "output": "manipulated"
+    },
+    {
+      "input": "overlook",
+      "output": "overlooked"
+    },
+    {
+      "input": "facilitate",
+      "output": "facilitated"
+    },
+    {
+      "input": "enable",
+      "output": "enabled"
+    },
+    {
+      "input": "interpret",
+      "output": "interpreted"
+    },
+    {
+      "input": "instruct",
+      "output": "instructed"
+    },
+    {
+      "input": "follow",
+      "output": "followed"
+    },
+    {
+      "input": "insert",
+      "output": "inserted"
+    },
+    {
+      "input": "continue",
+      "output": "continued"
+    },
+    {
+      "input": "capture",
+      "output": "captured"
+    },
+    {
+      "input": "play",
+      "output": "played"
+    },
+    {
+      "input": "yield",
+      "output": "yielded"
+    },
+    {
+      "input": "drive",
+      "output": "drove"
+    },
+    {
+      "input": "name",
+      "output": "named"
+    },
+    {
+      "input": "clean",
+      "output": "cleaned"
+    },
+    {
+      "input": "know",
+      "output": "knew"
+    },
+    {
+      "input": "live",
+      "output": "lived"
+    },
+    {
+      "input": "participate",
+      "output": "participated"
+    },
+    {
+      "input": "accelerate",
+      "output": "accelerated"
+    },
+    {
+      "input": "run",
+      "output": "ran"
+    },
+    {
+      "input": "return",
+      "output": "returned"
+    },
+    {
+      "input": "draw",
+      "output": "drew"
+    },
+    {
+      "input": "increase",
+      "output": "increased"
+    },
+    {
+      "input": "demonstrate",
+      "output": "demonstrated"
+    },
+    {
+      "input": "defend",
+      "output": "defended"
+    },
+    {
+      "input": "assess",
+      "output": "assessed"
+    },
+    {
+      "input": "gather",
+      "output": "gathered"
+    },
+    {
+      "input": "repeat",
+      "output": "repeated"
+    },
+    {
+      "input": "finish",
+      "output": "finished"
+    },
+    {
+      "input": "correct",
+      "output": "corrected"
+    },
+    {
+      "input": "resolve",
+      "output": "resolved"
+    },
+    {
+      "input": "think",
+      "output": "thought"
+    },
+    {
+      "input": "organize",
+      "output": "organized"
+    },
+    {
+      "input": "create",
+      "output": "created"
+    },
+    {
+      "input": "pull",
+      "output": "pulled"
+    },
+    {
+      "input": "study",
+      "output": "studied"
+    },
+    {
+      "input": "validate",
+      "output": "validated"
+    },
+    {
+      "input": "represent",
+      "output": "represented"
+    },
+    {
+      "input": "select",
+      "output": "selected"
+    },
+    {
+      "input": "balance",
+      "output": "balanced"
+    },
+    {
+      "input": "negotiate",
+      "output": "negotiated"
+    },
+    {
+      "input": "point",
+      "output": "pointed"
+    },
+    {
+      "input": "repair",
+      "output": "repaired"
+    },
+    {
+      "input": "direct",
+      "output": "directed"
+    },
+    {
+      "input": "lead",
+      "output": "led"
+    }
+  ]
+}

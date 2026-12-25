@@ -1,0 +1,422 @@
+{
+  "task": "antonym",
+  "tag": "rlvr",
+  "model_dir": "/dev/shm/olmo-rlvr",
+  "n_shot": 5,
+  "n_extract": 100,
+  "n_test": 400,
+  "n_dev": 100,
+  "gold_dropped_test": 0,
+  "best_self_layer": 20,
+  "best_transfer_layer": 19,
+  "dev_self_by_layer": {
+    "0": 0.2,
+    "1": 0.18,
+    "2": 0.17,
+    "3": 0.16,
+    "4": 0.13,
+    "5": 0.17,
+    "6": 0.12,
+    "7": 0.16,
+    "8": 0.16,
+    "9": 0.15,
+    "10": 0.18,
+    "11": 0.2,
+    "12": 0.24,
+    "13": 0.28,
+    "14": 0.35,
+    "15": 0.38,
+    "16": 0.44,
+    "17": 0.55,
+    "18": 0.6,
+    "19": 0.62,
+    "20": 0.63,
+    "21": 0.57,
+    "22": 0.56,
+    "23": 0.58,
+    "24": 0.6,
+    "25": 0.57,
+    "26": 0.58,
+    "27": 0.51,
+    "28": 0.52,
+    "29": 0.48,
+    "30": 0.37,
+    "31": 0.34,
+    "32": 0.32,
+    "33": 0.29,
+    "34": 0.25,
+    "35": 0.18,
+    "36": 0.11,
+    "37": 0.08,
+    "38": 0.04,
+    "39": 0.04,
+    "40": 0.02,
+    "41": 0.0,
+    "42": 0.0,
+    "43": 0.0,
+    "44": 0.0,
+    "45": 0.0,
+    "46": 0.0,
+    "47": 0.0,
+    "48": 0.0,
+    "49": 0.0,
+    "50": 0.0,
+    "51": 0.0,
+    "52": 0.0,
+    "53": 0.0,
+    "54": 0.0,
+    "55": 0.0,
+    "56": 0.0,
+    "57": 0.0,
+    "58": 0.0,
+    "59": 0.0,
+    "60": 0.0,
+    "61": 0.0,
+    "62": 0.0,
+    "63": 0.0
+  },
+  "dev_transfer_by_layer": {
+    "0": 0.19,
+    "1": 0.18,
+    "2": 0.16,
+    "3": 0.15,
+    "4": 0.14,
+    "5": 0.17,
+    "6": 0.13,
+    "7": 0.13,
+    "8": 0.17,
+    "9": 0.17,
+    "10": 0.19,
+    "11": 0.24,
+    "12": 0.27,
+    "13": 0.38,
+    "14": 0.44,
+    "15": 0.47,
+    "16": 0.47,
+    "17": 0.54,
+    "18": 0.59,
+    "19": 0.61,
+    "20": 0.61,
+    "21": 0.58,
+    "22": 0.57,
+    "23": 0.56,
+    "24": 0.61,
+    "25": 0.59,
+    "26": 0.56,
+    "27": 0.54,
+    "28": 0.51,
+    "29": 0.5,
+    "30": 0.44,
+    "31": 0.37,
+    "32": 0.32,
+    "33": 0.29,
+    "34": 0.21,
+    "35": 0.16,
+    "36": 0.08,
+    "37": 0.06,
+    "38": 0.03,
+    "39": 0.02,
+    "40": 0.0,
+    "41": 0.0,
+    "42": 0.0,
+    "43": 0.0,
+    "44": 0.0,
+    "45": 0.0,
+    "46": 0.0,
+    "47": 0.0,
+    "48": 0.0,
+    "49": 0.0,
+    "50": 0.0,
+    "51": 0.0,
+    "52": 0.0,
+    "53": 0.0,
+    "54": 0.0,
+    "55": 0.0,
+    "56": 0.0,
+    "57": 0.0,
+    "58": 0.0,
+    "59": 0.0,
+    "60": 0.0,
+    "61": 0.0,
+    "62": 0.0,
+    "63": 0.0
+  },
+  "test": {
+    "zero_shot": {
+      "accuracy": 0.18,
+      "n": 400,
+      "examples": [
+        {
+          "input": "root",
+          "gold": "tip",
+          "pred": "child"
+        },
+        {
+          "input": "manual",
+          "gold": "automatic",
+          "pred": "man"
+        },
+        {
+          "input": "transient",
+          "gold": "permanent",
+          "pred": "trans"
+        },
+        {
+          "input": "idle",
+          "gold": "busy",
+          "pred": ":"
+        },
+        {
+          "input": "deprive",
+          "gold": "provide",
+          "pred": "de"
+        },
+        {
+          "input": "soil",
+          "gold": "sky",
+          "pred": "roots"
+        },
+        {
+          "input": "firm",
+          "gold": "soft",
+          "pred": "f"
+        },
+        {
+          "input": "explicit",
+          "gold": "implicit",
+          "pred": "implicit"
+        }
+      ]
+    },
+    "five_shot_icl": {
+      "accuracy": 0.685,
+      "n": 400,
+      "examples": [
+        {
+          "input": "root",
+          "gold": "tip",
+          "pred": "branch"
+        },
+        {
+          "input": "manual",
+          "gold": "automatic",
+          "pred": "automatic"
+        },
+        {
+          "input": "transient",
+          "gold": "permanent",
+          "pred": "permanent"
+        },
+        {
+          "input": "idle",
+          "gold": "busy",
+          "pred": "active"
+        },
+        {
+          "input": "deprive",
+          "gold": "provide",
+          "pred": "end"
+        },
+        {
+          "input": "soil",
+          "gold": "sky",
+          "pred": "air"
+        },
+        {
+          "input": "firm",
+          "gold": "soft",
+          "pred": "lo"
+        },
+        {
+          "input": "explicit",
+          "gold": "implicit",
+          "pred": "implicit"
+        }
+      ]
+    },
+    "self_task_vector": {
+      "accuracy": 0.6575,
+      "n": 400,
+      "examples": [
+        {
+          "input": "root",
+          "gold": "tip",
+          "pred": "leaf"
+        },
+        {
+          "input": "manual",
+          "gold": "automatic",
+          "pred": "automatic"
+        },
+        {
+          "input": "transient",
+          "gold": "permanent",
+          "pred": "permanent"
+        },
+        {
+          "input": "idle",
+          "gold": "busy",
+          "pred": "active"
+        },
+        {
+          "input": "deprive",
+          "gold": "provide",
+          "pred": "en"
+        },
+        {
+          "input": "soil",
+          "gold": "sky",
+          "pred": "air"
+        },
+        {
+          "input": "firm",
+          "gold": "soft",
+          "pred": "liquid"
+        },
+        {
+          "input": "explicit",
+          "gold": "implicit",
+          "pred": "implicit"
+        }
+      ]
+    },
+    "self_shuffled": {
+      "accuracy": 0.455,
+      "n": 400,
+      "examples": [
+        {
+          "input": "root",
+          "gold": "tip",
+          "pred": "leaf"
+        },
+        {
+          "input": "manual",
+          "gold": "automatic",
+          "pred": "automatic"
+        },
+        {
+          "input": "transient",
+          "gold": "permanent",
+          "pred": "stable"
+        },
+        {
+          "input": "idle",
+          "gold": "busy",
+          "pred": "busy"
+        },
+        {
+          "input": "deprive",
+          "gold": "provide",
+          "pred": "de"
+        },
+        {
+          "input": "soil",
+          "gold": "sky",
+          "pred": "d"
+        },
+        {
+          "input": "firm",
+          "gold": "soft",
+          "pred": "soft"
+        },
+        {
+          "input": "explicit",
+          "gold": "implicit",
+          "pred": "implicit"
+        }
+      ]
+    },
+    "base_transfer_best_layer": {
+      "accuracy": 0.65,
+      "n": 400,
+      "examples": [
+        {
+          "input": "root",
+          "gold": "tip",
+          "pred": "leaf"
+        },
+        {
+          "input": "manual",
+          "gold": "automatic",
+          "pred": "automatic"
+        },
+        {
+          "input": "transient",
+          "gold": "permanent",
+          "pred": "permanent"
+        },
+        {
+          "input": "idle",
+          "gold": "busy",
+          "pred": "active"
+        },
+        {
+          "input": "deprive",
+          "gold": "provide",
+          "pred": "en"
+        },
+        {
+          "input": "soil",
+          "gold": "sky",
+          "pred": "air"
+        },
+        {
+          "input": "firm",
+          "gold": "soft",
+          "pred": "liquid"
+        },
+        {
+          "input": "explicit",
+          "gold": "implicit",
+          "pred": "implicit"
+        }
+      ]
+    },
+    "base_transfer_layer19": {
+      "accuracy": 0.65,
+      "n": 400,
+      "examples": [
+        {
+          "input": "root",
+          "gold": "tip",
+          "pred": "leaf"
+        },
+        {
+          "input": "manual",
+          "gold": "automatic",
+          "pred": "automatic"
+        },
+        {
+          "input": "transient",
+          "gold": "permanent",
+          "pred": "permanent"
+        },
+        {
+          "input": "idle",
+          "gold": "busy",
+          "pred": "active"
+        },
+        {
+          "input": "deprive",
+          "gold": "provide",
+          "pred": "en"
+        },
+        {
+          "input": "soil",
+          "gold": "sky",
+          "pred": "air"
+        },
+        {
+          "input": "firm",
+          "gold": "soft",
+          "pred": "liquid"
+        },
+        {
+          "input": "explicit",
+          "gold": "implicit",
+          "pred": "implicit"
+        }
+      ]
+    }
+  }
+}

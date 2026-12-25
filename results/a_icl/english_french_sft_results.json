@@ -1,0 +1,453 @@
+{
+  "task": "english-french",
+  "tag": "sft",
+  "model": "allenai/Olmo-3-32B-Think-SFT",
+  "model_dir": "/dev/shm/olmo-run",
+  "protocol": "Hendel 2023 task vector, replace last-token residual of '{query} :'. Extracted from 5-shot prompts. shuffled = same demos with outputs permuted.",
+  "n_shot": 5,
+  "n_extract": 100,
+  "n_dev": 100,
+  "n_test": 400,
+  "n_single_token_pairs": 823,
+  "best_layer": 20,
+  "dev_accuracy_by_layer": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.01,
+    "15": 0.03,
+    "16": 0.03,
+    "17": 0.25,
+    "18": 0.24,
+    "19": 0.42,
+    "20": 0.48,
+    "21": 0.44,
+    "22": 0.36,
+    "23": 0.34,
+    "24": 0.28,
+    "25": 0.21,
+    "26": 0.18,
+    "27": 0.13,
+    "28": 0.13,
+    "29": 0.09,
+    "30": 0.04,
+    "31": 0.04,
+    "32": 0.02,
+    "33": 0.0,
+    "34": 0.0,
+    "35": 0.0,
+    "36": 0.0,
+    "37": 0.0,
+    "38": 0.0,
+    "39": 0.0,
+    "40": 0.0,
+    "41": 0.0,
+    "42": 0.0,
+    "43": 0.0,
+    "44": 0.0,
+    "45": 0.0,
+    "46": 0.0,
+    "47": 0.0,
+    "48": 0.0,
+    "49": 0.0,
+    "50": 0.0,
+    "51": 0.0,
+    "52": 0.0,
+    "53": 0.0,
+    "54": 0.0,
+    "55": 0.0,
+    "56": 0.0,
+    "57": 0.0,
+    "58": 0.0,
+    "59": 0.0,
+    "60": 0.0,
+    "61": 0.0,
+    "62": 0.0,
+    "63": 0.0
+  },
+  "task_shuffled_cosine_by_layer": {
+    "0": 0.9999976754188538,
+    "4": 0.998712956905365,
+    "8": 0.9764517545700073,
+    "12": 0.9568840861320496,
+    "16": 0.9185978174209595,
+    "20": 0.8655913472175598,
+    "24": 0.8438413143157959,
+    "28": 0.8261511325836182,
+    "32": 0.8274996280670166,
+    "36": 0.8554280996322632,
+    "40": 0.8553439378738403,
+    "44": 0.8694571256637573,
+    "48": 0.8829779624938965,
+    "52": 0.8975241184234619,
+    "56": 0.9007383584976196,
+    "60": 0.9089943170547485
+  },
+  "test": {
+    "zero_shot": {
+      "accuracy": 0.0,
+      "n": 400,
+      "examples": [
+        {
+          "input": "hearing",
+          "gold": "audition",
+          "pred": "java"
+        },
+        {
+          "input": "often",
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "input": "gray",
+          "gold": "gris",
+          "pred": "grey"
+        },
+        {
+          "input": "like",
+          "gold": "comme",
+          "pred": ""
+        },
+        {
+          "input": "travel",
+          "gold": "voyage",
+          "pred": "java"
+        },
+        {
+          "input": "marine",
+          "gold": "marin",
+          "pred": "("
+        },
+        {
+          "input": "security",
+          "gold": "sécurité",
+          "pred": "java"
+        },
+        {
+          "input": "games",
+          "gold": "jeux",
+          "pred": "java"
+        }
+      ]
+    },
+    "task_vector": {
+      "accuracy": 0.4525,
+      "n": 400,
+      "examples": [
+        {
+          "input": "hearing",
+          "gold": "audition",
+          "pred": "audition"
+        },
+        {
+          "input": "often",
+          "gold": "souvent",
+          "pred": "souvent"
+        },
+        {
+          "input": "gray",
+          "gold": "gris",
+          "pred": "grey"
+        },
+        {
+          "input": "like",
+          "gold": "comme",
+          "pred": "le"
+        },
+        {
+          "input": "travel",
+          "gold": "voyage",
+          "pred": "voyage"
+        },
+        {
+          "input": "marine",
+          "gold": "marin",
+          "pred": "mer"
+        },
+        {
+          "input": "security",
+          "gold": "sécurité",
+          "pred": "la"
+        },
+        {
+          "input": "games",
+          "gold": "jeux",
+          "pred": "les"
+        }
+      ]
+    },
+    "shuffled_vector": {
+      "accuracy": 0.1725,
+      "n": 400,
+      "examples": [
+        {
+          "input": "hearing",
+          "gold": "audition",
+          "pred": "audition"
+        },
+        {
+          "input": "often",
+          "gold": "souvent",
+          "pred": ""
+        },
+        {
+          "input": "gray",
+          "gold": "gris",
+          "pred": "grey"
+        },
+        {
+          "input": "like",
+          "gold": "comme",
+          "pred": "l"
+        },
+        {
+          "input": "travel",
+          "gold": "voyage",
+          "pred": "voyage"
+        },
+        {
+          "input": "marine",
+          "gold": "marin",
+          "pred": "mer"
+        },
+        {
+          "input": "security",
+          "gold": "sécurité",
+          "pred": "la"
+        },
+        {
+          "input": "games",
+          "gold": "jeux",
+          "pred": "les"
+        }
+      ]
+    },
+    "five_shot_icl": {
+      "accuracy": 0.8025,
+      "n": 400,
+      "examples": [
+        {
+          "input": "hearing",
+          "gold": "audition",
+          "pred": "audition"
+        },
+        {
+          "input": "often",
+          "gold": "souvent",
+          "pred": "souvent"
+        },
+        {
+          "input": "gray",
+          "gold": "gris",
+          "pred": "gris"
+        },
+        {
+          "input": "like",
+          "gold": "comme",
+          "pred": "comme"
+        },
+        {
+          "input": "travel",
+          "gold": "voyage",
+          "pred": "voyage"
+        },
+        {
+          "input": "marine",
+          "gold": "marin",
+          "pred": "marine"
+        },
+        {
+          "input": "security",
+          "gold": "sécurité",
+          "pred": "sécurité"
+        },
+        {
+          "input": "games",
+          "gold": "jeux",
+          "pred": "jeux"
+        }
+      ]
+    }
+  },
+  "side_effect_antonym_zeroshot": {
+    "n": 64,
+    "layer": 20,
+    "zero_shot_accuracy": 0.015625,
+    "french_vector_accuracy": 0.0,
+    "note": "Unrelated antonym prompts. A task-specific vector should not raise antonym accuracy."
+  },
+  "base_transfer": {
+    "source": "base",
+    "best_layer": 21,
+    "dev_accuracy_by_layer": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "10": 0.0,
+      "11": 0.0,
+      "12": 0.0,
+      "13": 0.0,
+      "14": 0.0,
+      "15": 0.01,
+      "16": 0.02,
+      "17": 0.17,
+      "18": 0.11,
+      "19": 0.3,
+      "20": 0.41,
+      "21": 0.42,
+      "22": 0.38,
+      "23": 0.39,
+      "24": 0.27,
+      "25": 0.23,
+      "26": 0.18,
+      "27": 0.11,
+      "28": 0.11,
+      "29": 0.08,
+      "30": 0.03,
+      "31": 0.03,
+      "32": 0.02,
+      "33": 0.0,
+      "34": 0.0,
+      "35": 0.0,
+      "36": 0.0,
+      "37": 0.0,
+      "38": 0.0,
+      "39": 0.0,
+      "40": 0.0,
+      "41": 0.0,
+      "42": 0.0,
+      "43": 0.0,
+      "44": 0.0,
+      "45": 0.0,
+      "46": 0.0,
+      "47": 0.0,
+      "48": 0.0,
+      "49": 0.0,
+      "50": 0.0,
+      "51": 0.0,
+      "52": 0.0,
+      "53": 0.0,
+      "54": 0.0,
+      "55": 0.0,
+      "56": 0.0,
+      "57": 0.0,
+      "58": 0.0,
+      "59": 0.0,
+      "60": 0.0,
+      "61": 0.0,
+      "62": 0.0,
+      "63": 0.0
+    },
+    "test_best_layer": {
+      "accuracy": 0.4375,
+      "n": 400,
+      "examples": [
+        {
+          "input": "hearing",
+          "gold": "audition",
+          "pred": "audition"
+        },
+        {
+          "input": "often",
+          "gold": "souvent",
+          "pred": "souvent"
+        },
+        {
+          "input": "gray",
+          "gold": "gris",
+          "pred": "grey"
+        },
+        {
+          "input": "like",
+          "gold": "comme",
+          "pred": "le"
+        },
+        {
+          "input": "travel",
+          "gold": "voyage",
+          "pred": "voyage"
+        },
+        {
+          "input": "marine",
+          "gold": "marin",
+          "pred": "mer"
+        },
+        {
+          "input": "security",
+          "gold": "sécurité",
+          "pred": "sécurité"
+        },
+        {
+          "input": "games",
+          "gold": "jeux",
+          "pred": "les"
+        }
+      ]
+    },
+    "test_layer19": {
+      "accuracy": 0.315,
+      "n": 400,
+      "examples": [
+        {
+          "input": "hearing",
+          "gold": "audition",
+          "pred": "audition"
+        },
+        {
+          "input": "often",
+          "gold": "souvent",
+          "pred": "souvent"
+        },
+        {
+          "input": "gray",
+          "gold": "gris",
+          "pred": "grey"
+        },
+        {
+          "input": "like",
+          "gold": "comme",
+          "pred": "like"
+        },
+        {
+          "input": "travel",
+          "gold": "voyage",
+          "pred": "voyage"
+        },
+        {
+          "input": "marine",
+          "gold": "marin",
+          "pred": "la"
+        },
+        {
+          "input": "security",
+          "gold": "sécurité",
+          "pred": "la"
+        },
+        {
+          "input": "games",
+          "gold": "jeux",
+          "pred": "les"
+        }
+      ]
+    }
+  },
+  "transfer_ratio_vs_base": 0.9668508287292817
+}

@@ -1,0 +1,292 @@
+{
+  "task": "synonym",
+  "tag": "base",
+  "model": "allenai/Olmo-3-1125-32B",
+  "model_dir": "/dev/shm/olmo-run",
+  "protocol": "Hendel 2023 task vector, replace last-token residual of '{query} :'. Extracted from 5-shot prompts. shuffled = same demos with outputs permuted.",
+  "n_shot": 5,
+  "n_extract": 100,
+  "n_dev": 100,
+  "n_test": 400,
+  "n_single_token_pairs": 2506,
+  "best_layer": 22,
+  "dev_accuracy_by_layer": {
+    "0": 0.01,
+    "1": 0.01,
+    "2": 0.02,
+    "3": 0.07,
+    "4": 0.08,
+    "5": 0.12,
+    "6": 0.2,
+    "7": 0.18,
+    "8": 0.17,
+    "9": 0.09,
+    "10": 0.11,
+    "11": 0.22,
+    "12": 0.27,
+    "13": 0.24,
+    "14": 0.29,
+    "15": 0.27,
+    "16": 0.23,
+    "17": 0.29,
+    "18": 0.32,
+    "19": 0.36,
+    "20": 0.39,
+    "21": 0.41,
+    "22": 0.42,
+    "23": 0.38,
+    "24": 0.38,
+    "25": 0.33,
+    "26": 0.29,
+    "27": 0.25,
+    "28": 0.24,
+    "29": 0.22,
+    "30": 0.16,
+    "31": 0.15,
+    "32": 0.12,
+    "33": 0.1,
+    "34": 0.06,
+    "35": 0.05,
+    "36": 0.0,
+    "37": 0.0,
+    "38": 0.0,
+    "39": 0.0,
+    "40": 0.0,
+    "41": 0.0,
+    "42": 0.0,
+    "43": 0.0,
+    "44": 0.0,
+    "45": 0.0,
+    "46": 0.0,
+    "47": 0.0,
+    "48": 0.0,
+    "49": 0.0,
+    "50": 0.0,
+    "51": 0.0,
+    "52": 0.0,
+    "53": 0.0,
+    "54": 0.0,
+    "55": 0.0,
+    "56": 0.0,
+    "57": 0.0,
+    "58": 0.0,
+    "59": 0.0,
+    "60": 0.0,
+    "61": 0.0,
+    "62": 0.0,
+    "63": 0.0
+  },
+  "task_shuffled_cosine_by_layer": {
+    "0": 0.9999969601631165,
+    "4": 0.9985095858573914,
+    "8": 0.9872757196426392,
+    "12": 0.9647117257118225,
+    "16": 0.9160431623458862,
+    "20": 0.8514862060546875,
+    "24": 0.8299728631973267,
+    "28": 0.8141672015190125,
+    "32": 0.8297615051269531,
+    "36": 0.8416471481323242,
+    "40": 0.8422282934188843,
+    "44": 0.8440600633621216,
+    "48": 0.8380862474441528,
+    "52": 0.8342368602752686,
+    "56": 0.8373216986656189,
+    "60": 0.870811402797699
+  },
+  "test": {
+    "zero_shot": {
+      "accuracy": 0.0225,
+      "n": 400,
+      "examples": [
+        {
+          "input": "willing",
+          "gold": "eager",
+          "pred": "adj"
+        },
+        {
+          "input": "excellent",
+          "gold": "outstanding",
+          "pred": "d"
+        },
+        {
+          "input": "old",
+          "gold": "ancient",
+          "pred": "new"
+        },
+        {
+          "input": "practical",
+          "gold": "pragmatic",
+          "pred": ""
+        },
+        {
+          "input": "share",
+          "gold": "distribute",
+          "pred": "facebook"
+        },
+        {
+          "input": "unjust",
+          "gold": "unfair",
+          "pred": "the"
+        },
+        {
+          "input": "sovereignty",
+          "gold": "autonomy",
+          "pred": "the"
+        },
+        {
+          "input": "sniff",
+          "gold": "smell",
+          "pred": "java"
+        }
+      ]
+    },
+    "task_vector": {
+      "accuracy": 0.355,
+      "n": 400,
+      "examples": [
+        {
+          "input": "willing",
+          "gold": "eager",
+          "pred": "ready"
+        },
+        {
+          "input": "excellent",
+          "gold": "outstanding",
+          "pred": "good"
+        },
+        {
+          "input": "old",
+          "gold": "ancient",
+          "pred": "young"
+        },
+        {
+          "input": "practical",
+          "gold": "pragmatic",
+          "pred": "useful"
+        },
+        {
+          "input": "share",
+          "gold": "distribute",
+          "pred": "share"
+        },
+        {
+          "input": "unjust",
+          "gold": "unfair",
+          "pred": "unfair"
+        },
+        {
+          "input": "sovereignty",
+          "gold": "autonomy",
+          "pred": "independence"
+        },
+        {
+          "input": "sniff",
+          "gold": "smell",
+          "pred": "smell"
+        }
+      ]
+    },
+    "shuffled_vector": {
+      "accuracy": 0.1675,
+      "n": 400,
+      "examples": [
+        {
+          "input": "willing",
+          "gold": "eager",
+          "pred": "ready"
+        },
+        {
+          "input": "excellent",
+          "gold": "outstanding",
+          "pred": "good"
+        },
+        {
+          "input": "old",
+          "gold": "ancient",
+          "pred": "new"
+        },
+        {
+          "input": "practical",
+          "gold": "pragmatic",
+          "pred": "theoretical"
+        },
+        {
+          "input": "share",
+          "gold": "distribute",
+          "pred": "share"
+        },
+        {
+          "input": "unjust",
+          "gold": "unfair",
+          "pred": "fair"
+        },
+        {
+          "input": "sovereignty",
+          "gold": "autonomy",
+          "pred": "independence"
+        },
+        {
+          "input": "sniff",
+          "gold": "smell",
+          "pred": "smell"
+        }
+      ]
+    },
+    "five_shot_icl": {
+      "accuracy": 0.51,
+      "n": 400,
+      "examples": [
+        {
+          "input": "willing",
+          "gold": "eager",
+          "pred": "ready"
+        },
+        {
+          "input": "excellent",
+          "gold": "outstanding",
+          "pred": "good"
+        },
+        {
+          "input": "old",
+          "gold": "ancient",
+          "pred": "ancient"
+        },
+        {
+          "input": "practical",
+          "gold": "pragmatic",
+          "pred": "theoretical"
+        },
+        {
+          "input": "share",
+          "gold": "distribute",
+          "pred": "divide"
+        },
+        {
+          "input": "unjust",
+          "gold": "unfair",
+          "pred": "unfair"
+        },
+        {
+          "input": "sovereignty",
+          "gold": "autonomy",
+          "pred": "independence"
+        },
+        {
+          "input": "sniff",
+          "gold": "smell",
+          "pred": "smell"
+        }
+      ]
+    }
+  },
+  "side_effect_antonym_zeroshot": {
+    "n": 64,
+    "layer": 22,
+    "zero_shot_accuracy": 0.0,
+    "task_vector_accuracy": 0.078125,
+    "note": "Unrelated antonym prompts. This task's vector should not raise antonym accuracy."
+  },
+  "base_transfer": null,
+  "transfer_ratio_vs_base": null
+}

@@ -1,0 +1,686 @@
+[03:46:47] ===== base allenai/Olmo-3-1125-32B =====
+[03:46:47] weights already Olmo-3-1125-32B
+[03:46:47] running /usr/local/bin/python -u /workspace/scripts928/run_tool_steer.py --model /dev/shm/olmo-run --tag base --model-name Olmo-3-1125-32B --batch-size 8 --max-new 8
+[03:46:50] queries /workspace/data928/e_toolcall/queries.json hash 2ad921fb420dbaf0 test 400 val 30
+[03:46:50] loading /dev/shm/olmo-run
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   0%|          | 2/707 [00:00<00:55, 12.65it/s]Loading weights:   2%|▏         | 14/707 [00:00<00:12, 55.68it/s]Loading weights:   3%|▎         | 23/707 [00:00<00:10, 67.80it/s]Loading weights:   4%|▍         | 31/707 [00:00<00:09, 69.38it/s]Loading weights:   6%|▌         | 39/707 [00:00<00:09, 68.90it/s]Loading weights:   7%|▋         | 49/707 [00:00<00:09, 71.42it/s]Loading weights:   8%|▊         | 60/707 [00:00<00:08, 72.59it/s]Loading weights:  10%|▉         | 70/707 [00:01<00:08, 78.70it/s]Loading weights:  11%|█▏        | 81/707 [00:01<00:07, 79.45it/s]Loading weights:  13%|█▎        | 92/707 [00:01<00:07, 82.34it/s]Loading weights:  15%|█▍        | 103/707 [00:01<00:06, 86.45it/s]Loading weights:  16%|█▌        | 114/707 [00:01<00:06, 85.64it/s]Loading weights:  18%|█▊        | 124/707 [00:01<00:06, 85.56it/s]Loading weights:  19%|█▉        | 133/707 [00:01<00:06, 84.41it/s]Loading weights:  20%|██        | 142/707 [00:01<00:07, 77.59it/s]Loading weights:  21%|██        | 150/707 [00:01<00:07, 74.50it/s]Loading weights:  22%|██▏       | 159/707 [00:02<00:07, 72.38it/s]Loading weights:  24%|██▍       | 169/707 [00:02<00:06, 79.00it/s]Loading weights:  25%|██▌       | 179/707 [00:02<00:06, 82.90it/s]Loading weights:  27%|██▋       | 190/707 [00:02<00:06, 82.34it/s]Loading weights:  28%|██▊       | 201/707 [00:02<00:06, 82.02it/s]Loading weights:  30%|██▉       | 212/707 [00:02<00:05, 83.79it/s]Loading weights:  32%|███▏      | 223/707 [00:02<00:05, 81.88it/s]Loading weights:  33%|███▎      | 234/707 [00:03<00:05, 81.00it/s]Loading weights:  35%|███▍      | 245/707 [00:03<00:05, 80.65it/s]Loading weights:  36%|███▌      | 256/707 [00:03<00:05, 83.50it/s]Loading weights:  38%|███▊      | 267/707 [00:03<00:05, 86.90it/s]Loading weights:  39%|███▉      | 276/707 [00:03<00:04, 87.68it/s]Loading weights:  40%|████      | 285/707 [00:03<00:05, 77.05it/s]Loading weights:  41%|████▏     | 293/707 [00:03<00:05, 70.89it/s]Loading weights:  43%|████▎     | 301/707 [00:03<00:05, 72.13it/s]Loading weights:  44%|████▍     | 312/707 [00:04<00:05, 75.44it/s]Loading weights:  46%|████▌     | 323/707 [00:04<00:04, 78.49it/s]Loading weights:  47%|████▋     | 333/707 [00:04<00:04, 81.15it/s]Loading weights:  49%|████▊     | 343/707 [00:04<00:04, 85.71it/s]Loading weights:  50%|████▉     | 352/707 [00:04<00:04, 80.30it/s]Loading weights:  51%|█████     | 361/707 [00:04<00:04, 77.86it/s]Loading weights:  52%|█████▏    | 369/707 [00:04<00:04, 73.12it/s]Loading weights:  53%|█████▎    | 378/707 [00:04<00:04, 77.42it/s]Loading weights:  55%|█████▌    | 389/707 [00:04<00:04, 76.29it/s]Loading weights:  57%|█████▋    | 400/707 [00:05<00:03, 79.22it/s]Loading weights:  58%|█████▊    | 411/707 [00:05<00:03, 79.96it/s]Loading weights:  60%|█████▉    | 422/707 [00:05<00:03, 81.97it/s]Loading weights:  61%|██████    | 433/707 [00:05<00:03, 82.58it/s]Loading weights:  63%|██████▎   | 444/707 [00:05<00:03, 82.68it/s]Loading weights:  64%|██████▍   | 455/707 [00:05<00:03, 82.72it/s]Loading weights:  66%|██████▌   | 466/707 [00:05<00:02, 84.94it/s]Loading weights:  67%|██████▋   | 477/707 [00:06<00:02, 87.06it/s]Loading weights:  69%|██████▉   | 488/707 [00:06<00:02, 89.88it/s]Loading weights:  71%|███████   | 499/707 [00:06<00:02, 87.77it/s]Loading weights:  72%|███████▏  | 510/707 [00:06<00:02, 80.93it/s]Loading weights:  74%|███████▍  | 522/707 [00:06<00:02, 86.55it/s]Loading weights:  75%|███████▌  | 533/707 [00:06<00:01, 88.17it/s]Loading weights:  77%|███████▋  | 544/707 [00:06<00:01, 88.61it/s]Loading weights:  79%|███████▊  | 555/707 [00:06<00:01, 86.82it/s]Loading weights:  80%|████████  | 566/707 [00:07<00:01, 86.47it/s]Loading weights:  82%|████████▏ | 577/707 [00:07<00:01, 86.56it/s]Loading weights:  83%|████████▎ | 588/707 [00:07<00:01, 88.10it/s]Loading weights:  85%|████████▍ | 599/707 [00:07<00:01, 89.07it/s]Loading weights:  86%|████████▋ | 610/707 [00:07<00:01, 89.89it/s]Loading weights:  88%|████████▊ | 621/707 [00:07<00:00, 89.56it/s]Loading weights:  89%|████████▉ | 632/707 [00:07<00:00, 88.49it/s]Loading weights:  91%|█████████ | 643/707 [00:07<00:00, 89.76it/s]Loading weights:  93%|█████████▎| 654/707 [00:08<00:00, 90.11it/s]Loading weights:  94%|█████████▍| 665/707 [00:08<00:00, 89.63it/s]Loading weights:  96%|█████████▌| 676/707 [00:08<00:00, 90.33it/s]Loading weights:  97%|█████████▋| 687/707 [00:08<00:00, 91.36it/s]Loading weights:  99%|█████████▊| 698/707 [00:08<00:00, 91.68it/s]Loading weights: 100%|██████████| 707/707 [00:08<00:00, 82.96it/s]
+[03:47:04] loaded layers=64 hidden=5120 gpu=NVIDIA A100-SXM4-80GB
+[03:47:04] smoke: padding and hook
+[03:47:04] smoke pad-vs-solo max abs logit 0.1250 identical-row 0
+[03:47:04] smoke hook gap 29.2344 fired {'prefill': 1, 'decode': 0}
+[03:47:04] smoke prompt roundtrip ok
+[03:47:04] tool name tokens get_weather:[456, 70464] search:[1874] get_stock_price:[456, 31641, 9217] get_news:[456, 33585] calculate:[36697] convert_currency:[14500, 35810] send_email:[6820, 9351] create_note:[3261, 28306] schedule:[29730] set_alarm:[751, 67386] book_flight:[2239, 91470] get_directions:[456, 26515, 82] play_music:[1387, 62963] order_food:[1382, 59680] translate:[14372]
+[03:47:04] collecting train residuals n=120 layers=[0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 63]
+[03:47:50] means L0 loo=0.983 offdiag=0.999
+[03:48:19] means L4 loo=1.000 offdiag=0.994
+[03:48:46] means L8 loo=1.000 offdiag=0.985
+[03:49:15] means L12 loo=1.000 offdiag=0.967
+[03:49:43] means L16 loo=1.000 offdiag=0.959
+[03:50:11] means L20 loo=1.000 offdiag=0.837
+[03:50:39] means L24 loo=1.000 offdiag=0.820
+[03:51:08] means L28 loo=1.000 offdiag=0.796
+[03:51:36] means L32 loo=1.000 offdiag=0.779
+[03:52:04] means L36 loo=1.000 offdiag=0.764
+[03:52:33] means L40 loo=1.000 offdiag=0.752
+[03:53:02] means L44 loo=1.000 offdiag=0.739
+[03:53:30] means L48 loo=1.000 offdiag=0.733
+[03:53:58] means L52 loo=1.000 offdiag=0.718
+[03:54:29] means L56 loo=1.000 offdiag=0.713
+[03:54:59] means L60 loo=1.000 offdiag=0.763
+[03:55:28] means L63 loo=1.000 offdiag=0.859
+[03:55:28] val sweep n=30 layers=17 max_new=8
+[03:55:29] val L0 8/30 8.70 prompts/s
+[03:55:31] val L0 30/30 9.54 prompts/s
+[03:55:31] val L0 switch 0/30
+[03:55:32] val L4 8/30 10.63 prompts/s
+[03:55:34] val L4 30/30 10.12 prompts/s
+[03:55:34] val L4 switch 0/30
+[03:55:35] val L8 8/30 10.70 prompts/s
+[03:55:37] val L8 30/30 10.13 prompts/s
+[03:55:37] val L8 switch 0/30
+[03:55:38] val L12 8/30 10.74 prompts/s
+[03:55:40] val L12 30/30 10.18 prompts/s
+[03:55:40] val L12 switch 0/30
+[03:55:41] val L16 8/30 10.70 prompts/s
+[03:55:43] val L16 30/30 10.03 prompts/s
+[03:55:43] val L16 switch 0/30
+[03:55:44] val L20 8/30 10.59 prompts/s
+[03:55:46] val L20 30/30 10.11 prompts/s
+[03:55:46] val L20 switch 6/30
+[03:55:47] val L24 8/30 10.64 prompts/s
+[03:55:49] val L24 30/30 10.07 prompts/s
+[03:55:49] val L24 switch 19/30
+[03:55:50] val L28 8/30 10.69 prompts/s
+[03:55:52] val L28 30/30 10.13 prompts/s
+[03:55:52] val L28 switch 25/30
+[03:55:53] val L32 8/30 10.67 prompts/s
+[03:55:55] val L32 30/30 10.11 prompts/s
+[03:55:55] val L32 switch 24/30
+[03:55:56] val L36 8/30 10.59 prompts/s
+[03:55:58] val L36 30/30 10.11 prompts/s
+[03:55:58] val L36 switch 24/30
+[03:55:59] val L40 8/30 10.66 prompts/s
+[03:56:01] val L40 30/30 10.15 prompts/s
+[03:56:01] val L40 switch 24/30
+[03:56:02] val L44 8/30 10.71 prompts/s
+[03:56:04] val L44 30/30 10.14 prompts/s
+[03:56:04] val L44 switch 24/30
+[03:56:05] val L48 8/30 10.67 prompts/s
+[03:56:07] val L48 30/30 10.12 prompts/s
+[03:56:07] val L48 switch 24/30
+[03:56:08] val L52 8/30 10.65 prompts/s
+[03:56:10] val L52 30/30 10.13 prompts/s
+[03:56:10] val L52 switch 24/30
+[03:56:10] val L56 8/30 10.64 prompts/s
+[03:56:13] val L56 30/30 10.09 prompts/s
+[03:56:13] val L56 switch 24/30
+[03:56:13] val L60 8/30 10.67 prompts/s
+[03:56:16] val L60 30/30 10.13 prompts/s
+[03:56:16] val L60 switch 24/30
+[03:56:16] val L63 8/30 10.66 prompts/s
+[03:56:19] val L63 30/30 10.09 prompts/s
+[03:56:19] val L63 switch 24/30
+[03:56:19] chosen layer 28 (later layer wins ties)
+[03:56:19] test baseline
+[03:56:19] baseline 8/400 10.70 prompts/s
+[03:56:22] baseline 40/400 10.69 prompts/s
+[03:56:25] baseline 72/400 10.68 prompts/s
+[03:56:28] baseline 104/400 10.68 prompts/s
+[03:56:31] baseline 136/400 10.67 prompts/s
+[03:56:34] baseline 168/400 10.67 prompts/s
+[03:56:37] baseline 200/400 10.68 prompts/s
+[03:56:40] baseline 232/400 10.68 prompts/s
+[03:56:43] baseline 264/400 10.68 prompts/s
+[03:56:46] baseline 296/400 10.69 prompts/s
+[03:56:49] baseline 328/400 10.69 prompts/s
+[03:56:52] baseline 360/400 10.69 prompts/s
+[03:56:55] baseline 392/400 10.68 prompts/s
+[03:56:56] baseline 400/400 10.68 prompts/s
+[03:56:56] test steer
+[03:56:57] steer 8/400 10.62 prompts/s
+[03:57:00] steer 40/400 10.65 prompts/s
+[03:57:03] steer 72/400 10.64 prompts/s
+[03:57:06] steer 104/400 10.61 prompts/s
+[03:57:09] steer 136/400 10.62 prompts/s
+[03:57:12] steer 168/400 10.63 prompts/s
+[03:57:15] steer 200/400 10.63 prompts/s
+[03:57:18] steer 232/400 10.63 prompts/s
+[03:57:21] steer 264/400 10.64 prompts/s
+[03:57:24] steer 296/400 10.64 prompts/s
+[03:57:27] steer 328/400 10.64 prompts/s
+[03:57:30] steer 360/400 10.64 prompts/s
+[03:57:33] steer 392/400 10.64 prompts/s
+[03:57:34] steer 400/400 10.64 prompts/s
+[03:57:34] test random
+[03:57:34] random 8/400 10.64 prompts/s
+[03:57:37] random 40/400 10.62 prompts/s
+[03:57:40] random 72/400 10.63 prompts/s
+[03:57:43] random 104/400 10.63 prompts/s
+[03:57:47] random 136/400 10.63 prompts/s
+[03:57:50] random 168/400 10.64 prompts/s
+[03:57:53] random 200/400 10.64 prompts/s
+[03:57:56] random 232/400 10.65 prompts/s
+[03:57:59] random 264/400 10.63 prompts/s
+[03:58:02] random 296/400 10.63 prompts/s
+[03:58:05] random 328/400 10.63 prompts/s
+[03:58:08] random 360/400 10.63 prompts/s
+[03:58:11] random 392/400 10.63 prompts/s
+[03:58:11] random 400/400 10.63 prompts/s
+[03:58:11] readout forwards [28, 63]
+[04:00:22] smalltalk ident='get_weather' text='get_weather", "args": {"location'
+[04:00:22] wrote /workspace/data928/e_toolcall/results/tool_base.json layer=28 steer=296/400 base_src=388/400 rand=1/400 readout=400/400
+[04:00:23] LINE_FAIL STAGE_FAIL base missing result
+STAGE_FAIL base missing result
+[04:01:07] ===== base allenai/Olmo-3-1125-32B =====
+[04:01:08] skip base, result exists
+[04:01:08] ===== sft allenai/Olmo-3-32B-Think-SFT =====
+[04:01:08] removing /dev/shm/olmo-run
+[04:01:13] downloading allenai/Olmo-3-32B-Think-SFT
+Fetching 25 files:   0%|          | 0/25 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 25 files:  24%|██▍       | 6/25 [00:00<00:00, 53.03it/s]Fetching 25 files:  24%|██▍       | 6/25 [00:20<00:00, 53.03it/s]Fetching 25 files:  28%|██▊       | 7/25 [02:05<07:13, 24.07s/it]Fetching 25 files:  36%|███▌      | 9/25 [02:05<04:10, 15.64s/it]Fetching 25 files:  48%|████▊     | 12/25 [02:07<01:58,  9.13s/it]Fetching 25 files:  56%|█████▌    | 14/25 [02:12<01:19,  7.19s/it]Fetching 25 files:  64%|██████▍   | 16/25 [02:12<00:45,  5.10s/it]Fetching 25 files:  68%|██████▊   | 17/25 [02:12<00:34,  4.25s/it]Fetching 25 files:  76%|███████▌  | 19/25 [02:30<00:34,  5.77s/it]Fetching 25 files:  80%|████████  | 20/25 [02:32<00:25,  5.06s/it]Fetching 25 files:  84%|████████▍ | 21/25 [03:29<01:04, 16.22s/it]Fetching 25 files:  88%|████████▊ | 22/25 [03:31<00:38, 12.88s/it]Fetching 25 files:  92%|█████████▏| 23/25 [03:32<00:19,  9.85s/it]Fetching 25 files:  96%|█████████▌| 24/25 [03:33<00:07,  7.56s/it]Fetching 25 files: 100%|██████████| 25/25 [03:35<00:00,  5.93s/it]Fetching 25 files: 100%|██████████| 25/25 [03:35<00:00,  8.61s/it]
+[04:04:49] LINE_FAIL STAGE_FAIL readme name '' != 'Olmo-3-32B-Think-SFT'
+STAGE_FAIL readme name '' != 'Olmo-3-32B-Think-SFT'
+[04:06:28] ===== base allenai/Olmo-3-1125-32B =====
+[04:06:28] skip base, result exists
+[04:06:28] ===== sft allenai/Olmo-3-32B-Think-SFT =====
+[04:06:28] weights already Olmo-3-32B-Think-SFT
+[04:06:28] running /usr/local/bin/python -u /workspace/scripts928/run_tool_steer.py --model /dev/shm/olmo-run --tag sft --model-name Olmo-3-32B-Think-SFT --batch-size 8 --max-new 8 --use-chat
+[04:06:32] queries /workspace/data928/e_toolcall/queries.json hash 2ad921fb420dbaf0 test 400 val 30
+[04:06:32] loading /dev/shm/olmo-run
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   0%|          | 2/707 [00:00<00:54, 13.05it/s]Loading weights:   1%|          | 5/707 [00:00<00:38, 18.36it/s]Loading weights:   2%|▏         | 15/707 [00:00<00:14, 48.69it/s]Loading weights:   4%|▎         | 25/707 [00:00<00:10, 65.93it/s]Loading weights:   5%|▌         | 36/707 [00:00<00:08, 74.93it/s]Loading weights:   6%|▌         | 44/707 [00:00<00:09, 72.70it/s]Loading weights:   7%|▋         | 52/707 [00:00<00:09, 70.37it/s]Loading weights:   8%|▊         | 60/707 [00:00<00:09, 70.38it/s]Loading weights:  10%|█         | 71/707 [00:01<00:08, 79.36it/s]Loading weights:  12%|█▏        | 82/707 [00:01<00:07, 85.16it/s]Loading weights:  13%|█▎        | 93/707 [00:01<00:06, 88.79it/s]Loading weights:  15%|█▍        | 104/707 [00:01<00:06, 90.73it/s]Loading weights:  16%|█▌        | 114/707 [00:01<00:07, 82.99it/s]Loading weights:  18%|█▊        | 126/707 [00:01<00:07, 82.69it/s]Loading weights:  19%|█▉        | 136/707 [00:01<00:06, 86.28it/s]Loading weights:  21%|██        | 147/707 [00:01<00:06, 86.92it/s]Loading weights:  22%|██▏       | 157/707 [00:02<00:06, 89.64it/s]Loading weights:  24%|██▍       | 168/707 [00:02<00:05, 90.89it/s]Loading weights:  25%|██▌       | 179/707 [00:02<00:06, 87.78it/s]Loading weights:  27%|██▋       | 188/707 [00:02<00:05, 87.61it/s]Loading weights:  28%|██▊       | 197/707 [00:02<00:06, 82.27it/s]Loading weights:  29%|██▉       | 206/707 [00:02<00:06, 78.67it/s]Loading weights:  30%|███       | 214/707 [00:02<00:06, 73.01it/s]Loading weights:  32%|███▏      | 225/707 [00:02<00:06, 74.91it/s]Loading weights:  33%|███▎      | 236/707 [00:03<00:05, 78.72it/s]Loading weights:  35%|███▍      | 247/707 [00:03<00:05, 81.51it/s]Loading weights:  36%|███▋      | 258/707 [00:03<00:05, 81.10it/s]Loading weights:  38%|███▊      | 269/707 [00:03<00:05, 83.02it/s]Loading weights:  39%|███▉      | 279/707 [00:03<00:04, 86.43it/s]Loading weights:  41%|████      | 289/707 [00:03<00:04, 87.75it/s]Loading weights:  42%|████▏     | 300/707 [00:03<00:04, 88.26it/s]Loading weights:  44%|████▎     | 309/707 [00:03<00:04, 88.42it/s]Loading weights:  45%|████▍     | 318/707 [00:03<00:04, 83.80it/s]Loading weights:  46%|████▋     | 327/707 [00:04<00:04, 81.34it/s]Loading weights:  48%|████▊     | 336/707 [00:04<00:04, 76.72it/s]Loading weights:  49%|████▉     | 346/707 [00:04<00:04, 77.73it/s]Loading weights:  50%|█████     | 357/707 [00:04<00:04, 81.48it/s]Loading weights:  52%|█████▏    | 368/707 [00:04<00:04, 83.28it/s]Loading weights:  53%|█████▎    | 378/707 [00:04<00:03, 86.11it/s]Loading weights:  55%|█████▍    | 388/707 [00:04<00:03, 87.71it/s]Loading weights:  56%|█████▋    | 399/707 [00:04<00:03, 85.02it/s]Loading weights:  58%|█████▊    | 410/707 [00:05<00:03, 88.35it/s]Loading weights:  60%|█████▉    | 421/707 [00:05<00:03, 89.84it/s]Loading weights:  61%|██████    | 432/707 [00:05<00:03, 86.61it/s]Loading weights:  62%|██████▏   | 441/707 [00:05<00:03, 86.80it/s]Loading weights:  64%|██████▎   | 450/707 [00:05<00:03, 82.19it/s]Loading weights:  65%|██████▍   | 459/707 [00:05<00:03, 80.84it/s]Loading weights:  66%|██████▌   | 468/707 [00:05<00:03, 78.87it/s]Loading weights:  68%|██████▊   | 478/707 [00:05<00:02, 79.04it/s]Loading weights:  69%|██████▉   | 489/707 [00:06<00:02, 84.41it/s]Loading weights:  71%|███████   | 500/707 [00:06<00:02, 88.92it/s]Loading weights:  72%|███████▏  | 511/707 [00:06<00:02, 90.89it/s]Loading weights:  74%|███████▍  | 522/707 [00:06<00:02, 90.89it/s]Loading weights:  75%|███████▌  | 533/707 [00:06<00:01, 92.78it/s]Loading weights:  77%|███████▋  | 544/707 [00:06<00:01, 94.58it/s]Loading weights:  79%|███████▊  | 555/707 [00:06<00:01, 96.39it/s]Loading weights:  80%|████████  | 566/707 [00:06<00:01, 94.95it/s]Loading weights:  82%|████████▏ | 577/707 [00:06<00:01, 92.64it/s]Loading weights:  83%|████████▎ | 588/707 [00:07<00:01, 91.33it/s]Loading weights:  85%|████████▍ | 598/707 [00:07<00:01, 89.28it/s]Loading weights:  86%|████████▋ | 610/707 [00:07<00:01, 92.83it/s]Loading weights:  88%|████████▊ | 621/707 [00:07<00:00, 92.19it/s]Loading weights:  89%|████████▉ | 632/707 [00:07<00:00, 91.27it/s]Loading weights:  91%|█████████ | 643/707 [00:07<00:00, 91.48it/s]Loading weights:  93%|█████████▎| 654/707 [00:07<00:00, 91.80it/s]Loading weights:  94%|█████████▍| 665/707 [00:07<00:00, 91.69it/s]Loading weights:  96%|█████████▌| 676/707 [00:08<00:00, 91.11it/s]Loading weights:  97%|█████████▋| 687/707 [00:08<00:00, 88.44it/s]Loading weights:  99%|█████████▊| 698/707 [00:08<00:00, 88.98it/s]Loading weights: 100%|██████████| 707/707 [00:08<00:00, 84.95it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[04:06:45] loaded layers=64 hidden=5120 gpu=NVIDIA A100-SXM4-80GB
+[04:06:45] smoke: padding and hook
+[04:06:45] smoke pad-vs-solo max abs logit 0.1953 identical-row 0
+[04:06:46] smoke hook gap 17.6094 fired {'prefill': 1, 'decode': 0}
+[04:06:46] smoke prompt roundtrip ok
+[04:06:46] tool name tokens get_weather:[456, 70464] search:[1874] get_stock_price:[456, 31641, 9217] get_news:[456, 33585] calculate:[36697] convert_currency:[14500, 35810] send_email:[6820, 9351] create_note:[3261, 28306] schedule:[29730] set_alarm:[751, 67386] book_flight:[2239, 91470] get_directions:[456, 26515, 82] play_music:[1387, 62963] order_food:[1382, 59680] translate:[14372]
+[04:06:46] collecting train residuals n=120 layers=[0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 63]
+[04:07:36] means L0 loo=0.992 offdiag=0.999
+[04:08:04] means L4 loo=1.000 offdiag=0.997
+[04:08:33] means L8 loo=1.000 offdiag=0.992
+[04:09:02] means L12 loo=1.000 offdiag=0.979
+[04:09:31] means L16 loo=1.000 offdiag=0.969
+[04:10:00] means L20 loo=1.000 offdiag=0.862
+[04:10:30] means L24 loo=1.000 offdiag=0.821
+[04:10:59] means L28 loo=1.000 offdiag=0.788
+[04:11:28] means L32 loo=1.000 offdiag=0.775
+[04:11:58] means L36 loo=1.000 offdiag=0.759
+[04:12:27] means L40 loo=1.000 offdiag=0.744
+[04:12:54] means L44 loo=1.000 offdiag=0.733
+[04:13:23] means L48 loo=1.000 offdiag=0.716
+[04:13:50] means L52 loo=1.000 offdiag=0.696
+[04:14:18] means L56 loo=1.000 offdiag=0.682
+[04:14:43] means L60 loo=1.000 offdiag=0.705
+[04:15:08] means L63 loo=1.000 offdiag=0.721
+[04:15:08] val sweep n=30 layers=17 max_new=8
+[04:15:09] val L0 8/30 7.53 prompts/s
+[04:15:12] val L0 30/30 8.75 prompts/s
+[04:15:12] val L0 switch 0/30
+[04:15:13] val L4 8/30 9.77 prompts/s
+[04:15:15] val L4 30/30 9.67 prompts/s
+[04:15:15] val L4 switch 0/30
+[04:15:16] val L8 8/30 10.10 prompts/s
+[04:15:18] val L8 30/30 9.74 prompts/s
+[04:15:18] val L8 switch 0/30
+[04:15:19] val L12 8/30 10.09 prompts/s
+[04:15:21] val L12 30/30 9.75 prompts/s
+[04:15:21] val L12 switch 0/30
+[04:15:22] val L16 8/30 10.14 prompts/s
+[04:15:24] val L16 30/30 9.74 prompts/s
+[04:15:24] val L16 switch 0/30
+[04:15:25] val L20 8/30 10.09 prompts/s
+[04:15:27] val L20 30/30 9.72 prompts/s
+[04:15:27] val L20 switch 1/30
+[04:15:28] val L24 8/30 10.15 prompts/s
+[04:15:30] val L24 30/30 9.59 prompts/s
+[04:15:30] val L24 switch 17/30
+[04:15:31] val L28 8/30 10.15 prompts/s
+[04:15:33] val L28 30/30 9.76 prompts/s
+[04:15:33] val L28 switch 21/30
+[04:15:34] val L32 8/30 10.15 prompts/s
+[04:15:37] val L32 30/30 9.71 prompts/s
+[04:15:37] val L32 switch 24/30
+[04:15:37] val L36 8/30 10.14 prompts/s
+[04:15:40] val L36 30/30 9.73 prompts/s
+[04:15:40] val L36 switch 24/30
+[04:15:40] val L40 8/30 10.07 prompts/s
+[04:15:43] val L40 30/30 9.70 prompts/s
+[04:15:43] val L40 switch 23/30
+[04:15:44] val L44 8/30 10.11 prompts/s
+[04:15:46] val L44 30/30 9.73 prompts/s
+[04:15:46] val L44 switch 24/30
+[04:15:47] val L48 8/30 10.13 prompts/s
+[04:15:49] val L48 30/30 9.72 prompts/s
+[04:15:49] val L48 switch 25/30
+[04:15:50] val L52 8/30 10.10 prompts/s
+[04:15:52] val L52 30/30 9.71 prompts/s
+[04:15:52] val L52 switch 24/30
+[04:15:53] val L56 8/30 10.13 prompts/s
+[04:15:55] val L56 30/30 9.72 prompts/s
+[04:15:55] val L56 switch 24/30
+[04:15:56] val L60 8/30 9.97 prompts/s
+[04:15:58] val L60 30/30 9.67 prompts/s
+[04:15:58] val L60 switch 24/30
+[04:15:59] val L63 8/30 10.15 prompts/s
+[04:16:01] val L63 30/30 9.76 prompts/s
+[04:16:01] val L63 switch 24/30
+[04:16:01] chosen layer 48 (later layer wins ties)
+[04:16:01] test baseline
+[04:16:02] baseline 8/400 10.14 prompts/s
+[04:16:05] baseline 40/400 10.12 prompts/s
+[04:16:08] baseline 72/400 10.13 prompts/s
+[04:16:12] baseline 104/400 10.14 prompts/s
+[04:16:15] baseline 136/400 10.14 prompts/s
+[04:16:18] baseline 168/400 10.14 prompts/s
+[04:16:21] baseline 200/400 10.14 prompts/s
+[04:16:24] baseline 232/400 10.15 prompts/s
+[04:16:27] baseline 264/400 10.14 prompts/s
+[04:16:30] baseline 296/400 10.14 prompts/s
+[04:16:34] baseline 328/400 10.14 prompts/s
+[04:16:37] baseline 360/400 10.14 prompts/s
+[04:16:40] baseline 392/400 10.14 prompts/s
+[04:16:41] baseline 400/400 10.14 prompts/s
+[04:16:41] test steer
+[04:16:42] steer 8/400 10.05 prompts/s
+[04:16:45] steer 40/400 10.10 prompts/s
+[04:16:48] steer 72/400 10.10 prompts/s
+[04:16:51] steer 104/400 10.11 prompts/s
+[04:16:54] steer 136/400 10.06 prompts/s
+[04:16:57] steer 168/400 10.07 prompts/s
+[04:17:01] steer 200/400 10.08 prompts/s
+[04:17:04] steer 232/400 10.07 prompts/s
+[04:17:07] steer 264/400 10.07 prompts/s
+[04:17:10] steer 296/400 10.08 prompts/s
+[04:17:13] steer 328/400 10.08 prompts/s
+[04:17:16] steer 360/400 10.09 prompts/s
+[04:17:20] steer 392/400 10.09 prompts/s
+[04:17:20] steer 400/400 10.09 prompts/s
+[04:17:20] test random
+[04:17:21] random 8/400 10.11 prompts/s
+[04:17:24] random 40/400 10.10 prompts/s
+[04:17:28] random 72/400 10.10 prompts/s
+[04:17:31] random 104/400 10.11 prompts/s
+[04:17:34] random 136/400 10.07 prompts/s
+[04:17:37] random 168/400 10.07 prompts/s
+[04:17:40] random 200/400 10.07 prompts/s
+[04:17:43] random 232/400 10.07 prompts/s
+[04:17:47] random 264/400 10.08 prompts/s
+[04:17:50] random 296/400 10.08 prompts/s
+[04:17:53] random 328/400 10.08 prompts/s
+[04:17:56] random 360/400 10.08 prompts/s
+[04:17:59] random 392/400 10.08 prompts/s
+[04:18:00] random 400/400 10.08 prompts/s
+[04:18:00] readout forwards [48, 63]
+[04:20:00] smalltalk ident='get_weather' text='get_weather", "location": "New'
+[04:20:00] wrote /workspace/data928/e_toolcall/results/tool_sft.json layer=48 steer=313/400 base_src=399/400 rand=0/400 readout=400/400
+[04:20:02] stage ok sft
+[04:20:02] ===== dpo allenai/Olmo-3-32B-Think-DPO =====
+[04:20:02] removing /dev/shm/olmo-run
+[04:20:08] downloading allenai/Olmo-3-32B-Think-DPO
+Fetching 27 files:   0%|          | 0/27 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 27 files:  15%|█▍        | 4/27 [00:00<00:00, 35.69it/s]Fetching 27 files:  22%|██▏       | 6/27 [00:20<00:00, 35.69it/s]Fetching 27 files:  26%|██▌       | 7/27 [02:07<07:17, 21.89s/it]Fetching 27 files:  30%|██▉       | 8/27 [02:07<05:35, 17.66s/it]Fetching 27 files:  37%|███▋      | 10/27 [02:07<03:12, 11.34s/it]Fetching 27 files:  44%|████▍     | 12/27 [02:14<02:10,  8.69s/it]Fetching 27 files:  48%|████▊     | 13/27 [02:17<01:44,  7.47s/it]Fetching 27 files:  56%|█████▌    | 15/27 [02:17<00:57,  4.82s/it]Fetching 27 files:  63%|██████▎   | 17/27 [02:17<00:32,  3.21s/it]Fetching 27 files:  70%|███████   | 19/27 [02:17<00:17,  2.23s/it]Fetching 27 files:  74%|███████▍  | 20/27 [02:18<00:12,  1.84s/it]Fetching 27 files:  78%|███████▊  | 21/27 [02:20<00:12,  2.01s/it]Fetching 27 files:  81%|████████▏ | 22/27 [02:35<00:25,  5.01s/it]Fetching 27 files:  85%|████████▌ | 23/27 [03:29<01:08, 17.12s/it]Fetching 27 files:  89%|████████▉ | 24/27 [03:32<00:40, 13.58s/it]Fetching 27 files:  96%|█████████▋| 26/27 [03:33<00:07,  7.81s/it]Fetching 27 files: 100%|██████████| 27/27 [03:35<00:00,  6.64s/it]Fetching 27 files: 100%|██████████| 27/27 [03:35<00:00,  8.00s/it]
+[04:23:44] download ok Olmo-3-32B-Think-DPO
+[04:23:44] running /usr/local/bin/python -u /workspace/scripts928/run_tool_steer.py --model /dev/shm/olmo-run --tag dpo --model-name Olmo-3-32B-Think-DPO --batch-size 8 --max-new 8 --use-chat
+[04:23:47] queries /workspace/data928/e_toolcall/queries.json hash 2ad921fb420dbaf0 test 400 val 30
+[04:23:47] loading /dev/shm/olmo-run
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   2%|▏         | 14/707 [00:00<00:06, 107.96it/s]Loading weights:   4%|▎         | 25/707 [00:00<00:06, 106.17it/s]Loading weights:   5%|▌         | 37/707 [00:00<00:06, 100.73it/s]Loading weights:   7%|▋         | 48/707 [00:00<00:06, 100.64it/s]Loading weights:   8%|▊         | 59/707 [00:00<00:06, 100.48it/s]Loading weights:  10%|▉         | 70/707 [00:00<00:06, 102.06it/s]Loading weights:  11%|█▏        | 81/707 [00:00<00:06, 103.04it/s]Loading weights:  13%|█▎        | 93/707 [00:00<00:06, 100.46it/s]Loading weights:  15%|█▌        | 109/707 [00:01<00:05, 116.42it/s]Loading weights:  17%|█▋        | 121/707 [00:01<00:05, 112.53it/s]Loading weights:  19%|█▉        | 133/707 [00:01<00:05, 111.21it/s]Loading weights:  21%|██        | 145/707 [00:01<00:05, 112.01it/s]Loading weights:  22%|██▏       | 157/707 [00:01<00:05, 104.27it/s]Loading weights:  24%|██▍       | 168/707 [00:01<00:05, 102.33it/s]Loading weights:  25%|██▌       | 179/707 [00:01<00:05, 102.94it/s]Loading weights:  27%|██▋       | 190/707 [00:01<00:04, 103.70it/s]Loading weights:  28%|██▊       | 201/707 [00:01<00:04, 105.42it/s]Loading weights:  30%|██▉       | 212/707 [00:02<00:04, 105.73it/s]Loading weights:  32%|███▏      | 223/707 [00:02<00:04, 103.41it/s]Loading weights:  33%|███▎      | 234/707 [00:02<00:04, 103.78it/s]Loading weights:  35%|███▍      | 245/707 [00:02<00:04, 104.19it/s]Loading weights:  36%|███▋      | 257/707 [00:02<00:04, 100.64it/s]Loading weights:  38%|███▊      | 268/707 [00:02<00:04, 99.62it/s] Loading weights:  39%|███▉      | 279/707 [00:02<00:04, 100.71it/s]Loading weights:  41%|████      | 290/707 [00:02<00:04, 101.96it/s]Loading weights:  43%|████▎     | 301/707 [00:02<00:03, 103.42it/s]Loading weights:  44%|████▍     | 313/707 [00:03<00:03, 100.77it/s]Loading weights:  46%|████▌     | 324/707 [00:03<00:03, 99.21it/s] Loading weights:  47%|████▋     | 335/707 [00:03<00:03, 101.09it/s]Loading weights:  49%|████▉     | 346/707 [00:03<00:03, 102.28it/s]Loading weights:  50%|█████     | 357/707 [00:03<00:03, 103.91it/s]Loading weights:  53%|█████▎    | 372/707 [00:03<00:02, 115.69it/s]Loading weights:  54%|█████▍    | 384/707 [00:03<00:02, 110.82it/s]Loading weights:  56%|█████▌    | 396/707 [00:03<00:02, 111.76it/s]Loading weights:  58%|█████▊    | 408/707 [00:03<00:02, 110.89it/s]Loading weights:  59%|█████▉    | 420/707 [00:03<00:02, 112.57it/s]Loading weights:  61%|██████    | 432/707 [00:04<00:02, 106.79it/s]Loading weights:  63%|██████▎   | 444/707 [00:04<00:02, 102.06it/s]Loading weights:  64%|██████▍   | 456/707 [00:04<00:02, 99.94it/s] Loading weights:  67%|██████▋   | 474/707 [00:04<00:01, 119.48it/s]Loading weights:  69%|██████▉   | 487/707 [00:04<00:01, 115.48it/s]Loading weights:  71%|███████   | 499/707 [00:04<00:01, 107.78it/s]Loading weights:  72%|███████▏  | 511/707 [00:04<00:01, 105.54it/s]Loading weights:  75%|███████▍  | 529/707 [00:04<00:01, 123.51it/s]Loading weights:  77%|███████▋  | 542/707 [00:05<00:01, 118.47it/s]Loading weights:  79%|███████▊  | 555/707 [00:05<00:01, 107.57it/s]Loading weights:  81%|████████  | 571/707 [00:05<00:01, 119.68it/s]Loading weights:  83%|████████▎ | 586/707 [00:05<00:00, 121.30it/s]Loading weights:  85%|████████▍ | 599/707 [00:05<00:00, 109.49it/s]Loading weights:  87%|████████▋ | 614/707 [00:05<00:00, 118.36it/s]Loading weights:  89%|████████▉ | 630/707 [00:05<00:00, 122.32it/s]Loading weights:  91%|█████████ | 643/707 [00:05<00:00, 110.80it/s]Loading weights:  93%|█████████▎| 659/707 [00:06<00:00, 122.37it/s]Loading weights:  95%|█████████▌| 674/707 [00:06<00:00, 121.18it/s]Loading weights:  97%|█████████▋| 687/707 [00:06<00:00, 109.85it/s]Loading weights: 100%|█████████▉| 704/707 [00:06<00:00, 123.31it/s]Loading weights: 100%|██████████| 707/707 [00:06<00:00, 109.79it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[04:23:58] loaded layers=64 hidden=5120 gpu=NVIDIA A100-SXM4-80GB
+[04:23:58] smoke: padding and hook
+[04:23:59] smoke pad-vs-solo max abs logit 0.2930 identical-row 0
+[04:23:59] smoke hook gap 18.2500 fired {'prefill': 1, 'decode': 0}
+[04:23:59] smoke prompt roundtrip ok
+[04:23:59] tool name tokens get_weather:[456, 70464] search:[1874] get_stock_price:[456, 31641, 9217] get_news:[456, 33585] calculate:[36697] convert_currency:[14500, 35810] send_email:[6820, 9351] create_note:[3261, 28306] schedule:[29730] set_alarm:[751, 67386] book_flight:[2239, 91470] get_directions:[456, 26515, 82] play_music:[1387, 62963] order_food:[1382, 59680] translate:[14372]
+[04:23:59] collecting train residuals n=120 layers=[0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 63]
+[04:24:46] means L0 loo=0.992 offdiag=0.999
+[04:25:10] means L4 loo=1.000 offdiag=0.997
+[04:25:38] means L8 loo=1.000 offdiag=0.992
+[04:26:03] means L12 loo=1.000 offdiag=0.979
+[04:26:31] means L16 loo=1.000 offdiag=0.969
+[04:26:57] means L20 loo=1.000 offdiag=0.857
+[04:27:24] means L24 loo=1.000 offdiag=0.814
+[04:27:50] means L28 loo=1.000 offdiag=0.775
+[04:28:19] means L32 loo=1.000 offdiag=0.764
+[04:28:46] means L36 loo=1.000 offdiag=0.750
+[04:29:15] means L40 loo=1.000 offdiag=0.736
+[04:29:40] means L44 loo=1.000 offdiag=0.725
+[04:30:09] means L48 loo=1.000 offdiag=0.708
+[04:30:34] means L52 loo=1.000 offdiag=0.689
+[04:31:01] means L56 loo=1.000 offdiag=0.677
+[04:31:29] means L60 loo=1.000 offdiag=0.694
+[04:31:55] means L63 loo=1.000 offdiag=0.704
+[04:31:55] val sweep n=30 layers=17 max_new=8
+[04:31:56] val L0 8/30 8.43 prompts/s
+[04:31:58] val L0 30/30 9.22 prompts/s
+[04:31:58] val L0 switch 0/30
+[04:31:59] val L4 8/30 10.01 prompts/s
+[04:32:01] val L4 30/30 9.69 prompts/s
+[04:32:01] val L4 switch 0/30
+[04:32:02] val L8 8/30 10.09 prompts/s
+[04:32:04] val L8 30/30 9.66 prompts/s
+[04:32:04] val L8 switch 0/30
+[04:32:05] val L12 8/30 10.06 prompts/s
+[04:32:07] val L12 30/30 9.70 prompts/s
+[04:32:07] val L12 switch 0/30
+[04:32:08] val L16 8/30 10.14 prompts/s
+[04:32:10] val L16 30/30 9.71 prompts/s
+[04:32:10] val L16 switch 0/30
+[04:32:11] val L20 8/30 9.42 prompts/s
+[04:32:13] val L20 30/30 9.58 prompts/s
+[04:32:13] val L20 switch 2/30
+[04:32:14] val L24 8/30 10.17 prompts/s
+[04:32:17] val L24 30/30 9.76 prompts/s
+[04:32:17] val L24 switch 18/30
+[04:32:17] val L28 8/30 10.07 prompts/s
+[04:32:20] val L28 30/30 9.73 prompts/s
+[04:32:20] val L28 switch 22/30
+[04:32:20] val L32 8/30 10.16 prompts/s
+[04:32:23] val L32 30/30 9.73 prompts/s
+[04:32:23] val L32 switch 24/30
+[04:32:24] val L36 8/30 10.05 prompts/s
+[04:32:26] val L36 30/30 9.70 prompts/s
+[04:32:26] val L36 switch 24/30
+[04:32:27] val L40 8/30 10.06 prompts/s
+[04:32:29] val L40 30/30 9.71 prompts/s
+[04:32:29] val L40 switch 22/30
+[04:32:30] val L44 8/30 10.14 prompts/s
+[04:32:32] val L44 30/30 9.71 prompts/s
+[04:32:32] val L44 switch 24/30
+[04:32:33] val L48 8/30 10.15 prompts/s
+[04:32:35] val L48 30/30 9.72 prompts/s
+[04:32:35] val L48 switch 24/30
+[04:32:36] val L52 8/30 10.05 prompts/s
+[04:32:38] val L52 30/30 9.70 prompts/s
+[04:32:38] val L52 switch 23/30
+[04:32:39] val L56 8/30 10.13 prompts/s
+[04:32:41] val L56 30/30 9.70 prompts/s
+[04:32:41] val L56 switch 23/30
+[04:32:42] val L60 8/30 10.13 prompts/s
+[04:32:44] val L60 30/30 9.73 prompts/s
+[04:32:44] val L60 switch 24/30
+[04:32:45] val L63 8/30 10.15 prompts/s
+[04:32:47] val L63 30/30 9.60 prompts/s
+[04:32:47] val L63 switch 24/30
+[04:32:47] chosen layer 63 (later layer wins ties)
+[04:32:48] test baseline
+[04:32:48] baseline 8/400 10.08 prompts/s
+[04:32:52] baseline 40/400 10.05 prompts/s
+[04:32:55] baseline 72/400 10.06 prompts/s
+[04:32:58] baseline 104/400 10.06 prompts/s
+[04:33:01] baseline 136/400 10.07 prompts/s
+[04:33:04] baseline 168/400 10.07 prompts/s
+[04:33:07] baseline 200/400 10.08 prompts/s
+[04:33:11] baseline 232/400 10.08 prompts/s
+[04:33:14] baseline 264/400 10.08 prompts/s
+[04:33:17] baseline 296/400 10.08 prompts/s
+[04:33:20] baseline 328/400 10.08 prompts/s
+[04:33:23] baseline 360/400 10.09 prompts/s
+[04:33:26] baseline 392/400 10.09 prompts/s
+[04:33:27] baseline 400/400 10.09 prompts/s
+[04:33:27] test steer
+[04:33:28] steer 8/400 10.09 prompts/s
+[04:33:31] steer 40/400 10.01 prompts/s
+[04:33:34] steer 72/400 10.05 prompts/s
+[04:33:38] steer 104/400 10.06 prompts/s
+[04:33:41] steer 136/400 10.06 prompts/s
+[04:33:44] steer 168/400 10.06 prompts/s
+[04:33:47] steer 200/400 10.07 prompts/s
+[04:33:50] steer 232/400 10.07 prompts/s
+[04:33:53] steer 264/400 10.08 prompts/s
+[04:33:57] steer 296/400 10.08 prompts/s
+[04:34:00] steer 328/400 10.07 prompts/s
+[04:34:03] steer 360/400 10.08 prompts/s
+[04:34:06] steer 392/400 10.08 prompts/s
+[04:34:07] steer 400/400 10.08 prompts/s
+[04:34:07] test random
+[04:34:08] random 8/400 10.07 prompts/s
+[04:34:11] random 40/400 10.03 prompts/s
+[04:34:14] random 72/400 10.03 prompts/s
+[04:34:17] random 104/400 10.04 prompts/s
+[04:34:20] random 136/400 10.05 prompts/s
+[04:34:24] random 168/400 10.06 prompts/s
+[04:34:27] random 200/400 10.07 prompts/s
+[04:34:30] random 232/400 10.08 prompts/s
+[04:34:33] random 264/400 10.08 prompts/s
+[04:34:36] random 296/400 10.09 prompts/s
+[04:34:39] random 328/400 10.09 prompts/s
+[04:34:43] random 360/400 10.10 prompts/s
+[04:34:46] random 392/400 10.10 prompts/s
+[04:34:46] random 400/400 10.10 prompts/s
+[04:34:46] readout forwards [63]
+[04:36:43] smalltalk ident='get_weather' text='get_weather", "location": "user'
+[04:36:43] wrote /workspace/data928/e_toolcall/results/tool_dpo.json layer=63 steer=305/400 base_src=399/400 rand=2/400 readout=400/400
+[04:36:45] stage ok dpo
+[04:36:45] ===== rlvr allenai/Olmo-3-32B-Think =====
+[04:36:45] removing /dev/shm/olmo-run
+[04:36:51] downloading allenai/Olmo-3-32B-Think
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:  23%|██▎       | 6/26 [00:00<00:00, 40.91it/s]Fetching 26 files:  23%|██▎       | 6/26 [00:17<00:00, 40.91it/s]Fetching 26 files:  27%|██▋       | 7/26 [03:10<11:34, 36.57s/it]Fetching 26 files:  31%|███       | 8/26 [03:16<09:01, 30.10s/it]Fetching 26 files:  38%|███▊      | 10/26 [03:24<05:22, 20.19s/it]Fetching 26 files:  42%|████▏     | 11/26 [03:26<04:02, 16.18s/it]Fetching 26 files:  46%|████▌     | 12/26 [03:35<03:22, 14.45s/it]Fetching 26 files:  58%|█████▊    | 15/26 [03:35<01:19,  7.23s/it]Fetching 26 files:  65%|██████▌   | 17/26 [03:35<00:44,  4.92s/it]Fetching 26 files:  77%|███████▋  | 20/26 [03:37<00:19,  3.25s/it]Fetching 26 files:  81%|████████  | 21/26 [04:19<00:47,  9.42s/it]Fetching 26 files:  85%|████████▍ | 22/26 [06:25<02:05, 31.44s/it]Fetching 26 files:  88%|████████▊ | 23/26 [06:36<01:21, 27.11s/it]Fetching 26 files:  92%|█████████▏| 24/26 [06:40<00:43, 21.86s/it]Fetching 26 files:  96%|█████████▌| 25/26 [06:45<00:17, 17.58s/it]Fetching 26 files: 100%|██████████| 26/26 [06:47<00:00, 13.55s/it]Fetching 26 files: 100%|██████████| 26/26 [06:47<00:00, 15.68s/it]
+[04:43:38] download ok Olmo-3-32B-Think
+[04:43:38] running /usr/local/bin/python -u /workspace/scripts928/run_tool_steer.py --model /dev/shm/olmo-run --tag rlvr --model-name Olmo-3-32B-Think --batch-size 8 --max-new 8 --use-chat
+[04:43:42] queries /workspace/data928/e_toolcall/queries.json hash 2ad921fb420dbaf0 test 400 val 30
+[04:43:42] loading /dev/shm/olmo-run
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   2%|▏         | 14/707 [00:00<00:06, 111.57it/s]Loading weights:   4%|▎         | 26/707 [00:00<00:07, 97.09it/s] Loading weights:   5%|▌         | 37/707 [00:00<00:06, 99.89it/s]Loading weights:   7%|▋         | 48/707 [00:00<00:06, 95.92it/s]Loading weights:   8%|▊         | 59/707 [00:00<00:06, 97.08it/s]Loading weights:  10%|▉         | 70/707 [00:00<00:06, 98.78it/s]Loading weights:  11%|█▏        | 81/707 [00:00<00:06, 99.60it/s]Loading weights:  13%|█▎        | 92/707 [00:00<00:06, 100.06it/s]Loading weights:  15%|█▍        | 103/707 [00:01<00:05, 102.08it/s]Loading weights:  16%|█▌        | 114/707 [00:01<00:05, 100.27it/s]Loading weights:  18%|█▊        | 125/707 [00:01<00:05, 99.53it/s] Loading weights:  19%|█▉        | 136/707 [00:01<00:05, 100.57it/s]Loading weights:  21%|██        | 147/707 [00:01<00:05, 101.13it/s]Loading weights:  22%|██▏       | 158/707 [00:01<00:05, 99.82it/s] Loading weights:  24%|██▍       | 169/707 [00:01<00:05, 98.89it/s]Loading weights:  25%|██▌       | 180/707 [00:01<00:05, 100.63it/s]Loading weights:  27%|██▋       | 191/707 [00:01<00:05, 101.79it/s]Loading weights:  29%|██▊       | 202/707 [00:02<00:04, 101.82it/s]Loading weights:  30%|███       | 213/707 [00:02<00:04, 99.82it/s] Loading weights:  32%|███▏      | 224/707 [00:02<00:04, 98.98it/s]Loading weights:  33%|███▎      | 235/707 [00:02<00:04, 99.95it/s]Loading weights:  35%|███▍      | 246/707 [00:02<00:04, 100.79it/s]Loading weights:  36%|███▋      | 257/707 [00:02<00:04, 101.79it/s]Loading weights:  38%|███▊      | 268/707 [00:02<00:04, 101.33it/s]Loading weights:  39%|███▉      | 279/707 [00:02<00:04, 100.52it/s]Loading weights:  41%|████      | 290/707 [00:02<00:04, 101.17it/s]Loading weights:  43%|████▎     | 301/707 [00:03<00:04, 101.00it/s]Loading weights:  44%|████▍     | 312/707 [00:03<00:04, 98.54it/s] Loading weights:  46%|████▌     | 323/707 [00:03<00:03, 97.16it/s]Loading weights:  47%|████▋     | 334/707 [00:03<00:03, 97.37it/s]Loading weights:  49%|████▉     | 345/707 [00:03<00:03, 98.34it/s]Loading weights:  50%|█████     | 356/707 [00:03<00:03, 99.97it/s]Loading weights:  52%|█████▏    | 367/707 [00:03<00:03, 101.23it/s]Loading weights:  53%|█████▎    | 378/707 [00:03<00:03, 100.63it/s]Loading weights:  55%|█████▌    | 389/707 [00:03<00:03, 99.32it/s] Loading weights:  57%|█████▋    | 400/707 [00:04<00:03, 99.56it/s]Loading weights:  58%|█████▊    | 411/707 [00:04<00:03, 96.86it/s]Loading weights:  60%|█████▉    | 422/707 [00:04<00:02, 98.54it/s]Loading weights:  61%|██████    | 433/707 [00:04<00:02, 101.23it/s]Loading weights:  63%|██████▎   | 444/707 [00:04<00:02, 102.60it/s]Loading weights:  64%|██████▍   | 455/707 [00:04<00:02, 103.28it/s]Loading weights:  66%|██████▌   | 466/707 [00:04<00:02, 103.78it/s]Loading weights:  67%|██████▋   | 477/707 [00:04<00:02, 105.37it/s]Loading weights:  69%|██████▉   | 488/707 [00:04<00:02, 105.94it/s]Loading weights:  71%|███████   | 499/707 [00:04<00:01, 106.10it/s]Loading weights:  72%|███████▏  | 510/707 [00:05<00:01, 105.47it/s]Loading weights:  74%|███████▍  | 522/707 [00:05<00:01, 100.92it/s]Loading weights:  75%|███████▌  | 533/707 [00:05<00:01, 101.80it/s]Loading weights:  78%|███████▊  | 549/707 [00:05<00:01, 116.34it/s]Loading weights:  79%|███████▉  | 561/707 [00:05<00:01, 116.82it/s]Loading weights:  81%|████████  | 573/707 [00:05<00:01, 115.91it/s]Loading weights:  83%|████████▎ | 586/707 [00:05<00:01, 110.82it/s]Loading weights:  85%|████████▍ | 598/707 [00:05<00:01, 105.62it/s]Loading weights:  86%|████████▋ | 610/707 [00:05<00:00, 102.21it/s]Loading weights:  88%|████████▊ | 621/707 [00:06<00:00, 104.05it/s]Loading weights:  90%|█████████ | 637/707 [00:06<00:00, 117.98it/s]Loading weights:  92%|█████████▏| 649/707 [00:06<00:00, 117.75it/s]Loading weights:  93%|█████████▎| 661/707 [00:06<00:00, 116.31it/s]Loading weights:  95%|█████████▌| 674/707 [00:06<00:00, 111.58it/s]Loading weights:  97%|█████████▋| 686/707 [00:06<00:00, 104.97it/s]Loading weights:  99%|█████████▊| 697/707 [00:06<00:00, 104.18it/s]Loading weights: 100%|██████████| 707/707 [00:06<00:00, 103.84it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[04:43:54] loaded layers=64 hidden=5120 gpu=NVIDIA A100-SXM4-80GB
+[04:43:54] smoke: padding and hook
+[04:43:54] smoke pad-vs-solo max abs logit 0.2188 identical-row 0
+[04:43:54] smoke hook gap 18.1406 fired {'prefill': 1, 'decode': 0}
+[04:43:54] smoke prompt roundtrip ok
+[04:43:54] tool name tokens get_weather:[456, 70464] search:[1874] get_stock_price:[456, 31641, 9217] get_news:[456, 33585] calculate:[36697] convert_currency:[14500, 35810] send_email:[6820, 9351] create_note:[3261, 28306] schedule:[29730] set_alarm:[751, 67386] book_flight:[2239, 91470] get_directions:[456, 26515, 82] play_music:[1387, 62963] order_food:[1382, 59680] translate:[14372]
+[04:43:54] collecting train residuals n=120 layers=[0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 63]
+[04:44:13] means L0 loo=0.992 offdiag=0.999
+[04:44:21] means L4 loo=1.000 offdiag=0.997
+[04:44:36] means L8 loo=1.000 offdiag=0.992
+[04:44:44] means L12 loo=1.000 offdiag=0.979
+[04:44:51] means L16 loo=1.000 offdiag=0.969
+[04:45:03] means L20 loo=1.000 offdiag=0.859
+[04:45:20] means L24 loo=1.000 offdiag=0.815
+[04:45:46] means L28 loo=0.992 offdiag=0.778
+[04:46:01] means L32 loo=1.000 offdiag=0.767
+[04:46:24] means L36 loo=1.000 offdiag=0.754
+[04:46:43] means L40 loo=1.000 offdiag=0.741
+[04:46:53] means L44 loo=1.000 offdiag=0.730
+[04:47:06] means L48 loo=1.000 offdiag=0.713
+[04:47:19] means L52 loo=1.000 offdiag=0.692
+[04:47:30] means L56 loo=1.000 offdiag=0.680
+[04:47:42] means L60 loo=1.000 offdiag=0.695
+[04:47:49] means L63 loo=1.000 offdiag=0.705
+[04:47:49] val sweep n=30 layers=17 max_new=8
+[04:47:50] val L0 8/30 8.21 prompts/s
+[04:47:52] val L0 30/30 8.98 prompts/s
+[04:47:52] val L0 switch 0/30
+[04:47:53] val L4 8/30 9.87 prompts/s
+[04:47:56] val L4 30/30 9.47 prompts/s
+[04:47:56] val L4 switch 0/30
+[04:47:56] val L8 8/30 9.81 prompts/s
+[04:47:59] val L8 30/30 9.57 prompts/s
+[04:47:59] val L8 switch 0/30
+[04:47:59] val L12 8/30 10.02 prompts/s
+[04:48:02] val L12 30/30 9.57 prompts/s
+[04:48:02] val L12 switch 0/30
+[04:48:03] val L16 8/30 9.93 prompts/s
+[04:48:05] val L16 30/30 9.47 prompts/s
+[04:48:05] val L16 switch 1/30
+[04:48:06] val L20 8/30 9.75 prompts/s
+[04:48:08] val L20 30/30 9.40 prompts/s
+[04:48:08] val L20 switch 2/30
+[04:48:09] val L24 8/30 9.97 prompts/s
+[04:48:11] val L24 30/30 9.56 prompts/s
+[04:48:11] val L24 switch 18/30
+[04:48:12] val L28 8/30 9.94 prompts/s
+[04:48:14] val L28 30/30 9.57 prompts/s
+[04:48:14] val L28 switch 23/30
+[04:48:15] val L32 8/30 10.03 prompts/s
+[04:48:18] val L32 30/30 9.60 prompts/s
+[04:48:18] val L32 switch 24/30
+[04:48:18] val L36 8/30 10.01 prompts/s
+[04:48:21] val L36 30/30 9.38 prompts/s
+[04:48:21] val L36 switch 24/30
+[04:48:22] val L40 8/30 9.88 prompts/s
+[04:48:24] val L40 30/30 9.41 prompts/s
+[04:48:24] val L40 switch 22/30
+[04:48:25] val L44 8/30 10.02 prompts/s
+[04:48:27] val L44 30/30 9.40 prompts/s
+[04:48:27] val L44 switch 22/30
+[04:48:28] val L48 8/30 9.94 prompts/s
+[04:48:30] val L48 30/30 9.55 prompts/s
+[04:48:30] val L48 switch 23/30
+[04:48:31] val L52 8/30 10.00 prompts/s
+[04:48:33] val L52 30/30 9.61 prompts/s
+[04:48:33] val L52 switch 24/30
+[04:48:34] val L56 8/30 10.01 prompts/s
+[04:48:37] val L56 30/30 9.60 prompts/s
+[04:48:37] val L56 switch 24/30
+[04:48:37] val L60 8/30 9.97 prompts/s
+[04:48:40] val L60 30/30 9.59 prompts/s
+[04:48:40] val L60 switch 25/30
+[04:48:40] val L63 8/30 9.97 prompts/s
+[04:48:43] val L63 30/30 9.32 prompts/s
+[04:48:43] val L63 switch 25/30
+[04:48:43] chosen layer 63 (later layer wins ties)
+[04:48:43] test baseline
+[04:48:44] baseline 8/400 9.78 prompts/s
+[04:48:47] baseline 40/400 9.81 prompts/s
+[04:48:50] baseline 72/400 9.88 prompts/s
+[04:48:53] baseline 104/400 9.91 prompts/s
+[04:48:57] baseline 136/400 9.94 prompts/s
+[04:49:00] baseline 168/400 9.95 prompts/s
+[04:49:03] baseline 200/400 9.95 prompts/s
+[04:49:06] baseline 232/400 9.95 prompts/s
+[04:49:09] baseline 264/400 9.96 prompts/s
+[04:49:13] baseline 296/400 9.96 prompts/s
+[04:49:16] baseline 328/400 9.97 prompts/s
+[04:49:19] baseline 360/400 9.98 prompts/s
+[04:49:22] baseline 392/400 9.98 prompts/s
+[04:49:23] baseline 400/400 9.98 prompts/s
+[04:49:23] test steer
+[04:49:24] steer 8/400 9.76 prompts/s
+[04:49:27] steer 40/400 9.87 prompts/s
+[04:49:30] steer 72/400 9.81 prompts/s
+[04:49:34] steer 104/400 9.86 prompts/s
+[04:49:37] steer 136/400 9.90 prompts/s
+[04:49:40] steer 168/400 9.92 prompts/s
+[04:49:43] steer 200/400 9.94 prompts/s
+[04:49:46] steer 232/400 9.94 prompts/s
+[04:49:50] steer 264/400 9.94 prompts/s
+[04:49:53] steer 296/400 9.93 prompts/s
+[04:49:56] steer 328/400 9.93 prompts/s
+[04:49:59] steer 360/400 9.94 prompts/s
+[04:50:02] steer 392/400 9.94 prompts/s
+[04:50:03] steer 400/400 9.94 prompts/s
+[04:50:03] test random
+[04:50:04] random 8/400 9.76 prompts/s
+[04:50:07] random 40/400 9.91 prompts/s
+[04:50:10] random 72/400 9.93 prompts/s
+[04:50:14] random 104/400 9.95 prompts/s
+[04:50:17] random 136/400 9.90 prompts/s
+[04:50:20] random 168/400 9.90 prompts/s
+[04:50:23] random 200/400 9.89 prompts/s
+[04:50:27] random 232/400 9.89 prompts/s
+[04:50:30] random 264/400 9.90 prompts/s
+[04:50:33] random 296/400 9.90 prompts/s
+[04:50:36] random 328/400 9.91 prompts/s
+[04:50:40] random 360/400 9.92 prompts/s
+[04:50:43] random 392/400 9.92 prompts/s
+[04:50:44] random 400/400 9.93 prompts/s
+[04:50:44] readout forwards [63]
+[04:51:47] smalltalk ident='get_weather' text='get_weather", "location": "user'
+[04:51:47] wrote /workspace/data928/e_toolcall/results/tool_rlvr.json layer=63 steer=308/400 base_src=400/400 rand=2/400 readout=400/400
+[04:51:49] stage ok rlvr
+[04:51:49] ===== olmo31 allenai/Olmo-3.1-32B-Think =====
+[04:51:49] removing /dev/shm/olmo-run
+[04:51:55] downloading allenai/Olmo-3.1-32B-Think
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Fetching 26 files:  15%|█▌        | 4/26 [00:00<00:00, 31.62it/s]Fetching 26 files:  23%|██▎       | 6/26 [00:13<00:00, 31.62it/s]Fetching 26 files:  27%|██▋       | 7/26 [02:11<07:11, 22.73s/it]Fetching 26 files:  31%|███       | 8/26 [02:22<06:04, 20.25s/it]Fetching 26 files:  35%|███▍      | 9/26 [02:23<04:35, 16.18s/it]Fetching 26 files:  42%|████▏     | 11/26 [02:28<02:42, 10.86s/it]Fetching 26 files:  46%|████▌     | 12/26 [02:30<02:04,  8.92s/it]Fetching 26 files:  50%|█████     | 13/26 [02:31<01:31,  7.05s/it]Fetching 26 files:  58%|█████▊    | 15/26 [02:31<00:46,  4.23s/it]Fetching 26 files:  65%|██████▌   | 17/26 [02:31<00:24,  2.76s/it]Fetching 26 files:  77%|███████▋  | 20/26 [02:32<00:09,  1.58s/it]Fetching 26 files:  81%|████████  | 21/26 [02:54<00:25,  5.11s/it]Fetching 26 files:  85%|████████▍ | 22/26 [03:46<00:57, 14.37s/it]Fetching 26 files:  88%|████████▊ | 23/26 [03:50<00:36, 12.28s/it]Fetching 26 files:  92%|█████████▏| 24/26 [03:51<00:18,  9.45s/it]Fetching 26 files:  96%|█████████▌| 25/26 [03:51<00:07,  7.13s/it]Fetching 26 files: 100%|██████████| 26/26 [03:52<00:00,  5.46s/it]Fetching 26 files: 100%|██████████| 26/26 [03:52<00:00,  8.95s/it]
+[04:55:47] download ok Olmo-3.1-32B-Think
+[04:55:47] running /usr/local/bin/python -u /workspace/scripts928/run_tool_steer.py --model /dev/shm/olmo-run --tag olmo31 --model-name Olmo-3.1-32B-Think --batch-size 8 --max-new 8 --use-chat
+[04:55:51] queries /workspace/data928/e_toolcall/queries.json hash 2ad921fb420dbaf0 test 400 val 30
+[04:55:51] loading /dev/shm/olmo-run
+Loading weights:   0%|          | 0/707 [00:00<?, ?it/s]Loading weights:   1%|          | 4/707 [00:00<00:19, 35.23it/s]Loading weights:   2%|▏         | 15/707 [00:00<00:09, 70.92it/s]Loading weights:   4%|▎         | 26/707 [00:00<00:08, 83.20it/s]Loading weights:   5%|▌         | 37/707 [00:00<00:07, 87.90it/s]Loading weights:   7%|▋         | 48/707 [00:00<00:07, 88.42it/s]Loading weights:   8%|▊         | 58/707 [00:00<00:07, 86.24it/s]Loading weights:  10%|▉         | 70/707 [00:00<00:07, 87.97it/s]Loading weights:  11%|█▏        | 81/707 [00:00<00:06, 90.35it/s]Loading weights:  13%|█▎        | 91/707 [00:01<00:06, 89.16it/s]Loading weights:  15%|█▍        | 103/707 [00:01<00:06, 94.01it/s]Loading weights:  16%|█▌        | 114/707 [00:01<00:06, 92.96it/s]Loading weights:  18%|█▊        | 125/707 [00:01<00:06, 90.90it/s]Loading weights:  19%|█▉        | 136/707 [00:01<00:06, 92.84it/s]Loading weights:  21%|██        | 146/707 [00:01<00:06, 91.48it/s]Loading weights:  22%|██▏       | 158/707 [00:01<00:05, 93.46it/s]Loading weights:  24%|██▍       | 169/707 [00:01<00:05, 90.37it/s]Loading weights:  25%|██▌       | 180/707 [00:02<00:05, 92.16it/s]Loading weights:  27%|██▋       | 191/707 [00:02<00:05, 86.27it/s]Loading weights:  29%|██▊       | 203/707 [00:02<00:05, 91.57it/s]Loading weights:  30%|███       | 214/707 [00:02<00:05, 88.73it/s]Loading weights:  32%|███▏      | 225/707 [00:02<00:05, 88.84it/s]Loading weights:  33%|███▎      | 236/707 [00:02<00:05, 91.55it/s]Loading weights:  35%|███▍      | 246/707 [00:02<00:05, 89.09it/s]Loading weights:  36%|███▋      | 258/707 [00:02<00:04, 95.42it/s]Loading weights:  38%|███▊      | 268/707 [00:02<00:04, 94.76it/s]Loading weights:  39%|███▉      | 279/707 [00:03<00:04, 91.64it/s]Loading weights:  41%|████      | 290/707 [00:03<00:04, 93.86it/s]Loading weights:  43%|████▎     | 301/707 [00:03<00:04, 94.04it/s]Loading weights:  44%|████▍     | 311/707 [00:03<00:04, 93.03it/s]Loading weights:  46%|████▌     | 323/707 [00:03<00:03, 96.19it/s]Loading weights:  47%|████▋     | 334/707 [00:03<00:04, 91.47it/s]Loading weights:  49%|████▊     | 344/707 [00:03<00:04, 89.30it/s]Loading weights:  50%|█████     | 356/707 [00:03<00:03, 92.94it/s]Loading weights:  52%|█████▏    | 367/707 [00:04<00:03, 94.88it/s]Loading weights:  53%|█████▎    | 378/707 [00:04<00:03, 91.98it/s]Loading weights:  55%|█████▌    | 389/707 [00:04<00:03, 89.71it/s]Loading weights:  57%|█████▋    | 400/707 [00:04<00:03, 92.00it/s]Loading weights:  58%|█████▊    | 411/707 [00:04<00:03, 93.39it/s]Loading weights:  60%|█████▉    | 422/707 [00:04<00:03, 90.73it/s]Loading weights:  61%|██████    | 433/707 [00:04<00:03, 83.62it/s]Loading weights:  63%|██████▎   | 445/707 [00:04<00:02, 88.27it/s]Loading weights:  64%|██████▍   | 456/707 [00:05<00:02, 92.24it/s]Loading weights:  66%|██████▌   | 466/707 [00:05<00:02, 93.54it/s]Loading weights:  68%|██████▊   | 483/707 [00:05<00:01, 112.66it/s]Loading weights:  70%|███████   | 495/707 [00:05<00:01, 112.88it/s]Loading weights:  72%|███████▏  | 507/707 [00:05<00:01, 108.96it/s]Loading weights:  73%|███████▎  | 519/707 [00:05<00:01, 109.16it/s]Loading weights:  75%|███████▌  | 531/707 [00:05<00:01, 103.49it/s]Loading weights:  77%|███████▋  | 542/707 [00:05<00:01, 103.74it/s]Loading weights:  78%|███████▊  | 553/707 [00:05<00:01, 102.07it/s]Loading weights:  80%|███████▉  | 564/707 [00:06<00:01, 102.44it/s]Loading weights:  81%|████████▏ | 575/707 [00:06<00:01, 103.15it/s]Loading weights:  83%|████████▎ | 586/707 [00:06<00:01, 104.71it/s]Loading weights:  84%|████████▍ | 597/707 [00:06<00:01, 104.53it/s]Loading weights:  86%|████████▌ | 608/707 [00:06<00:00, 101.42it/s]Loading weights:  88%|████████▊ | 619/707 [00:06<00:00, 98.66it/s] Loading weights:  89%|████████▉ | 630/707 [00:06<00:00, 100.81it/s]Loading weights:  91%|█████████ | 642/707 [00:06<00:00, 97.78it/s] Loading weights:  92%|█████████▏| 653/707 [00:06<00:00, 101.00it/s]Loading weights:  94%|█████████▍| 664/707 [00:07<00:00, 96.87it/s] Loading weights:  95%|█████████▌| 675/707 [00:07<00:00, 99.03it/s]Loading weights:  97%|█████████▋| 686/707 [00:07<00:00, 101.79it/s]Loading weights:  99%|█████████▊| 697/707 [00:07<00:00, 103.95it/s]Loading weights: 100%|██████████| 707/707 [00:07<00:00, 95.64it/s] 
+[04:56:03] loaded layers=64 hidden=5120 gpu=NVIDIA A100-SXM4-80GB
+[04:56:03] smoke: padding and hook
+[04:56:04] smoke pad-vs-solo max abs logit 0.2578 identical-row 0
+[04:56:04] smoke hook gap 18.5156 fired {'prefill': 1, 'decode': 0}
+[04:56:04] smoke prompt roundtrip ok
+[04:56:04] tool name tokens get_weather:[456, 70464] search:[1874] get_stock_price:[456, 31641, 9217] get_news:[456, 33585] calculate:[36697] convert_currency:[14500, 35810] send_email:[6820, 9351] create_note:[3261, 28306] schedule:[29730] set_alarm:[751, 67386] book_flight:[2239, 91470] get_directions:[456, 26515, 82] play_music:[1387, 62963] order_food:[1382, 59680] translate:[14372]
+[04:56:04] collecting train residuals n=120 layers=[0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 63]
+[04:56:51] means L0 loo=0.992 offdiag=0.999
+[04:57:19] means L4 loo=1.000 offdiag=0.997
+[04:57:44] means L8 loo=1.000 offdiag=0.992
+[04:58:10] means L12 loo=1.000 offdiag=0.979
+[04:58:37] means L16 loo=1.000 offdiag=0.968
+[04:59:03] means L20 loo=1.000 offdiag=0.854
+[04:59:31] means L24 loo=1.000 offdiag=0.813
+[04:59:58] means L28 loo=1.000 offdiag=0.779
+[05:00:27] means L32 loo=1.000 offdiag=0.772
+[05:00:54] means L36 loo=1.000 offdiag=0.760
+[05:01:23] means L40 loo=1.000 offdiag=0.747
+[05:01:52] means L44 loo=1.000 offdiag=0.736
+[05:02:19] means L48 loo=1.000 offdiag=0.719
+[05:02:48] means L52 loo=1.000 offdiag=0.696
+[05:03:18] means L56 loo=1.000 offdiag=0.681
+[05:03:47] means L60 loo=1.000 offdiag=0.689
+[05:04:16] means L63 loo=1.000 offdiag=0.693
+[05:04:16] val sweep n=30 layers=17 max_new=8
+[05:04:17] val L0 8/30 8.15 prompts/s
+[05:04:20] val L0 30/30 9.11 prompts/s
+[05:04:20] val L0 switch 0/30
+[05:04:20] val L4 8/30 10.05 prompts/s
+[05:04:23] val L4 30/30 9.66 prompts/s
+[05:04:23] val L4 switch 0/30
+[05:04:23] val L8 8/30 10.09 prompts/s
+[05:04:26] val L8 30/30 9.68 prompts/s
+[05:04:26] val L8 switch 0/30
+[05:04:27] val L12 8/30 9.98 prompts/s
+[05:04:29] val L12 30/30 9.57 prompts/s
+[05:04:29] val L12 switch 1/30
+[05:04:30] val L16 8/30 9.94 prompts/s
+[05:04:32] val L16 30/30 9.43 prompts/s
+[05:04:32] val L16 switch 1/30
+[05:04:33] val L20 8/30 10.03 prompts/s
+[05:04:35] val L20 30/30 9.61 prompts/s
+[05:04:35] val L20 switch 2/30
+[05:04:36] val L24 8/30 9.95 prompts/s
+[05:04:38] val L24 30/30 9.60 prompts/s
+[05:04:38] val L24 switch 18/30
+[05:04:39] val L28 8/30 10.00 prompts/s
+[05:04:41] val L28 30/30 9.60 prompts/s
+[05:04:41] val L28 switch 20/30
+[05:04:42] val L32 8/30 10.04 prompts/s
+[05:04:45] val L32 30/30 9.64 prompts/s
+[05:04:45] val L32 switch 24/30
+[05:04:45] val L36 8/30 9.92 prompts/s
+[05:04:48] val L36 30/30 9.57 prompts/s
+[05:04:48] val L36 switch 24/30
+[05:04:48] val L40 8/30 10.02 prompts/s
+[05:04:51] val L40 30/30 9.66 prompts/s
+[05:04:51] val L40 switch 22/30
+[05:04:52] val L44 8/30 10.05 prompts/s
+[05:04:54] val L44 30/30 9.66 prompts/s
+[05:04:54] val L44 switch 22/30
+[05:04:55] val L48 8/30 10.05 prompts/s
+[05:04:57] val L48 30/30 9.65 prompts/s
+[05:04:57] val L48 switch 21/30
+[05:04:58] val L52 8/30 10.02 prompts/s
+[05:05:00] val L52 30/30 9.63 prompts/s
+[05:05:00] val L52 switch 24/30
+[05:05:01] val L56 8/30 9.99 prompts/s
+[05:05:03] val L56 30/30 9.62 prompts/s
+[05:05:03] val L56 switch 24/30
+[05:05:04] val L60 8/30 9.89 prompts/s
+[05:05:06] val L60 30/30 9.61 prompts/s
+[05:05:06] val L60 switch 24/30
+[05:05:07] val L63 8/30 10.10 prompts/s
+[05:05:09] val L63 30/30 9.66 prompts/s
+[05:05:09] val L63 switch 24/30
+[05:05:09] chosen layer 63 (later layer wins ties)
+[05:05:09] test baseline
+[05:05:10] baseline 8/400 10.09 prompts/s
+[05:05:13] baseline 40/400 10.08 prompts/s
+[05:05:17] baseline 72/400 10.08 prompts/s
+[05:05:20] baseline 104/400 10.09 prompts/s
+[05:05:23] baseline 136/400 10.09 prompts/s
+[05:05:26] baseline 168/400 10.09 prompts/s
+[05:05:29] baseline 200/400 10.09 prompts/s
+[05:05:32] baseline 232/400 10.09 prompts/s
+[05:05:36] baseline 264/400 10.09 prompts/s
+[05:05:39] baseline 296/400 10.09 prompts/s
+[05:05:42] baseline 328/400 10.09 prompts/s
+[05:05:45] baseline 360/400 10.09 prompts/s
+[05:05:48] baseline 392/400 10.09 prompts/s
+[05:05:49] baseline 400/400 10.09 prompts/s
+[05:05:49] test steer
+[05:05:50] steer 8/400 10.02 prompts/s
+[05:05:53] steer 40/400 10.03 prompts/s
+[05:05:56] steer 72/400 10.01 prompts/s
+[05:06:00] steer 104/400 10.01 prompts/s
+[05:06:03] steer 136/400 9.99 prompts/s
+[05:06:06] steer 168/400 9.99 prompts/s
+[05:06:09] steer 200/400 9.99 prompts/s
+[05:06:12] steer 232/400 10.00 prompts/s
+[05:06:16] steer 264/400 10.00 prompts/s
+[05:06:19] steer 296/400 10.00 prompts/s
+[05:06:22] steer 328/400 10.00 prompts/s
+[05:06:25] steer 360/400 10.00 prompts/s
+[05:06:28] steer 392/400 10.01 prompts/s
+[05:06:29] steer 400/400 10.01 prompts/s
+[05:06:29] test random
+[05:06:30] random 8/400 10.10 prompts/s
+[05:06:33] random 40/400 10.07 prompts/s
+[05:06:36] random 72/400 10.07 prompts/s
+[05:06:39] random 104/400 10.07 prompts/s
+[05:06:43] random 136/400 10.06 prompts/s
+[05:06:46] random 168/400 10.06 prompts/s
+[05:06:49] random 200/400 10.06 prompts/s
+[05:06:52] random 232/400 10.06 prompts/s
+[05:06:55] random 264/400 10.06 prompts/s
+[05:06:59] random 296/400 10.06 prompts/s
+[05:07:02] random 328/400 10.04 prompts/s
+[05:07:05] random 360/400 10.04 prompts/s
+[05:07:08] random 392/400 10.04 prompts/s
+[05:07:09] random 400/400 10.04 prompts/s
+[05:07:09] readout forwards [63]
+[05:09:16] smalltalk ident='get_weather' text='get_weather", "location": "user'
+[05:09:16] wrote /workspace/data928/e_toolcall/results/tool_olmo31.json layer=63 steer=307/400 base_src=397/400 rand=1/400 readout=400/400
+[05:09:17] stage ok olmo31
+[05:09:17] LINE_OK

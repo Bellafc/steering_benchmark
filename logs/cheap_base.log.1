@@ -1,0 +1,27 @@
+[2026-09-28T13:58:18+00:00] START pid 3926
+downloading allenai/Olmo-3-1125-32B -> /dev/shm/olmo-run
+DOWNLOAD_OK 501s
+61G	/dev/shm/olmo-run
+4.0K	/dev/shm/hf-home
+[2026-09-28T14:06:39+00:00] RUN legacy
+[14:06:40] loading /dev/shm/olmo-run
+`torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "/workspace/scripts928/run_pair_patch.py", line 943, in <module>
+    main()
+  File "/workspace/scripts928/run_pair_patch.py", line 928, in main
+    model, tok = load_model(args.model)
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scripts928/run_pair_patch.py", line 139, in load_model
+    model = AutoModelForCausalLM.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/auto/auto_factory.py", line 604, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 4806, in from_pretrained
+    raise ValueError(
+ValueError: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`
+STAGE_FAIL legacy exit 1

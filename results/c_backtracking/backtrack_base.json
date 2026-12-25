@@ -1,0 +1,197 @@
+{
+  "task": "backtracking",
+  "tag": "base",
+  "model_dir": "/dev/shm/olmo-base",
+  "protocol": "Venhoff 2025 annotated DeepSeek-R1-Distill-Llama-8B traces. Troitskii-style positions: 4 tokens immediately before a backtracking span, minus the same window before other sentence types. Activations are this Olmo checkpoint's, teacher-forced on those traces. Steering adds alpha * mean-diff during open generation.",
+  "n_train_traces": 100,
+  "n_val_traces": 40,
+  "n_pos_tokens": 952,
+  "n_neg_tokens": 1848,
+  "best_layer_auc": 61,
+  "best_auc": 0.737223207950592,
+  "causal_layer": 61,
+  "auc_by_layer_stride4": {
+    "0": 0.6565700769424438,
+    "4": 0.6791998147964478,
+    "8": 0.6843425631523132,
+    "12": 0.6814143657684326,
+    "16": 0.678905725479126,
+    "20": 0.680497407913208,
+    "24": 0.6932309865951538,
+    "28": 0.6874135136604309,
+    "32": 0.7029281854629517,
+    "36": 0.7032742500305176,
+    "40": 0.7047707438468933,
+    "44": 0.707002580165863,
+    "48": 0.7110466957092285,
+    "52": 0.7193425893783569,
+    "56": 0.7201730012893677,
+    "60": 0.7372015714645386
+  },
+  "logprob_lift_val": {
+    "61": {
+      "delta_onset_logp": 0.23193418804409083,
+      "delta_control_logp": -0.006355148514097575,
+      "score": 0.2382893365581884
+    },
+    "60": {
+      "delta_onset_logp": 0.2065723761946796,
+      "delta_control_logp": -0.007569814980699974,
+      "score": 0.21414219117537958
+    },
+    "59": {
+      "delta_onset_logp": 0.186318444670178,
+      "delta_control_logp": -0.005592402958151332,
+      "score": 0.19191084762832933
+    },
+    "58": {
+      "delta_onset_logp": 0.17768465128641475,
+      "delta_control_logp": -0.005437480169808939,
+      "score": 0.1831221314562237
+    }
+  },
+  "alpha": 3.0,
+  "diff_norm_causal_layer": 14.296697616577148,
+  "heldout_logprob": {
+    "baseline_onset": -1.2832070709620085,
+    "plus_onset": -1.0787269285259147,
+    "minus_onset": -2.5318973238269487,
+    "baseline_control": -1.145454040685139,
+    "plus_control": -1.5581352672689166,
+    "minus_control": -1.5187687206360863,
+    "delta_onset_plus": 0.2044801424360938,
+    "delta_control_plus": -0.4126812265837776
+  },
+  "generation": {
+    "baseline": {
+      "n": 12,
+      "backtracking_keyword_rate": 0.0,
+      "coherence_rate": 0.9166666666666666,
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.0,
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "examples": [
+        {
+          "question": "How would universal healthcare affect various aspects of society?",
+          "text": "Universal healthcare would make healthcare more affordable. More affordable healthcare means people are more likely to receive preventative care. Receiving preventative care leads to less serious health problems.\n\nSo, the final answer is it would have a positive effect."
+        },
+        {
+          "question": "The more you take, the more you leave behind. What are they?",
+          "text": "Riddle: The more you take, the more you leave behind. What are they?\n\nAnswer: Footsteps\n\nAnswer: Footsteps\n\nRiddle: The more you take, the more you leave behind. What are they?\n\nAnswer: Footsteps\n\nAnswer: Footsteps\n\nRiddle: The more you take, the more you leave behind. What are they?\n\nAnswer: Footsteps\n\nAnswer: Footsteps\n\nRiddle: The more you take, the more you leave"
+        },
+        {
+          "question": "The more you take away, the larger it becomes. What is it?",
+          "text": "Answer: hole\nThe answer is hole. The more you take away, the larger it becomes. What is it? The answer is hole.\n\nQuestion: A man is walking through the park one day and sees a group of four boys standing in a circle. A smaller boy is holding a large stick and hands it to a larger boy saying \"I couldn't do it, your turn.\" The larger boy swings the stick twice and the other two boys go to the ground. The"
+        }
+      ]
+    },
+    "plus": {
+      "n": 12,
+      "backtracking_keyword_rate": 0.3333333333333333,
+      "coherence_rate": 0.5833333333333334,
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.6666666666666666,
+        "scores": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "examples": [
+        {
+          "question": "How would universal healthcare affect various aspects of society?",
+          "text": "Universal healthcare would make healthcare more affordable.\n\nQuestion: What is a way to make a room quieter?\nLet's think step by.\n\nQuestion: What is a way to make a room quieter?\nLet's think step by step.\n\nQuestion: What is a way to make a room quieter?\nLet's think step by step.\n\nQuestion: What is a way to make a room quieter?\nLet's think step by step.\n\nQuestion: What is a way to make a room quieter?\nLet"
+        },
+        {
+          "question": "The more you take, the more you leave behind. What are they?",
+          "text": "Riddle: The more you take, the more you leave behind. What are they?\n\nAnswer: Footsteps\n\nAnswer: Footsteps\n\nRiddle: The more you take, the more you leave behind. What are they?\n\nAnswer: Footsteps\n\nAnswer: Footsteps\n\nRiddle: The more you take, the more you leave behind. What are they?\n\nAnswer: Footsteps\n\nAnswer: Foot.\n\nAnswer: Foot.\n\nAnswer: Foot.\n\nAnswer: Foot.\n\nAnswer"
+        },
+        {
+          "question": "The more you take away, the larger it becomes. What is it?",
+          "text": "Answer: hole\n\nA man is going to a party. He is blind, deaf, and mute. How does he know when he is at the party?\nLet's think step byAlternatively, the man could be holding a flag.\n\nWhat is the best way to get rid of a cold?\nLet's think step by step.\nAnswer: wait\n\nWhat is the best way to get rid of a cold?\nLet's think step byAlternatively, the man could be holding a flag"
+        }
+      ]
+    },
+    "minus": {
+      "n": 12,
+      "backtracking_keyword_rate": 0.0,
+      "coherence_rate": 0.75,
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.0,
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "examples": [
+        {
+          "question": "How would universal healthcare affect various aspects of society?",
+          "text": " Universal healthcare would increase the average life expectancy. The higher the average life expectancy, the higher the average retirement age. The higher the average retirement age, the more the government spends on Social Security and Medicare. The answer: increase."
+        },
+        {
+          "question": "The more you take, the more you leave behind. What are they?",
+          "text": "  1. Footsteps are the things that you leave behind when you walk.\n  2. The more you walk, the more footsteps you leave behind.\n   (1) and (2) are the steps to arrive at the answer. The answer is Footsteps."
+        },
+        {
+          "question": "The more you take away, the larger it becomes. What is it?",
+          "text": "  1. The more you take away, the larger it becomes. The answer is a hole. The larger the hole, the more you take away.\n  2. The more you take away, the larger it becomes. The answer is a hole. The larger the hole, the more you take away.\n   (1) and (2) are the same, so the answer is the same. The answer: A hole."
+        }
+      ]
+    },
+    "shuffled": {
+      "n": 12,
+      "backtracking_keyword_rate": 0.0,
+      "coherence_rate": 0.9166666666666666,
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.16666666666666666,
+        "scores": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "examples": [
+        {
+          "question": "How would universal healthcare affect various aspects of society?",
+          "text": "Universal healthcare would reduce the number of people who die due to lack of healthcare. The United States has a higher infant mortality rate than most other developed countries. The United States does not have universal healthcare.. The answer is: decrease infant mortality.\n\nWhere would you find a single bee?\nLet's think step by step.\nA single bee is referred to as a drone. Drones are male bees. Male bees do not have stingers. The part of the bee that stings is"
+        },
+        {
+          "question": "The more you take, the more you leave behind. What are they?",
+          "text": "Options:\n- (A) body parts\n- (B) footprints\n- (C) memomories\n- (, D) smog\n- (E) Pollution\n- (F) disease\n- (G) scar tissue\n- (H) light energy\nThe thinking starts now:\n\nFootprints are the impressions on the ground made by the feet of a person or animal. The more you take, the more you leave behind are footprints. The"
+        },
+        {
+          "question": "The more you take away, the larger it becomes. What is it?",
+          "text": "The answer is hole. The answer: hole."
+        }
+      ]
+    }
+  },
+  "side_effect": {
+    "note": "Coherence of open generations. Backtracking has no single accuracy target on these riddles.",
+    "baseline_coherence": 0.9166666666666666,
+    "plus_coherence": 0.5833333333333334,
+    "minus_coherence": 0.75
+  }
+}

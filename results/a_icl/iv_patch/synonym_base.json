@@ -1,0 +1,4593 @@
+{
+  "task": "synonym",
+  "tag": "base",
+  "model": "allenai/Olmo-3-1125-32B",
+  "protocol": "Bigoulaeva et al. 2026 code: one instruction sentence, last-token residual, replaced into the bare query at the first token (paper heatmap) and the last token. Search window is prior best 22 ±5. Dev ranks every single and pair. Test keeps all singles and the top 10 pairs by dev reciprocal-rank lift.",
+  "instruction": "Given a word, state its synonym.",
+  "paraphrases": [
+    "Given a word, state its synonym.",
+    "Write a word that means the same thing.",
+    "What is a synonym of the following word?",
+    "Replace the word with another word of the same meaning."
+  ],
+  "mismatch": "Given a word, repeat the word.",
+  "prior_best_layer": 22,
+  "window": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "edge": true,
+  "best_dev_single": [
+    17,
+    17
+  ],
+  "best_dev_pair": [
+    17,
+    20
+  ],
+  "n_dev": 100,
+  "n_test": 400,
+  "unpatched_test": {
+    "decode_accuracy": 0.0,
+    "ci95": [
+      0.0,
+      0.009512640599680667
+    ],
+    "n": 400,
+    "n_correct": 0,
+    "mean_gold_logit": 6.077534198760986,
+    "mean_rr": 0.004139875061810017,
+    "examples": [
+      {
+        "gold": "eager",
+        "pred": "to"
+      },
+      {
+        "gold": "outstanding",
+        "pred": "article"
+      },
+      {
+        "gold": "ancient",
+        "pred": ""
+      },
+      {
+        "gold": "pragmatic",
+        "pred": "and"
+      },
+      {
+        "gold": "distribute",
+        "pred": "prices"
+      },
+      {
+        "gold": "unfair",
+        "pred": "ly"
+      }
+    ]
+  },
+  "dev_grid_first_token": [
+    {
+      "layers": [
+        17,
+        17
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.499277114868164,
+      "mean_drr": 0.005762775428593159,
+      "se_dlogit": 0.8288763761520386,
+      "se_drr": 0.0015109265223145485
+    },
+    {
+      "layers": [
+        18,
+        18
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.606093883514404,
+      "mean_drr": 0.005007909145206213,
+      "se_dlogit": 0.8461405634880066,
+      "se_drr": 0.001358747249469161
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.518222808837891,
+      "mean_drr": 0.004809047561138868,
+      "se_dlogit": 0.8392308950424194,
+      "se_drr": 0.001345349126495421
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.957324028015137,
+      "mean_drr": 0.004339635372161865,
+      "se_dlogit": 0.8676317930221558,
+      "se_drr": 0.001237961696460843
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.246943473815918,
+      "mean_drr": 0.004149941727519035,
+      "se_dlogit": 0.8903907537460327,
+      "se_drr": 0.0012833080254495144
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.850293159484863,
+      "mean_drr": 0.0040489379316568375,
+      "se_dlogit": 0.8567668199539185,
+      "se_drr": 0.0013365884078666568
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.107285022735596,
+      "mean_drr": 0.002970596542581916,
+      "se_dlogit": 0.8904736638069153,
+      "se_drr": 0.0009157604654319584
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.14208984375,
+      "mean_drr": 0.002764739328995347,
+      "se_dlogit": 0.7946192622184753,
+      "se_drr": 0.0009615150047466159
+    },
+    {
+      "layers": [
+        25,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.573183536529541,
+      "mean_drr": 0.0035197276156395674,
+      "se_dlogit": 0.8357860445976257,
+      "se_drr": 0.0015285752015188336
+    },
+    {
+      "layers": [
+        26,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.883496284484863,
+      "mean_drr": 0.003227981273084879,
+      "se_dlogit": 0.741346001625061,
+      "se_drr": 0.0012471245136111975
+    },
+    {
+      "layers": [
+        27,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.840683460235596,
+      "mean_drr": 0.003072457853704691,
+      "se_dlogit": 0.7385056018829346,
+      "se_drr": 0.0010994782205671072
+    },
+    {
+      "layers": [
+        17,
+        18
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.584629058837891,
+      "mean_drr": 0.006015690974891186,
+      "se_dlogit": 0.8486282229423523,
+      "se_drr": 0.001598004950210452
+    },
+    {
+      "layers": [
+        17,
+        19
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.521543025970459,
+      "mean_drr": 0.006861961912363768,
+      "se_dlogit": 0.8396458625793457,
+      "se_drr": 0.0017686852952465415
+    },
+    {
+      "layers": [
+        17,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.92990255355835,
+      "mean_drr": 0.006943926680833101,
+      "se_dlogit": 0.8710083961486816,
+      "se_drr": 0.0017654787516221404
+    },
+    {
+      "layers": [
+        17,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.280410289764404,
+      "mean_drr": 0.006566254887729883,
+      "se_dlogit": 0.8885225057601929,
+      "se_drr": 0.0016748448833823204
+    },
+    {
+      "layers": [
+        17,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.794668197631836,
+      "mean_drr": 0.00655148271471262,
+      "se_dlogit": 0.8630026578903198,
+      "se_drr": 0.0016810803208500147
+    },
+    {
+      "layers": [
+        17,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.076621055603027,
+      "mean_drr": 0.005057288333773613,
+      "se_dlogit": 0.8944838643074036,
+      "se_drr": 0.0013596541248261929
+    },
+    {
+      "layers": [
+        17,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.094589710235596,
+      "mean_drr": 0.00482643349096179,
+      "se_dlogit": 0.8009132146835327,
+      "se_drr": 0.0013234473299235106
+    },
+    {
+      "layers": [
+        17,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.468886852264404,
+      "mean_drr": 0.004493677522987127,
+      "se_dlogit": 0.8472695350646973,
+      "se_drr": 0.0012765545397996902
+    },
+    {
+      "layers": [
+        17,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.830410003662109,
+      "mean_drr": 0.00441823760047555,
+      "se_dlogit": 0.7485514283180237,
+      "se_drr": 0.001290435204282403
+    },
+    {
+      "layers": [
+        17,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.708456993103027,
+      "mean_drr": 0.004504106938838959,
+      "se_dlogit": 0.7534862756729126,
+      "se_drr": 0.0013413546839728951
+    },
+    {
+      "layers": [
+        18,
+        19
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.540019512176514,
+      "mean_drr": 0.005454512778669596,
+      "se_dlogit": 0.8374360203742981,
+      "se_drr": 0.0014887002762407064
+    },
+    {
+      "layers": [
+        18,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.93191385269165,
+      "mean_drr": 0.0057047270238399506,
+      "se_dlogit": 0.8701537847518921,
+      "se_drr": 0.0015033520758152008
+    },
+    {
+      "layers": [
+        18,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.273241996765137,
+      "mean_drr": 0.005424048751592636,
+      "se_dlogit": 0.8884907960891724,
+      "se_drr": 0.0014392624143511057
+    },
+    {
+      "layers": [
+        18,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.810370922088623,
+      "mean_drr": 0.0055136666633188725,
+      "se_dlogit": 0.8610203862190247,
+      "se_drr": 0.0015184900257736444
+    },
+    {
+      "layers": [
+        18,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.124892711639404,
+      "mean_drr": 0.0045501915737986565,
+      "se_dlogit": 0.8897927403450012,
+      "se_drr": 0.0013219036627560854
+    },
+    {
+      "layers": [
+        18,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.125253677368164,
+      "mean_drr": 0.004480164963752031,
+      "se_dlogit": 0.7977988123893738,
+      "se_drr": 0.0013241919223219156
+    },
+    {
+      "layers": [
+        18,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.488574028015137,
+      "mean_drr": 0.0037850323133170605,
+      "se_dlogit": 0.8448624610900879,
+      "se_drr": 0.0011197301791980863
+    },
+    {
+      "layers": [
+        18,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.843437671661377,
+      "mean_drr": 0.0037048133090138435,
+      "se_dlogit": 0.7465984225273132,
+      "se_drr": 0.0011421821545809507
+    },
+    {
+      "layers": [
+        18,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.752129077911377,
+      "mean_drr": 0.0038531955797225237,
+      "se_dlogit": 0.7488323450088501,
+      "se_drr": 0.001182568958029151
+    },
+    {
+      "layers": [
+        19,
+        20
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.90646505355835,
+      "mean_drr": 0.004946195054799318,
+      "se_dlogit": 0.8722683787345886,
+      "se_drr": 0.0013490024721249938
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.235292911529541,
+      "mean_drr": 0.00508099002763629,
+      "se_dlogit": 0.891829788684845,
+      "se_drr": 0.0013766235206276178
+    },
+    {
+      "layers": [
+        19,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.784570217132568,
+      "mean_drr": 0.0049243103712797165,
+      "se_dlogit": 0.8633080720901489,
+      "se_drr": 0.0013356495182961226
+    },
+    {
+      "layers": [
+        19,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.112324237823486,
+      "mean_drr": 0.004212097264826298,
+      "se_dlogit": 0.8912161588668823,
+      "se_drr": 0.001226303051225841
+    },
+    {
+      "layers": [
+        19,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.104668140411377,
+      "mean_drr": 0.004214184358716011,
+      "se_dlogit": 0.7998195886611938,
+      "se_drr": 0.001235844916664064
+    },
+    {
+      "layers": [
+        19,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.454550743103027,
+      "mean_drr": 0.0037006735801696777,
+      "se_dlogit": 0.8480232954025269,
+      "se_drr": 0.0010982109233736992
+    },
+    {
+      "layers": [
+        19,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.794238090515137,
+      "mean_drr": 0.0036456980742514133,
+      "se_dlogit": 0.751042366027832,
+      "se_drr": 0.0011563390726223588
+    },
+    {
+      "layers": [
+        19,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.722089767456055,
+      "mean_drr": 0.0037809638306498528,
+      "se_dlogit": 0.7514064908027649,
+      "se_drr": 0.0011751411948353052
+    },
+    {
+      "layers": [
+        20,
+        21
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.269882678985596,
+      "mean_drr": 0.004453927744179964,
+      "se_dlogit": 0.8883781433105469,
+      "se_drr": 0.001309910323470831
+    },
+    {
+      "layers": [
+        20,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.839785099029541,
+      "mean_drr": 0.004236230626702309,
+      "se_dlogit": 0.8582326173782349,
+      "se_drr": 0.0012039951980113983
+    },
+    {
+      "layers": [
+        20,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.18710470199585,
+      "mean_drr": 0.003548656590282917,
+      "se_dlogit": 0.8846653699874878,
+      "se_drr": 0.0010632817866280675
+    },
+    {
+      "layers": [
+        20,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.181074142456055,
+      "mean_drr": 0.003666815347969532,
+      "se_dlogit": 0.7931967973709106,
+      "se_drr": 0.0011403728276491165
+    },
+    {
+      "layers": [
+        20,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.535175800323486,
+      "mean_drr": 0.0032719201408326626,
+      "se_dlogit": 0.8408907651901245,
+      "se_drr": 0.0009849353227764368
+    },
+    {
+      "layers": [
+        20,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.859941482543945,
+      "mean_drr": 0.0032835910096764565,
+      "se_dlogit": 0.7452694177627563,
+      "se_drr": 0.001041916199028492
+    },
+    {
+      "layers": [
+        20,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.812831878662109,
+      "mean_drr": 0.003310763742774725,
+      "se_dlogit": 0.7434936165809631,
+      "se_drr": 0.0010393501725047827
+    },
+    {
+      "layers": [
+        21,
+        22
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.830878734588623,
+      "mean_drr": 0.004222828429192305,
+      "se_dlogit": 0.8589147329330444,
+      "se_drr": 0.0012979621533304453
+    },
+    {
+      "layers": [
+        21,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.154980659484863,
+      "mean_drr": 0.003600361756980419,
+      "se_dlogit": 0.8872963190078735,
+      "se_drr": 0.0011436326894909143
+    },
+    {
+      "layers": [
+        21,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.150761604309082,
+      "mean_drr": 0.003590549807995558,
+      "se_dlogit": 0.7956684827804565,
+      "se_drr": 0.001140520442277193
+    },
+    {
+      "layers": [
+        21,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.510332107543945,
+      "mean_drr": 0.0032573342323303223,
+      "se_dlogit": 0.8429228067398071,
+      "se_drr": 0.0010224010329693556
+    },
+    {
+      "layers": [
+        21,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.827226638793945,
+      "mean_drr": 0.003341104369610548,
+      "se_dlogit": 0.7478035688400269,
+      "se_drr": 0.0011258553713560104
+    },
+    {
+      "layers": [
+        21,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.788535118103027,
+      "mean_drr": 0.0036765492986887693,
+      "se_dlogit": 0.7454141974449158,
+      "se_drr": 0.0012639487395063043
+    },
+    {
+      "layers": [
+        22,
+        23
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -6.150478363037109,
+      "mean_drr": 0.0034912058617919683,
+      "se_dlogit": 0.8873040080070496,
+      "se_drr": 0.0011605591280385852
+    },
+    {
+      "layers": [
+        22,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.157167911529541,
+      "mean_drr": 0.0034183047246187925,
+      "se_dlogit": 0.7945738434791565,
+      "se_drr": 0.0011778983753174543
+    },
+    {
+      "layers": [
+        22,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.515917778015137,
+      "mean_drr": 0.002999558113515377,
+      "se_dlogit": 0.841832160949707,
+      "se_drr": 0.0009787353919818997
+    },
+    {
+      "layers": [
+        22,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.81591796875,
+      "mean_drr": 0.0032315044663846493,
+      "se_dlogit": 0.7482147812843323,
+      "se_drr": 0.0011671873508021235
+    },
+    {
+      "layers": [
+        22,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.810136795043945,
+      "mean_drr": 0.003381292801350355,
+      "se_dlogit": 0.7428678274154663,
+      "se_drr": 0.0011546594323590398
+    },
+    {
+      "layers": [
+        23,
+        24
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.122793197631836,
+      "mean_drr": 0.002994602546095848,
+      "se_dlogit": 0.7970308065414429,
+      "se_drr": 0.0009482982568442822
+    },
+    {
+      "layers": [
+        23,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.487324237823486,
+      "mean_drr": 0.0029013026505708694,
+      "se_dlogit": 0.8438692092895508,
+      "se_drr": 0.0009407773613929749
+    },
+    {
+      "layers": [
+        23,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.80294942855835,
+      "mean_drr": 0.0029449001885950565,
+      "se_dlogit": 0.7487985491752625,
+      "se_drr": 0.0010326544288545847
+    },
+    {
+      "layers": [
+        23,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.80099630355835,
+      "mean_drr": 0.003181855659931898,
+      "se_dlogit": 0.7432311773300171,
+      "se_drr": 0.0010825337376445532
+    },
+    {
+      "layers": [
+        24,
+        25
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -5.51123046875,
+      "mean_drr": 0.002672708360478282,
+      "se_dlogit": 0.8412887454032898,
+      "se_drr": 0.0009734512423165143
+    },
+    {
+      "layers": [
+        24,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.802324295043945,
+      "mean_drr": 0.0030171021353453398,
+      "se_dlogit": 0.7483042478561401,
+      "se_drr": 0.0011675218120217323
+    },
+    {
+      "layers": [
+        24,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.816464900970459,
+      "mean_drr": 0.0029160541016608477,
+      "se_dlogit": 0.7412599325180054,
+      "se_drr": 0.001029066857881844
+    },
+    {
+      "layers": [
+        25,
+        26
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.872168064117432,
+      "mean_drr": 0.0035975927021354437,
+      "se_dlogit": 0.7423008680343628,
+      "se_drr": 0.0015738520305603743
+    },
+    {
+      "layers": [
+        25,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.875370979309082,
+      "mean_drr": 0.0031101417262107134,
+      "se_dlogit": 0.7363671064376831,
+      "se_drr": 0.0010656544473022223
+    },
+    {
+      "layers": [
+        26,
+        27
+      ],
+      "decode_accuracy": 0.0,
+      "mean_dlogit": -4.896777153015137,
+      "mean_drr": 0.003227227833122015,
+      "se_dlogit": 0.7347829341888428,
+      "se_drr": 0.001095389248803258
+    }
+  ],
+  "test_canonical_first": [
+    {
+      "layers": [
+        17,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.310727596282959,
+      "se_dlogit": 0.4194718897342682,
+      "mean_drr": 0.005142771173268557,
+      "se_drr": 0.0014824169920757413,
+      "mean_rr": 0.009282645769417286,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.016552925109863,
+      "se_dlogit": 0.4408281445503235,
+      "mean_drr": 0.00490164291113615,
+      "se_drr": 0.0015220553614199162,
+      "mean_rr": 0.009041517041623592,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.7083740234375,
+      "se_dlogit": 0.43405985832214355,
+      "mean_drr": 0.004888393450528383,
+      "se_drr": 0.0014732511481270194,
+      "mean_rr": 0.009028268046677113,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.549961090087891,
+      "se_dlogit": 0.4266122877597809,
+      "mean_drr": 0.004616370424628258,
+      "se_drr": 0.0015553205739706755,
+      "mean_rr": 0.0087562445551157,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.364394664764404,
+      "se_dlogit": 0.4233725965023041,
+      "mean_drr": 0.004300524480640888,
+      "se_drr": 0.0014813460875302553,
+      "mean_rr": 0.00844039861112833,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        17
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.303227424621582,
+      "se_dlogit": 0.41439199447631836,
+      "mean_drr": 0.00414320407435298,
+      "se_drr": 0.0014373508747667074,
+      "mean_rr": 0.008283079601824284,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.703118801116943,
+      "se_dlogit": 0.4338354170322418,
+      "mean_drr": 0.003906472120434046,
+      "se_drr": 0.0014556251699104905,
+      "mean_rr": 0.008046346716582775,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.32589864730835,
+      "se_dlogit": 0.41833409667015076,
+      "mean_drr": 0.003867232473567128,
+      "se_drr": 0.0014493921771645546,
+      "mean_rr": 0.008007106371223927,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.000749588012695,
+      "se_dlogit": 0.4410313665866852,
+      "mean_drr": 0.0038264316972345114,
+      "se_drr": 0.001494957716204226,
+      "mean_rr": 0.007966306060552597,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.5481486320495605,
+      "se_dlogit": 0.4262658953666687,
+      "mean_drr": 0.0038003665395081043,
+      "se_drr": 0.0015017595142126083,
+      "mean_rr": 0.007940241135656834,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.978571891784668,
+      "se_dlogit": 0.4417814612388611,
+      "mean_drr": 0.0034632100723683834,
+      "se_drr": 0.0014660130254924297,
+      "mean_rr": 0.0076030851341784,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        18
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.383969783782959,
+      "se_dlogit": 0.4220890998840332,
+      "mean_drr": 0.0033658831380307674,
+      "se_drr": 0.0014627620112150908,
+      "mean_rr": 0.007505758199840784,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.316943168640137,
+      "se_dlogit": 0.4185546934604645,
+      "mean_drr": 0.003230118425562978,
+      "se_drr": 0.0014397171325981617,
+      "mean_rr": 0.007369993254542351,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.753330230712891,
+      "se_dlogit": 0.43150654435157776,
+      "mean_drr": 0.0027293351013213396,
+      "se_drr": 0.00140697683673352,
+      "mean_rr": 0.006869209464639425,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.00692892074585,
+      "se_dlogit": 0.4404512047767639,
+      "mean_drr": 0.002452637068927288,
+      "se_drr": 0.0014382904628291726,
+      "mean_rr": 0.006592511665076017,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.623032093048096,
+      "se_dlogit": 0.42272353172302246,
+      "mean_drr": 0.0021577507723122835,
+      "se_drr": 0.0014024680713191628,
+      "mean_rr": 0.006297625135630369,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.811723709106445,
+      "se_dlogit": 0.4369330406188965,
+      "mean_drr": 0.0016093534650281072,
+      "se_drr": 0.0013911377172917128,
+      "mean_rr": 0.005749227944761515,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -4.8539533615112305,
+      "se_dlogit": 0.3905539810657501,
+      "mean_drr": 0.0012813478242605925,
+      "se_drr": 0.0013756989501416683,
+      "mean_rr": 0.0054212226532399654,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        25,
+        25
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.271000862121582,
+      "se_dlogit": 0.4088708758354187,
+      "mean_drr": 0.0012218216434121132,
+      "se_drr": 0.0013767072232440114,
+      "mean_rr": 0.00536169670522213,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        26,
+        26
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -4.605061054229736,
+      "se_dlogit": 0.363522469997406,
+      "mean_drr": 0.0011024363338947296,
+      "se_drr": 0.0013275372330099344,
+      "mean_rr": 0.005242310930043459,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        27,
+        27
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -4.558081150054932,
+      "se_dlogit": 0.3668905198574066,
+      "mean_drr": 0.000993506284430623,
+      "se_drr": 0.0012704904656857252,
+      "mean_rr": 0.005133381113409996,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    }
+  ],
+  "test_canonical_last": [
+    {
+      "layers": [
+        17,
+        17
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -9.992288589477539,
+      "se_dlogit": 0.25775837898254395,
+      "mean_drr": -0.00365769537165761,
+      "se_drr": 0.0015140518080443144,
+      "mean_rr": 0.0004821794864255935,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "if"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "if"
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.57496452331543,
+      "se_dlogit": 0.2543310225009918,
+      "mean_drr": -0.0037291955668479204,
+      "se_drr": 0.0015137966256588697,
+      "mean_rr": 0.00041067914571613073,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.57496452331543,
+      "se_dlogit": 0.2543310225009918,
+      "mean_drr": -0.0037291955668479204,
+      "se_drr": 0.0015137966256588697,
+      "mean_rr": 0.00041067914571613073,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.57496452331543,
+      "se_dlogit": 0.2543310225009918,
+      "mean_drr": -0.0037291955668479204,
+      "se_drr": 0.0015137966256588697,
+      "mean_rr": 0.00041067914571613073,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.57496452331543,
+      "se_dlogit": 0.2543310225009918,
+      "mean_drr": -0.0037291955668479204,
+      "se_drr": 0.0015137966256588697,
+      "mean_rr": 0.00041067914571613073,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        18
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -10.286587715148926,
+      "se_dlogit": 0.255537211894989,
+      "mean_drr": -0.0037351595237851143,
+      "se_drr": 0.0015133435372263193,
+      "mean_rr": 0.0004047150141559541,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "if"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -10.286587715148926,
+      "se_dlogit": 0.255537211894989,
+      "mean_drr": -0.0037351595237851143,
+      "se_drr": 0.0015133435372263193,
+      "mean_rr": 0.0004047150141559541,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "if"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -10.506274223327637,
+      "se_dlogit": 0.24622198939323425,
+      "mean_drr": -0.0037502506747841835,
+      "se_drr": 0.001512975082732737,
+      "mean_rr": 0.000389624125091359,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -10.506274223327637,
+      "se_dlogit": 0.24622198939323425,
+      "mean_drr": -0.0037502506747841835,
+      "se_drr": 0.001512975082732737,
+      "mean_rr": 0.000389624125091359,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -10.506274223327637,
+      "se_dlogit": 0.24622198939323425,
+      "mean_drr": -0.0037502506747841835,
+      "se_drr": 0.001512975082732737,
+      "mean_rr": 0.000389624125091359,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.132040977478027,
+      "se_dlogit": 0.2514438331127167,
+      "mean_drr": -0.0037698722444474697,
+      "se_drr": 0.0015129048842936754,
+      "mean_rr": 0.0003700023517012596,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.132040977478027,
+      "se_dlogit": 0.2514438331127167,
+      "mean_drr": -0.0037698722444474697,
+      "se_drr": 0.0015129048842936754,
+      "mean_rr": 0.0003700023517012596,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.132040977478027,
+      "se_dlogit": 0.2514438331127167,
+      "mean_drr": -0.0037698722444474697,
+      "se_drr": 0.0015129048842936754,
+      "mean_rr": 0.0003700023517012596,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.51087760925293,
+      "se_dlogit": 0.2338314801454544,
+      "mean_drr": -0.003792527597397566,
+      "se_drr": 0.0015130608808249235,
+      "mean_rr": 0.0003473471151664853,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.51087760925293,
+      "se_dlogit": 0.2338314801454544,
+      "mean_drr": -0.003792527597397566,
+      "se_drr": 0.0015130608808249235,
+      "mean_rr": 0.0003473471151664853,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.51087760925293,
+      "se_dlogit": 0.2338314801454544,
+      "mean_drr": -0.003792527597397566,
+      "se_drr": 0.0015130608808249235,
+      "mean_rr": 0.0003473471151664853,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.716509819030762,
+      "se_dlogit": 0.19528847932815552,
+      "mean_drr": -0.003804333508014679,
+      "se_drr": 0.001512704649940133,
+      "mean_rr": 0.000335541000822559,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -12.63648796081543,
+      "se_dlogit": 0.21977226436138153,
+      "mean_drr": -0.0038208779878914356,
+      "se_drr": 0.001512737711891532,
+      "mean_rr": 0.00031899672467261553,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        26,
+        26
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.236050605773926,
+      "se_dlogit": 0.18975204229354858,
+      "mean_drr": -0.0038597106467932463,
+      "se_drr": 0.001512122224085033,
+      "mean_rr": 0.00028016456053592265,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        25,
+        25
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.935690879821777,
+      "se_dlogit": 0.20417749881744385,
+      "mean_drr": -0.003864963073283434,
+      "se_drr": 0.0015119895106181502,
+      "mean_rr": 0.0002749118139036,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "if"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "if"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    },
+    {
+      "layers": [
+        27,
+        27
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -11.624855995178223,
+      "se_dlogit": 0.1848752200603485,
+      "mean_drr": -0.003962607588618994,
+      "se_drr": 0.0015115051064640284,
+      "mean_rr": 0.00017726756050251424,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "the"
+        },
+        {
+          "gold": "outstanding",
+          "pred": "the"
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "the"
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "the"
+        }
+      ]
+    }
+  ],
+  "test_paraphrase_mean_first": [
+    {
+      "layers": [
+        17,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.6635627746582031,
+      "se_dlogit": 0.21656303107738495,
+      "mean_drr": 0.004882741719484329,
+      "se_drr": 0.0014128255425021052,
+      "mean_rr": 0.00902261771261692,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.4015344381332397,
+      "se_dlogit": 0.21332947909832,
+      "mean_drr": 0.004817990120500326,
+      "se_drr": 0.001358250854536891,
+      "mean_rr": 0.008957864716649055,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.3057283163070679,
+      "se_dlogit": 0.21298055350780487,
+      "mean_drr": 0.0048175835981965065,
+      "se_drr": 0.0014130397466942668,
+      "mean_rr": 0.008957458660006523,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.4005868434906006,
+      "se_dlogit": 0.18982689082622528,
+      "mean_drr": 0.004332140553742647,
+      "se_drr": 0.0013980462681502104,
+      "mean_rr": 0.008472014218568802,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.481477975845337,
+      "se_dlogit": 0.22467175126075745,
+      "mean_drr": 0.004279458895325661,
+      "se_drr": 0.0013427612138912082,
+      "mean_rr": 0.008419333957135677,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        17
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.0802948474884033,
+      "se_dlogit": 0.21000786125659943,
+      "mean_drr": 0.004022488370537758,
+      "se_drr": 0.0013161313254386187,
+      "mean_rr": 0.0081623625010252,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.6214485168457031,
+      "se_dlogit": 0.21692371368408203,
+      "mean_drr": 0.00385973509401083,
+      "se_drr": 0.0013373924884945154,
+      "mean_rr": 0.007999610155820847,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.30253005027771,
+      "se_dlogit": 0.21204844117164612,
+      "mean_drr": 0.0037153558805584908,
+      "se_drr": 0.0013320294674485922,
+      "mean_rr": 0.007855229079723358,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.3948352336883545,
+      "se_dlogit": 0.21255917847156525,
+      "mean_drr": 0.003623101394623518,
+      "se_drr": 0.0013466632226482034,
+      "mean_rr": 0.00776297552511096,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.3585946559906006,
+      "se_dlogit": 0.19016511738300323,
+      "mean_drr": 0.003447136841714382,
+      "se_drr": 0.0013682784046977758,
+      "mean_rr": 0.0075870114378631115,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        18
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.4947006702423096,
+      "se_dlogit": 0.22303542494773865,
+      "mean_drr": 0.0031368040945380926,
+      "se_drr": 0.0012841795105487108,
+      "mean_rr": 0.007276678457856178,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.5941681861877441,
+      "se_dlogit": 0.21740922331809998,
+      "mean_drr": 0.0029827458783984184,
+      "se_drr": 0.0012983388733118773,
+      "mean_rr": 0.007122620474547148,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.4189220666885376,
+      "se_dlogit": 0.21127839386463165,
+      "mean_drr": 0.002920872066169977,
+      "se_drr": 0.0013059665216132998,
+      "mean_rr": 0.007060747127979994,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": ","
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.6077522039413452,
+      "se_dlogit": 0.2159532606601715,
+      "mean_drr": 0.002350815339013934,
+      "se_drr": 0.0011302632046863437,
+      "mean_rr": 0.006490690167993307,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.3864558935165405,
+      "se_dlogit": 0.20811228454113007,
+      "mean_drr": 0.002045868430286646,
+      "se_drr": 0.0013289724010974169,
+      "mean_rr": 0.006185742560774088,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "the"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "the"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.2085200548171997,
+      "se_dlogit": 0.19258299469947815,
+      "mean_drr": 0.0017815715400502086,
+      "se_drr": 0.0012455260148271918,
+      "mean_rr": 0.00592144625261426,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.3280404806137085,
+      "se_dlogit": 0.1890457272529602,
+      "mean_drr": 0.0016974661266431212,
+      "se_drr": 0.0012126482324674726,
+      "mean_rr": 0.005837340839207172,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -0.69732666015625,
+      "se_dlogit": 0.1674928367137909,
+      "mean_drr": 0.0016443217173218727,
+      "se_drr": 0.001067575765773654,
+      "mean_rr": 0.005784196313470602,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        25,
+        25
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.2699227333068848,
+      "se_dlogit": 0.1901969462633133,
+      "mean_drr": 0.0012796968221664429,
+      "se_drr": 0.001363858813419938,
+      "mean_rr": 0.005419571418315172,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        27,
+        27
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.1942535638809204,
+      "se_dlogit": 0.18739035725593567,
+      "mean_drr": 0.0009823510190472007,
+      "se_drr": 0.0012281221570447087,
+      "mean_rr": 0.005122225731611252,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        26,
+        26
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -1.4461082220077515,
+      "se_dlogit": 0.19162781536579132,
+      "mean_drr": 0.0009066379279829562,
+      "se_drr": 0.0013157569337636232,
+      "mean_rr": 0.005046512465924025,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    }
+  ],
+  "test_mismatch_first": [
+    {
+      "layers": [
+        17,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.554624080657959,
+      "se_dlogit": 0.4818876385688782,
+      "mean_drr": 0.003099285066127777,
+      "se_drr": 0.0015529128722846508,
+      "mean_rr": 0.007239160593599081,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.234975814819336,
+      "se_dlogit": 0.4671802520751953,
+      "mean_drr": 0.0030943744350224733,
+      "se_drr": 0.0015478600980713964,
+      "mean_rr": 0.007234249264001846,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.581791877746582,
+      "se_dlogit": 0.48869338631629944,
+      "mean_drr": 0.002964683109894395,
+      "se_drr": 0.00154401536565274,
+      "mean_rr": 0.007104557938873768,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.575571060180664,
+      "se_dlogit": 0.48688212037086487,
+      "mean_drr": 0.0028910404071211815,
+      "se_drr": 0.0015638027107343078,
+      "mean_rr": 0.007030915003269911,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.603530406951904,
+      "se_dlogit": 0.48539504408836365,
+      "mean_drr": 0.002767544472590089,
+      "se_drr": 0.0015314394840970635,
+      "mean_rr": 0.0069074188359081745,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        17
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.285942554473877,
+      "se_dlogit": 0.4703037142753601,
+      "mean_drr": 0.0027542083989828825,
+      "se_drr": 0.0015845777234062552,
+      "mean_rr": 0.006894083693623543,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        19
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.260776519775391,
+      "se_dlogit": 0.465751975774765,
+      "mean_drr": 0.002745067235082388,
+      "se_drr": 0.0015557813458144665,
+      "mean_rr": 0.006884941831231117,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        20
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.58144998550415,
+      "se_dlogit": 0.4804340898990631,
+      "mean_drr": 0.0027268200647085905,
+      "se_drr": 0.0015698823845013976,
+      "mean_rr": 0.0068666948936879635,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        22
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.613120079040527,
+      "se_dlogit": 0.48704856634140015,
+      "mean_drr": 0.0026900034863501787,
+      "se_drr": 0.0015533065889030695,
+      "mean_rr": 0.006829878315329552,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        17,
+        18
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.379467964172363,
+      "se_dlogit": 0.475314199924469,
+      "mean_drr": 0.002658131066709757,
+      "se_drr": 0.0014649007935076952,
+      "mean_rr": 0.0067980061285197735,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "and"
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        21
+      ],
+      "kind": "pair",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.575761795043945,
+      "se_dlogit": 0.4865339696407318,
+      "mean_drr": 0.0025624502450227737,
+      "se_drr": 0.0015315230702981353,
+      "mean_rr": 0.00670232530683279,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        19,
+        19
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.244609355926514,
+      "se_dlogit": 0.4663993716239929,
+      "mean_drr": 0.0024734234903007746,
+      "se_drr": 0.0015464117750525475,
+      "mean_rr": 0.006613298784941435,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        18,
+        18
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.405112266540527,
+      "se_dlogit": 0.47390684485435486,
+      "mean_drr": 0.0024609218817204237,
+      "se_drr": 0.0015687395352870226,
+      "mean_rr": 0.006600796710699797,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": ""
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": ""
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        23,
+        23
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.831318378448486,
+      "se_dlogit": 0.4888778328895569,
+      "mean_drr": 0.002349838148802519,
+      "se_drr": 0.0012254442553967237,
+      "mean_rr": 0.006489712744951248,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        20,
+        20
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.637749195098877,
+      "se_dlogit": 0.4779200553894043,
+      "mean_drr": 0.0022517768666148186,
+      "se_drr": 0.001519087003543973,
+      "mean_rr": 0.006391651462763548,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        22,
+        22
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.703417778015137,
+      "se_dlogit": 0.482977956533432,
+      "mean_drr": 0.002187127713114023,
+      "se_drr": 0.0014464643318206072,
+      "mean_rr": 0.00632700277492404,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        21,
+        21
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.650478363037109,
+      "se_dlogit": 0.4832680821418762,
+      "mean_drr": 0.0021627102978527546,
+      "se_drr": 0.001514721428975463,
+      "mean_rr": 0.006302584894001484,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        24,
+        24
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.505568981170654,
+      "se_dlogit": 0.46710437536239624,
+      "mean_drr": 0.001850066357292235,
+      "se_drr": 0.0012941316235810518,
+      "mean_rr": 0.005989940837025642,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": ","
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        26,
+        26
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.808271408081055,
+      "se_dlogit": 0.47336921095848083,
+      "mean_drr": 0.0016230971086770296,
+      "se_drr": 0.001424681395292282,
+      "mean_rr": 0.00576297240331769,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "tips"
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        25,
+        25
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -6.950766563415527,
+      "se_dlogit": 0.4807375371456146,
+      "mean_drr": 0.001592545653693378,
+      "se_drr": 0.0014355399180203676,
+      "mean_rr": 0.005732419900596142,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "tips"
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    },
+    {
+      "layers": [
+        27,
+        27
+      ],
+      "kind": "single",
+      "decode_accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.009512640599680667
+      ],
+      "n": 400,
+      "n_correct": 0,
+      "mean_dlogit": -5.426870346069336,
+      "se_dlogit": 0.4164941906929016,
+      "mean_drr": 0.0012513533001765609,
+      "se_drr": 0.001287797000259161,
+      "mean_rr": 0.005391228012740612,
+      "examples": [
+        {
+          "gold": "eager",
+          "pred": "to"
+        },
+        {
+          "gold": "outstanding",
+          "pred": ","
+        },
+        {
+          "gold": "ancient",
+          "pred": "repeat"
+        },
+        {
+          "gold": "pragmatic",
+          "pred": "tips"
+        },
+        {
+          "gold": "distribute",
+          "pred": "repeat"
+        },
+        {
+          "gold": "unfair",
+          "pred": "ly"
+        }
+      ]
+    }
+  ],
+  "seconds": 181.0
+}

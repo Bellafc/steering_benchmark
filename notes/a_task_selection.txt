@@ -1,0 +1,32 @@
+反义词和英译法都在 Todd 的任务清单里。已经跑完的两次用的是同一套做法：直接替换最后一个 token 的 residual，不是把向量加到 residual 上。
+
+Todd 2024 的 function vector 是逐个 attention head 做因果贡献再聚合，工程量更大。我们这两次没有用那个方法。结果文件里的协议是 Hendel 2023：
+
+1. 做 5-shot 提示，格式是「词 : 词」。
+2. 取提示最后一个 token（冒号）在某一层的 residual，对 100 组示例取平均。这个平均值就是任务向量。
+3. 在完全没有示例的新题上，把同一个位置的 residual 整段换成这个向量，再看下一个 token 对不对。
+4. 打乱对照：同一批输入，把输出随机对调，再抽一个向量。用来确认起作用的是正确的输入输出对应，而不只是 few-shot 这个格式。
+5. 同时报告零样本、任务向量、打乱向量、真 5-shot。
+
+反义词的测试题对得上 data/a_icl/todd/antonym.json。英译法用的是 data/a_icl/todd/english-french.json。这两项 Hendel 的文章里也有。
+
+还能做的 Todd 任务。下面的「可用题对」是用 Olmo 分词器筛过的：输出加上前导空格之后必须正好是一个 token，这样下一 token 准确率才有意义。
+
+任务                    文件                              可用题对    说明
+synonym 同义词          todd/synonym.json                 2506       和反义词一样是词义关系。题量够，可以按同样的 400 题测试。
+english-spanish 英译西  todd/english-spanish.json          901       和英译法一样是翻译，用来看翻译这个规律是否重复。题量够 400 题测试。
+present-past 现在→过去  todd/present-past.json             281       词形变化。Hendel 和 Todd 都有。不够 400 题，测试集约 190。
+next_item 下一项        todd/next_item.json                173       序列里的下一项。题量更小。
+singular-plural 单→复   todd/singular-plural.json          111       词形变化。题量更小。
+country-capital 国家首都 todd/country-capital.json          51       太少，和 400 题的结果不好比。
+capitalize 大小写       todd/capitalize.json                 0       输出在这个分词器里不是单个 token。
+word_length 词长        todd/word_length.json                0       输出不是单个 token。
+
+现在正在跑的三个是：
+- synonym（同义词）
+- english-spanish（英译西）
+- present-past（现在式到过去式）
+
+方法与反义词、英译法相同：5-shot，最后一个 token 的 residual 直接替换。一个模型跑完这三个任务再换下一个。顺序是 Base、SFT、DPO、RLVR、Olmo-3.1。
+
+选这三个的原因：同义词最接近反义词，英译西最接近英译法，现在式到过去式换成另一种操作（词形变化）。如果规律一样，应该看到 base 上任务向量明显有效，后训练之后向量效果变弱但还能从 base 迁过去，5-shot 本身差不多。

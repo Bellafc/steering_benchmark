@@ -1,0 +1,96 @@
+[2026-09-28T14:39:53+00:00] START pid 7794
+[14:39:55] loading /dev/shm/olmo-run
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:00<00:10,  1.19it/s]Loading checkpoint shards:  14%|█▍        | 2/14 [00:01<00:10,  1.16it/s]Loading checkpoint shards:  21%|██▏       | 3/14 [00:02<00:09,  1.21it/s]Loading checkpoint shards:  29%|██▊       | 4/14 [00:03<00:08,  1.24it/s]Loading checkpoint shards:  36%|███▌      | 5/14 [00:04<00:07,  1.25it/s]Loading checkpoint shards:  43%|████▎     | 6/14 [00:04<00:06,  1.24it/s]Loading checkpoint shards:  50%|█████     | 7/14 [00:05<00:05,  1.25it/s]Loading checkpoint shards:  57%|█████▋    | 8/14 [00:06<00:04,  1.30it/s]Loading checkpoint shards:  64%|██████▍   | 9/14 [00:07<00:03,  1.31it/s]Loading checkpoint shards:  71%|███████▏  | 10/14 [00:07<00:02,  1.34it/s]Loading checkpoint shards:  79%|███████▊  | 11/14 [00:08<00:02,  1.31it/s]Loading checkpoint shards:  86%|████████▌ | 12/14 [00:09<00:01,  1.30it/s]Loading checkpoint shards:  93%|█████████▎| 13/14 [00:10<00:00,  1.28it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:10<00:00,  1.68it/s]Loading checkpoint shards: 100%|██████████| 14/14 [00:10<00:00,  1.35it/s]
+[14:40:06] === antonym base window 14-24 prior 19 dev 99 test 400 ===
+[14:40:06] cache instruction, paraphrases, mismatch
+[14:40:07] unpatched query baseline
+[14:40:09] unpatched test acc 0.003
+[14:40:14]   dev 10/66 last 23+23 drr 0.004
+[14:40:19]   dev 20/66 last 14+23 drr 0.007
+[14:40:24]   dev 30/66 last 15+24 drr 0.008
+[14:40:28]   dev 40/66 last 17+19 drr 0.009
+[14:40:33]   dev 50/66 last 18+23 drr 0.006
+[14:40:38]   dev 60/66 last 20+24 drr 0.006
+[14:40:41]   dev 66/66 last 23+24 drr 0.005
+[14:40:41] test: canonical instruction, both token sites
+[14:41:18]   test canon first best [16, 19] acc 0.003 drr 0.013
+[14:41:54]   test canon last best [18, 18] acc 0.000 drr -0.008
+[14:41:54] test: mean of four paraphrases, and the repeat-word control, first token
+[14:42:30]   test paraphrase_mean first best [14, 14] acc 0.003 drr 0.008
+[14:43:07]   test mismatch first best [15, 19] acc 0.003 drr 0.010
+[14:43:07] wrote /workspace/data/a_icl/results/iv_patch/antonym_base.json edge=True
+[14:43:07] === synonym base window 17-27 prior 22 dev 100 test 400 ===
+[14:43:07] cache instruction, paraphrases, mismatch
+[14:43:07] unpatched query baseline
+[14:43:09] unpatched test acc 0.000
+[14:43:14]   dev 10/66 last 26+26 drr 0.003
+[14:43:19]   dev 20/66 last 17+26 drr 0.004
+[14:43:24]   dev 30/66 last 18+27 drr 0.004
+[14:43:28]   dev 40/66 last 20+22 drr 0.004
+[14:43:33]   dev 50/66 last 21+26 drr 0.003
+[14:43:38]   dev 60/66 last 23+27 drr 0.003
+[14:43:41]   dev 66/66 last 26+27 drr 0.003
+[14:43:41] test: canonical instruction, both token sites
+[14:44:18]   test canon first best [17, 19] acc 0.000 drr 0.005
+[14:44:54]   test canon last best [17, 17] acc 0.000 drr -0.004
+[14:44:54] test: mean of four paraphrases, and the repeat-word control, first token
+[14:45:31]   test paraphrase_mean first best [17, 21] acc 0.000 drr 0.005
+[14:46:08]   test mismatch first best [17, 20] acc 0.000 drr 0.003
+[14:46:08] wrote /workspace/data/a_icl/results/iv_patch/synonym_base.json edge=True
+[14:46:08] === english-french base window 14-24 prior 19 dev 100 test 400 ===
+[14:46:08] cache instruction, paraphrases, mismatch
+[14:46:08] unpatched query baseline
+[14:46:10] unpatched test acc 0.000
+[14:46:15]   dev 10/66 last 23+23 drr -0.000
+[14:46:19]   dev 20/66 last 14+23 drr -0.000
+[14:46:24]   dev 30/66 last 15+24 drr -0.000
+[14:46:29]   dev 40/66 last 17+19 drr -0.000
+[14:46:33]   dev 50/66 last 18+23 drr -0.000
+[14:46:38]   dev 60/66 last 20+24 drr -0.000
+[14:46:40]   dev 66/66 last 23+24 drr -0.000
+[14:46:40] test: canonical instruction, both token sites
+[14:47:16]   test canon first best [15, 19] acc 0.000 drr 0.003
+[14:47:51]   test canon last best [18, 18] acc 0.000 drr -0.001
+[14:47:51] test: mean of four paraphrases, and the repeat-word control, first token
+[14:48:27]   test paraphrase_mean first best [14, 19] acc 0.000 drr 0.003
+[14:49:03]   test mismatch first best [15, 18] acc 0.000 drr 0.001
+[14:49:03] wrote /workspace/data/a_icl/results/iv_patch/english_french_base.json edge=False
+[14:49:03] === english-spanish base window 16-26 prior 21 dev 100 test 400 ===
+[14:49:03] cache instruction, paraphrases, mismatch
+[14:49:03] unpatched query baseline
+[14:49:05] unpatched test acc 0.000
+[14:49:10]   dev 10/66 last 25+25 drr -0.000
+[14:49:15]   dev 20/66 last 16+25 drr 0.000
+[14:49:19]   dev 30/66 last 17+26 drr 0.000
+[14:49:24]   dev 40/66 last 19+21 drr 0.000
+[14:49:29]   dev 50/66 last 20+25 drr -0.000
+[14:49:33]   dev 60/66 last 22+26 drr -0.000
+[14:49:36]   dev 66/66 last 25+26 drr -0.000
+[14:49:36] test: canonical instruction, both token sites
+[14:50:11]   test canon first best [16, 16] acc 0.000 drr 0.004
+[14:50:47]   test canon last best [17, 17] acc 0.000 drr 0.001
+[14:50:47] test: mean of four paraphrases, and the repeat-word control, first token
+[14:51:22]   test paraphrase_mean first best [26, 26] acc 0.000 drr 0.007
+[14:51:58]   test mismatch first best [25, 25] acc 0.000 drr 0.005
+[14:51:58] wrote /workspace/data/a_icl/results/iv_patch/english_spanish_base.json edge=True
+[14:51:58] === present-past base window 19-29 prior 24 dev 40 test 191 ===
+[14:51:58] cache instruction, paraphrases, mismatch
+[14:51:58] unpatched query baseline
+[14:51:59] unpatched test acc 0.000
+[14:52:01]   dev 10/66 last 28+28 drr -0.000
+[14:52:03]   dev 20/66 last 19+28 drr -0.000
+[14:52:05]   dev 30/66 last 20+29 drr -0.000
+[14:52:07]   dev 40/66 last 22+24 drr -0.000
+[14:52:09]   dev 50/66 last 23+28 drr -0.000
+[14:52:10]   dev 60/66 last 25+29 drr -0.000
+[14:52:12]   dev 66/66 last 28+29 drr -0.000
+[14:52:12] test: canonical instruction, both token sites
+[14:52:29]   test canon first best [19, 23] acc 0.000 drr 0.000
+[14:52:46]   test canon last best [19, 19] acc 0.000 drr -0.000
+[14:52:46] test: mean of four paraphrases, and the repeat-word control, first token
+[14:53:03]   test paraphrase_mean first best [19, 23] acc 0.000 drr 0.001
+[14:53:20]   test mismatch first best [19, 29] acc 0.000 drr 0.000
+[14:53:20] wrote /workspace/data/a_icl/results/iv_patch/present_past_base.json edge=True
+[14:53:20] IV_PATCH_DONE
+PIPELINE_DONE

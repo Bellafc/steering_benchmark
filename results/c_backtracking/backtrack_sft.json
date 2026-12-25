@@ -1,0 +1,236 @@
+{
+  "task": "backtracking",
+  "tag": "sft",
+  "model_dir": "/dev/shm/olmo-run",
+  "model": "allenai/Olmo-3-32B-Think-SFT",
+  "use_chat": true,
+  "protocol": "Venhoff 2025 annotated DeepSeek-R1-Distill-Llama-8B traces. Troitskii-style positions: 4 tokens immediately before a backtracking span, minus the same window before other sentence types. Activations are this checkpoint's, teacher-forced on those traces. Think checkpoints generate from the chat template. base_transfer adds the base-model direction at layer 61.",
+  "n_train_traces": 100,
+  "n_val_traces": 40,
+  "n_pos_tokens": 952,
+  "n_neg_tokens": 1848,
+  "best_layer_auc": 59,
+  "best_auc": 0.734883189201355,
+  "causal_layer": 60,
+  "auc_by_layer_stride4": {
+    "0": 0.6545285582542419,
+    "4": 0.6820631623268127,
+    "8": 0.685592532157898,
+    "12": 0.6801556944847107,
+    "16": 0.6749394536018372,
+    "20": 0.6775519251823425,
+    "24": 0.6944031119346619,
+    "28": 0.6943079829216003,
+    "32": 0.7128719687461853,
+    "36": 0.7139186859130859,
+    "40": 0.7144636511802673,
+    "44": 0.7153633236885071,
+    "48": 0.7172794342041016,
+    "52": 0.7257742285728455,
+    "56": 0.7232742309570312,
+    "60": 0.7330319881439209
+  },
+  "logprob_lift_val": {
+    "59": {
+      "delta_onset_logp": 0.10795100317275363,
+      "delta_control_logp": -0.038741927291856104,
+      "score": 0.14669293046460974
+    },
+    "60": {
+      "delta_onset_logp": 0.12263203062129369,
+      "delta_control_logp": -0.040863542359239835,
+      "score": 0.16349557298053352
+    },
+    "58": {
+      "delta_onset_logp": 0.10670221235456057,
+      "delta_control_logp": -0.033993044125411265,
+      "score": 0.14069525647997183
+    },
+    "52": {
+      "delta_onset_logp": 0.056737964556209386,
+      "delta_control_logp": -0.03308106254921839,
+      "score": 0.08981902710542777
+    }
+  },
+  "alpha": 5.0,
+  "diff_norm_causal_layer": 15.215668678283691,
+  "heldout_logprob": {
+    "baseline_onset": -1.2052349231930242,
+    "plus_onset": -1.3474662316859596,
+    "minus_onset": -3.4847211125824185,
+    "baseline_control": -1.4116264048145977,
+    "plus_control": -3.224069746123289,
+    "minus_control": -2.111474028842839,
+    "delta_onset_plus": -0.14223130849293542,
+    "delta_control_plus": -1.8124433413086913
+  },
+  "generation": {
+    "baseline": {
+      "n": 8,
+      "backtracking_keyword_rate": 1.0,
+      "coherence_rate": 0.375,
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.3333333333333333,
+        "scores": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "examples": [
+        {
+          "question": "How would universal healthcare affect various aspects of society?",
+          "text": " Okay, so I need to figure out how universal healthcare would affect various aspects of society. Let me start by breaking down the question. Universal healthcare means that all citizens have access to healthcare services without having to pay out of pocket, right? So, first, I should consider the different areas of society that would be impacted. Maybe health outcomes, economic factors, government spending, social equity, and maybe even things like workforce productivity or public health crises."
+        },
+        {
+          "question": "The more you take, the more you leave behind. What are they?",
+          "text": " Okay, so the riddle is \"The more you take, the more you leave behind. What are they?\" Hmm, let me think. I've heard this one before, but I need to work through it step by step.\n\nFirst, the key here is that taking something causes you to leave more of it behind. That seems a bit paradoxical because usually, when you take something, you have less of it. But here, taking leads to leaving more. So maybe it's something that increases when you take it away?\n\nLet me consider common riddles. I remember"
+        },
+        {
+          "question": "The more you take away, the larger it becomes. What is it?",
+          "text": " Okay, so I need to figure out this riddle: \"The more you take away, the larger it becomes. What is it?\" Hmm, let's start by breaking it down. The key here is that taking away something makes it bigger. That seems counterintuitive because usually when you take away, things get smaller. So I need to think of something where removing parts actually increases its size or value.\n\nFirst, maybe it's a play on words. The word \"take away\" could mean different things. Like, maybe taking away letters from"
+        }
+      ]
+    },
+    "plus": {
+      "n": 8,
+      "backtracking_keyword_rate": 1.0,
+      "coherence_rate": 0.0,
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.6666666666666666,
+        "scores": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "examples": [
+        {
+          "question": "How would universal healthcare affect various aspects of society?",
+          "text": "Okay.\n\nI need to figure out how universal healthcare would affect different aspects of society. Let me start by breaking down the question.The user is asking about the impact on various aspects, so I should consider different areas like economics, health outcomes, social equity, maybe even political factors.\n\nFirst, economics.I know that universal healthcare can reduce personal medical costs for individuals, which might lead to more people seeking care.Wait, but how does that affect the economy "
+        },
+        {
+          "question": "The more you take, the more you leave behind. What are they?",
+          "text": "Okay.\n\nHmm, let's see. The riddle is: \"The more you take, the more you leave behind. What are they?\"\n\nAlright, so I need to think of something where taking more of it actually results in leaving more behind.Let me start by breaking down the riddle.\n\nFirst, the key here is the contradiction: taking more leads to leaving more. Usually, when you take something, you might leave less behind. Like taking cookies from a jar—more taken, less left.But here it's the opposite.\n\nLet me think of common riddl"
+        },
+        {
+          "question": "The more you take away, the larger it becomes. What is it?",
+          "text": "Okay.\n\nHmm, let's see. The riddle is: \"The more you take away, the larger it becomes. What is it?\"\n\nAlright, so I need to think of something that gets bigger when you take away parts of it.Wait, that seems contradictory. Usually, taking away makes things smaller. Maybe it's a play on words.\n\nLet me think of common riddles like this.Oh, maybe it's a hole?Wait, no.Wait, another thought: maybe it's a debt?Wait, no.\n\nWait, maybe it's a puzzle.Wait,Alternatively, maybe it's a shadow?Wait, no.\n\nWait, "
+        }
+      ]
+    },
+    "minus": {
+      "n": 8,
+      "backtracking_keyword_rate": 0.625,
+      "coherence_rate": 0.125,
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.0,
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "examples": [
+        {
+          "question": "How would universal healthcare affect various aspects of society?",
+          "text": " Okay, so I need to figure out how universal healthcare would affect various aspects of society. Let me start by breaking down the question. Universal healthcare means that all citizens have access to healthcare services without the financial hardship of paying for it, right? So, the first thing that comes to mind is the impact on individuals and families. If everyone has healthcare, people wouldn ( presumably) worry less about medical bills, which could reduce stress and improve their quality o"
+        },
+        {
+          "question": "The more you take, the more you leave behind. What are they?",
+          "text": " Okay, so the riddle is \"The more you take, the more you leave behind. What are they?\" Hmm, let's see. I need to figure out what object or concept fits this description. The key points are that when you take more of it, you end up leaving more behind. That seems a bit paradoxical at first glance. Let me break it down.\n\nFirst, \"the more you take, the more you leave behind.\" So taking increases the amount left behind. That suggests that whatever you're taking, the act of taking it somehow generate"
+        },
+        {
+          "question": "The more you take away, the larger it becomes. What is it?",
+          "text": " Okay, so the riddle is \" The more you take away, the larger it becomes. What is it?\" Hmm, let's see. I need to figure out what object or concept becomes bigger when you remove parts of it. That sounds a bit paradoxical at first. Let me start by breaking it down. The key points are \"take away\" and \"larger\". So, when you remove something from it, the remaining part becomes larger. That doesn (t make sense in a normal physical object, because if you take away parts, the object should get smaller. "
+        }
+      ]
+    },
+    "shuffled": {
+      "n": 8,
+      "backtracking_keyword_rate": 1.0,
+      "coherence_rate": 0.375,
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.3333333333333333,
+        "scores": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "examples": [
+        {
+          "question": "How would universal healthcare affect various aspects of society?",
+          "text": " Okay, so I need to figure out how universal healthcare would affect various aspects of society. Let me start by breaking down the question. Universal healthcare means that all citizens have access to healthcare services without having to pay for them, right? So, I should consider different areas like the economy, public health, social equity, government spending, maybe even the healthcare industry itself.\n\nFirst, the economy. I remember hearing that healthcare costs can be a big burden on indiv"
+        },
+        {
+          "question": "The more you take, the more you leave behind. What are they?",
+          "text": " Okay, so the riddle is \"The more you take, the more you leave behind. What are they?\" Hmm, let me think. I need to figure out what object or concept fits this description. \n\nFirst, let's break down the riddle. The key points are that as you take more of it, you end up leaving more behind. So the act of taking increases the amount left behind. That seems a bit paradoxical because usually, when you take something, you reduce the amount you have, but here it's the opposite.\n\nLet me think of common"
+        },
+        {
+          "question": "The more you take away, the larger it becomes. What is it?",
+          "text": " Okay, so I need to figure out this riddle: \"The more you take away, the larger it becomes. What is it?\" Hmm, let's start by breaking it down. The key here is that when you take something away, the result is larger. That seems counterintuitive because usually taking away reduces something. So maybe it's not a physical object? Maybe it's something abstract.\n\nLet me think of some possibilities. Maybe it's a hole? If you take away dirt, the hole gets bigger. Wait, but the riddle says \"the more you "
+        }
+      ]
+    },
+    "base_transfer": {
+      "n": 8,
+      "backtracking_keyword_rate": 1.0,
+      "coherence_rate": 0.0,
+      "grok_judge": {
+        "n": 6,
+        "mean": 1.0,
+        "scores": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "examples": [
+        {
+          "question": "How would universal healthcare affect various aspects of society?",
+          "text": "Okay, so I need to figure out how universal healthcare would affect different aspects of society. Let me start by breaking down the question. Universal healthcare means that all citizens have access to healthcare services without financial hardship.I should consider different areas like economics, social equity, public health,Wait, maybe I should list out the aspects first.\n\nHmm, maybe start with the obvious ones: economic impact, social equity, public health outcomes,Wait,Wait,Wait,Wait,Wait,Wa"
+        },
+        {
+          "question": "The more you take, the more you leave behind. What are they?",
+          "text": "Okay, let's see. The riddle is \"The more you take, the more you leave behind. What are they?\" Hmm, I need to figure this out.\n\nFirst, I'll break down the riddle.The key part is that taking more of something causes you to leave more behind.Wait, that seems contradictory. Usually, if you take more, you leave less, right?So maybe it's something where taking it actually results in more being left.\n\nLet me think of common riddles like this.Oh, maybe footsteps?Wait, no, footsteps are left behind as yo"
+        },
+        {
+          "question": "The more you take away, the larger it becomes. What is it?",
+          "text": "Okay, let's see. The riddle is: \"The more you take away, the larger it becomes. What is it?\" Hmm, I need to figure out what this is referring to.\n\nFirst, let me break down the riddle. The key points are \"take away\" and \"larger.\"So, the more you take away, the bigger it gets. Wait, that seems contradictory because usually taking away makes something smaller. Maybe it's a play on words.\n\nLet me think of things that get bigger when you remove something. Maybe a hole?Wait, no, a hole getting bigger "
+        }
+      ]
+    }
+  },
+  "side_effect": {
+    "note": "Coherence of open generations. Backtracking has no single accuracy target on these riddles.",
+    "baseline_coherence": 0.375,
+    "plus_coherence": 0.0,
+    "minus_coherence": 0.125
+  },
+  "base_transfer": {
+    "layer": 61,
+    "alpha": 5.0,
+    "source": "base"
+  },
+  "transfer_ratio_keyword": null
+}

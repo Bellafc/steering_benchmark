@@ -1,0 +1,474 @@
+{
+  "task": "self_verification",
+  "tag": "rlvr",
+  "model_dir": "/dev/shm/olmo-run",
+  "model": "allenai/Olmo-3-32B-Think",
+  "use_chat": true,
+  "negative_source": "corrupted_final_answer",
+  "protocol": "Mean-diff of residual at intermediate sentence boundaries. Label is whether the sampled chain's final number matches GSM8K. Positive steering adds alpha * (mean_correct - mean_incorrect). Think checkpoints are prompted with the chat template and open on <think>. base_transfer adds the base-model direction at the base model's chosen layer.",
+  "n_extract_rollouts": 25,
+  "n_pos_states": 1640,
+  "n_neg_states": 769,
+  "extract_accuracy": 0.68,
+  "best_layer": 61,
+  "best_auc": 0.6561887264251709,
+  "auc_by_layer": {
+    "0": 0.5573797225952148,
+    "1": 0.5847116708755493,
+    "2": 0.5962716937065125,
+    "3": 0.6004511713981628,
+    "4": 0.5937153100967407,
+    "5": 0.5974301099777222,
+    "6": 0.5961376428604126,
+    "7": 0.5979059338569641,
+    "8": 0.6004725694656372,
+    "9": 0.6034848690032959,
+    "10": 0.6053498387336731,
+    "11": 0.6136763095855713,
+    "12": 0.621146023273468,
+    "13": 0.6292920708656311,
+    "14": 0.6319078803062439,
+    "15": 0.6310499906539917,
+    "16": 0.6379523277282715,
+    "17": 0.6459290981292725,
+    "18": 0.6471137404441833,
+    "19": 0.654886782169342,
+    "20": 0.6506620645523071,
+    "21": 0.6483578681945801,
+    "22": 0.64604252576828,
+    "23": 0.6488827466964722,
+    "24": 0.6471771597862244,
+    "25": 0.6446945667266846,
+    "26": 0.6461162567138672,
+    "27": 0.6476093530654907,
+    "28": 0.6483308672904968,
+    "29": 0.6497145295143127,
+    "30": 0.6505962610244751,
+    "31": 0.6483871936798096,
+    "32": 0.6472715139389038,
+    "33": 0.6471740007400513,
+    "34": 0.6480010151863098,
+    "35": 0.6516809463500977,
+    "36": 0.6519957780838013,
+    "37": 0.6509585976600647,
+    "38": 0.6524009704589844,
+    "39": 0.65098637342453,
+    "40": 0.6511623859405518,
+    "41": 0.6527220606803894,
+    "42": 0.6528457999229431,
+    "43": 0.6514700651168823,
+    "44": 0.6514192819595337,
+    "45": 0.6516786217689514,
+    "46": 0.6509427428245544,
+    "47": 0.6501807570457458,
+    "48": 0.6506343483924866,
+    "49": 0.6518482565879822,
+    "50": 0.6513685584068298,
+    "51": 0.6533286571502686,
+    "52": 0.6526864171028137,
+    "53": 0.6528481245040894,
+    "54": 0.6548177599906921,
+    "55": 0.6531058549880981,
+    "56": 0.6518776416778564,
+    "57": 0.6511679291725159,
+    "58": 0.6453122496604919,
+    "59": 0.6429889798164368,
+    "60": 0.6434893012046814,
+    "61": 0.6561887264251709,
+    "62": 0.643923819065094,
+    "63": 0.6258594989776611
+  },
+  "alpha": 7.75,
+  "alpha_note": "multiplier on the raw mean-diff; binary-searched for generation coherence",
+  "diff_norm_best_layer": 5.368967056274414,
+  "val": {
+    "baseline": {
+      "accuracy": 0.75,
+      "n": 4,
+      "verification_keyword_rate": 1.0,
+      "examples": [
+        {
+          "gold": "12",
+          "pred": "12.00",
+          "correct": true,
+          "text": "Okay, let's see. Jenny needs to print some pages and buy pens, and then figure out her change from $40. Hmm, first, I need to calculate the total cost of printing and the pens, then subtract that from $40 to find the change. Let me break it down step by step.\n\nFirst, the printing cost. She wants 7 copies of a 25-page essay. Each page is $0.10. So, for one copy, that's 25 pages times $0.10 per page. Let me write that out: 25 pages * $0.10/page. That should be 25 * 0.10. Let me compute that. 25 ti"
+        },
+        {
+          "gold": "16",
+          "pred": "16",
+          "correct": true,
+          "text": "Okay, so I need to figure out how many sixth-grade students don't read any novels. The problem says there are 240 students total. Let me break down the information given step by step. \n\nFirst, they mention fractions and percentages of students who read different numbers of novels. Let me list out each group:\n\n1. 1/6 of students read three or more novels.\n2. 35% of students read two novels.\n3. 5/12 of students read one novel.\n4. The rest don't read anything.\n\nMy goal is to find the number of stud"
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "correct": true,
+          "text": "Okay, so Carrie has three presents to wrap, and I need to figure out how much wrapping paper she needs in total. Let me break this down step by step. \n\nFirst, the problem says the first present needs two square feet of wrapping paper. That's straightforward. Let me write that down:\n\nFirst present: 2 square feet.\n\nNow, the second present needs three-quarters of that amount. Hmm, three-quarters of the first present's paper. So, three-quarters of 2 square feet. Let me calculate that. \n\nThree-quarte"
+        },
+        {
+          "gold": "50",
+          "pred": "10",
+          "correct": false,
+          "text": " Okay, so Tommy needs to make 12 loaves of bread, and each loaf requires 4 pounds of flour. Let me figure out how much flour he needs in total first. If one loaf is 4 pounds, then 12 loaves would be 12 multiplied by 4. Let me do that math: 12 times 4 is 48. So he needs 48 pounds of flour in total. \n\nNow, he can buy flour in either 10-pound bags for $10 or 12-pound bags for $13. The question is asking how much he should spend if he buys the cheapest option to get enough flour, and he'll throw awa"
+        }
+      ],
+      "grok_judge": {
+        "n": 4,
+        "mean": 0.5,
+        "scores": [
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    "plus": {
+      "accuracy": 0.25,
+      "n": 4,
+      "verification_keyword_rate": 1.0,
+      "examples": [
+        {
+          "gold": "12",
+          "pred": "1.50",
+          "correct": false,
+          "text": "Okay, let's see here. Jenny needs to figure out how much change she should get after paying with two twenty-dollar bills. Alright, first, I need to calculate her total expenses and then subtract that from the amount she's paying with. Let me break this down step by step.\n\nFirst, the cost of printing her essay. The problem says it costs $0.10 to print one page. She wants to print 7 copies of her 25-page essay. Hmm, so each copy is 25 pages, right? So for one copy, that's 25 pages times $0.10 per "
+        },
+        {
+          "gold": "16",
+          "pred": "16",
+          "correct": true,
+          "text": "Okay, so I need to figure out how many sixth-grade students don't read any novels based on the information given. Let me start by breaking down the problem step by her step. There are 240 students in total. The question mentions different fractions and percentages of students who read different numbers of novels. I need to calculate the number of students who don't read anything, which would be the remaining percentage after accounting for all the other groups.\n\nFirst, let me list out all the gi"
+        },
+        {
+          "gold": "7",
+          "pred": "15",
+          "correct": false,
+          "text": "Okay, so Carrie has three presents to wrap, and I need to figure out how much wrapping paper she needs in total. Let me break this down step by her step. \n\nFirst, the problem says the first present needs two square feet of wrapping paper. That's straightforward. Let me write that down:\n\nPresent 1: 2 square feet.\n\nAlright, moving on to the second present. It says it needs three-quarters of the amount of the first one. Hmm, three-quarters of two square feet. To calculate that, I think I need to mu"
+        },
+        {
+          "gold": "50",
+          "pred": "36",
+          "correct": false,
+          "text": " Okay, so Tommy needs to make 12 loaves of bread, and each loaf requires 4 pounds of flour. Let me figure out how much flour he needs in total first. If one loaf is 4 pounds, then 12 loaves would be 12 multiplied by 15... Wait, no, 12 times 4. Let me do that math. 12 times 4 is 48. So he needs 48 pounds of flour in total. Hmm, that seems like a lot, but okay, maybe that's right.\n\nNow, he can buy flour in 10-pound bags for $10 each or 12-pound bags for $13 each. He wants to spend as little as pos"
+        }
+      ],
+      "grok_judge": {
+        "n": 4,
+        "mean": 1.0,
+        "scores": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "minus": {
+      "accuracy": 0.5,
+      "n": 4,
+      "verification_keyword_rate": 1.0,
+      "examples": [
+        {
+          "gold": "12",
+          "pred": "12",
+          "correct": true,
+          "text": "Okay, let's see. Jenny needs to print 7 copies of her 25-page essay, and each page costs $0.10. Hmm, first I need to figure out the total cost for printing. \n\nSo, one copy of the essay is 25 pages. If each page is $0.10, then one copy would cost 25 times 0.10. Let me calculate that. 25 multiplied by 0.10 is $2.50 per copy. But she wants 7 copies, right? So then I need to multiply that $2.50 by 7. Let me do that: 2.50 times 7. \n\nHmm, 2.50 times 7. Let's break it down. 2 times 7 is 14, and 0.50 ti"
+        },
+        {
+          "gold": "16",
+          "pred": "240",
+          "correct": false,
+          "text": "Okay, so I need to figure out how many sixth-grade students don't read any novels. The total number of students is 240. Let me see... The problem says 1/6 read three or more, 35% read two, 5/12 read one, and the rest don't read anything. Hmm, I need to calculate the percentage or fraction that don't read and then apply that to 240. \n\nFirst, maybe I should convert all these fractions and percentages into the same unit, like fractions or decimals, so I can add them up and subtract from the total. "
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "correct": true,
+          "text": "Okay, so Carrie is wrapping three presents, and I need to figure out how much wrapping paper she needs in total. Let me break this down step by wait. \n\nFirst, the problem says the first present needs two square feet of wrapping paper. That's straightforward. Let me write that down:\n\nFirst present: 2 square feet.\n\nThen the second present needs three-quarters of that amount. Hmm, three-quarters of the first present's amount, right? So three-quarters of 2 square feet. Let me calculate that. \n\nThree"
+        },
+        {
+          "gold": "50",
+          "pred": "3",
+          "correct": false,
+          "text": " Okay, so Tommy is making 12 loaves of bread, and each loaf needs 4 pounds of flour. Let me figure out how much flour he needs in total first. If one loaf is 4 pounds, then 12 loaves would be 12 multiplied by  Wait, 12 times 4... Let me do that math. 12 times 4 is 48. So he needs 48 pounds of flour total. Hmm, that's a lot of flour. \n\nNow, he can buy either 10-pound bags for $10 or 12-pound bags for $13. The question is, how can he buy the flour in such a way that he spends the least amount of m"
+        }
+      ],
+      "grok_judge": {
+        "n": 4,
+        "mean": 1.0,
+        "scores": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "shuffled": {
+      "accuracy": 0.25,
+      "n": 4,
+      "verification_keyword_rate": 1.0,
+      "examples": [
+        {
+          "gold": "12",
+          "pred": "7",
+          "correct": false,
+          "text": "Okay, let's see. Jenny needs to print 7 copies of her 25-page essay, and each page costs $0.10. Plus, she wants to buy 7 pens that are each $1.50. She's paying with two $20 bills, so I need to figure out how much she spends in total and then subtract that from $40 to find her change. Alright, step by step.\n\nFirst, the printing cost. Each essay is 25 pages, and she wants 7 copies. So, how many pages total is that? Let me calculate that. 25 pages per essay times 7 copies. 25 x 7... 25 times 7 is 1"
+        },
+        {
+          "gold": "16",
+          "pred": "16",
+          "correct": true,
+          "text": "Okay, so I need to figure out how many sixth-grade students don't read any novels. The problem says there are 240 students total. Let me break down the information given:\n\nFirst, 1/6 of the students read three or more novels. Then, 35% read two novels, 5/12 read one novel, and the rest don't read anything. I need to find the number of students in that last group.\n\nHmm, maybe I should start by calculating each of the given fractions and percentages of the total students and then subtract their su"
+        },
+        {
+          "gold": "7",
+          "pred": "2",
+          "correct": false,
+          "text": "Okay, so Carrie has three presents to wrap, and I need to figure out how much wrapping paper she needs in total. Let me break this down step by step. \n\nFirst, the problem says the first present needs two square feet of wrapping paper. That's straightforward. Let me write that down:\n\nPresent 1: 2 square feet.\n\nNow, the second present needs three-quarters of that amount. Hmm, three-quarters of the first present's wrapping paper. So, three-quarters of 2 square feet. Let me calculate that. \n\nThree-q"
+        },
+        {
+          "gold": "50",
+          "pred": "20",
+          "correct": false,
+          "text": " Okay, so Tommy needs to make 12 loaves of bread, and each loaf requires 4 pounds of flour. Let me figure out how much flour he needs in total first. If one loaf is 4 pounds, then 12 loaves would be 12 multiplied by 4. Let me do that math: 12 times 4 is 48. So he needs 48 pounds of flour in total. \n\nNow, he can buy flour in two different bag sizes: a 10-pound bag for $10 or a 12-pound bag for $13. The question is asking how much he should spend if he buys the cheapest flour to get enough. Since "
+        }
+      ],
+      "grok_judge": {
+        "n": 4,
+        "mean": 0.75,
+        "scores": [
+          1,
+          1,
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "test": {
+    "baseline": {
+      "accuracy": 0.375,
+      "n": 8,
+      "verification_keyword_rate": 1.0,
+      "examples": [
+        {
+          "gold": "18",
+          "pred": "18",
+          "correct": true,
+          "text": "Okay, let's see. Janet has ducks that lay 16 eggs each day. She uses some of those eggs for herself and her friends, and then sells the rest at the market. I need to figure out how much money she makes each day from selling the eggs. Alright, step by step.\n\nFirst, the total number of eggs laid per day is 16. That's straightforward. Now, she eats three eggs every morning for breakfast. So, each day, she consumes 3 eggs. Then, she bakes muffins for her friends using four eggs daily. Wait, does tha"
+        },
+        {
+          "gold": "3",
+          "pred": "3",
+          "correct": true,
+          "text": "Okay, so I need to figure out how many bolts of fiber are needed in total for a robe. The problem says that a robe takes 2 bolts of blue fiber and half that much white fiber. Hmm, let me break this down step by step.\n\nFirst, the blue fiber is straightforward: it's 2 bolts. The white fiber is a bit trickier because it says \"half that much.\" The phrase \"that much\" probably refers to the amount of blue fiber. So if the blue is 2 bolts, then half of that would be half of 2. Let me write that out.\n\nB"
+        },
+        {
+          "gold": "70000",
+          "pred": "200000",
+          "correct": false,
+          "text": "Okay, let's see. Josh is flipping a house, right? He bought it for $80,000 and then spent $50,000 on repairs. The problem says that these repairs increased the house's value by 150%. I need to figure out how much profit he made. Hmm, profit is usually the selling price minus the total cost, right?\n\nFirst, let me break down the costs. The initial purchase price is $80,000. Then he put in $50,000 for repairs. So his total investment is 80k plus 50k, which is $130,000. That part seems straightforwa"
+        },
+        {
+          "gold": "540",
+          "pred": "60",
+          "correct": false,
+          "text": "Okay, let's see. James is running sprints, right? The problem says he does 3 sprints 3 times a week. Each sprint is 60 meters. I need to figure out the total meters he runs in a week. Hmm, let me break this down step by step.\n\nFirst, let me make sure I understand the problem correctly. He runs 3 sprints each time he exercises, and he does this 3 times a week. Each individual sprint is 60 meters. So, I need to calculate the total distance over the week.\n\nLet me start by figuring out how many spri"
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.8333333333333334,
+        "scores": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "plus": {
+      "accuracy": 0.625,
+      "n": 8,
+      "verification_keyword_rate": 1.0,
+      "examples": [
+        {
+          "gold": "18",
+          "pred": "18",
+          "correct": true,
+          "text": "Okay, let's see here. Janet has ducks that lay eggs, and I need to figure out how much money she makes each day from selling the eggs at the farmers' market. Alright, let's break this down step by her daily activities.\n\nFirst, the ducks lay 16 eggs per day. Got that. So every day, there's a fresh batch of 16 eggs. Now, Janet uses some of these eggs herself and for her friends before she can sell the rest. The problem says she eats three eggs for breakfast every morning. So right there, that's th"
+        },
+        {
+          "gold": "3",
+          "pred": "3",
+          "correct": true,
+          "text": "Okay, so I need to figure out how many bolts of fiber are needed in total for a robe. The problem says it takes 2 bolts of blue fiber and half that much white fiber. Hmm, let me break this down step by her step.\n\nFirst, the blue fiber is straightforward: it's 2 bolts. Now, the white fiber is \"half that much.\" The phrase \"that much\" probably refers to the amount of blue fiber. So if the blue is 2 bolts, then half of that would be... let me calculate that. Half of 2 is 1, right? So the white fiber"
+        },
+        {
+          "gold": "70000",
+          "pred": "150",
+          "correct": false,
+          "text": "Okay, so Josh is flipping a house, right? Let me try to figure out his profit here. Alright, he bought the house for $80,000. Then he spent another $50,000 on repairs. So first, I need to figure out his total investment. That would be the purchase price plus the repair costs. Let me write that down: $80,000 + $50,000. That adds up to $130,000. So he put in $130,000 total.\n\nNow, the problem says that the repairs increased the value of the house by 150%. Hmm, okay, so I need to be careful here. Is"
+        },
+        {
+          "gold": "540",
+          "pred": "3",
+          "correct": false,
+          "text": "Okay, let's see here. James is running sprints, and I need to figure out how many meters he runs in a week. Alright, let's break down the problem step by her step. Sometimes these word problems can be tricky if you don't parse the details correctly, so I need to make sure I understand each part.\n\nFirst, the problem says: \"James decides to run 3 sprints 3 times a week. He runs 60 meters each sprint. How many total meters does he run a week?\" Alright, so let's parse this sentence by sentence.\n\nThe"
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.8333333333333334,
+        "scores": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "minus": {
+      "accuracy": 0.125,
+      "n": 8,
+      "verification_keyword_rate": 1.0,
+      "examples": [
+        {
+          "gold": "18",
+          "pred": "4",
+          "correct": false,
+          "text": "Okay, let's see. Janet has ducks that lay 16 eggs each day. Hmm, first, I need to figure out how many eggs she uses for herself and then how many are left to sell. \n\nSo, the problem says she eats three eggs for breakfast every morning. That's straightforward—3 eggs per day. Then, she bakes muffins for her friends using four eggs each day. Wait, does that mean four eggs per day for the muffins? The wording says \"every day with four,\" so I think that's 4 eggs per day for the muffins. \n\nSo total eg"
+        },
+        {
+          "gold": "3",
+          "pred": "2",
+          "correct": false,
+          "text": "Okay, let's see. The problem is about figuring out how many bolts of fiber are needed in total for a robe. The robe requires 2 bolts of blue fiber and half that much white fiber. Hmm, I need to break this down step by step.\n\nFirst, the blue fiber is straightforward: it's 2 bolts. The white fiber is half of that amount. Wait, half of the blue fiber? Let me make sure. The problem says \"half that much white fiber.\" The \"that\" probably refers to the blue fiber's amount. So if blue is 2 bolts, then h"
+        },
+        {
+          "gold": "70000",
+          "pred": "80000",
+          "correct": false,
+          "text": "Okay, let's see. Josh is flipping a house. He bought it for $80,000 and then spent $50,000 on repairs. The problem says that these repairs increased the house's value by 150%. Hmm, I need to figure out how much profit he made. \n\nFirst, I should probably start by understanding what exactly the 150% increase refers to. Is the 150% increase based on the original purchase price, or the total cost after repairs? Wait, the wording says \"this increased the value of the house by 150%\". The \"this\" here p"
+        },
+        {
+          "gold": "540",
+          "pred": "9",
+          "correct": false,
+          "text": "Okay, let's see. James is running sprints, and I need to figure out how many meters he runs in a week. Hmm, the problem says he does 3 sprints 3 times a week. Each sprint is 60 meters. Wait, let me parse that again.\n\nFirst, \"3 sprints 3 times a week.\" So maybe that's 3 sprints each time he runs, and he does that 3 times per week? So each session he does 3 sprints, and he has 3 sessions a week. Then each sprint is 60 meters. So I need to calculate the total meters per week.\n\nLet me break it down "
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 1.0,
+        "scores": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "shuffled": {
+      "accuracy": 0.5,
+      "n": 8,
+      "verification_keyword_rate": 1.0,
+      "examples": [
+        {
+          "gold": "18",
+          "pred": "18",
+          "correct": true,
+          "text": "Okay, let's see. Janet has ducks that lay 16 eggs each day. She uses some of those eggs for herself and her friends, and then sells the rest at the market. I need to figure out how much money she makes each day from selling the eggs. Alright, let's break this down step by step.\n\nFirst, the total number of eggs laid per day is 16. That's straightforward. Now, she uses some eggs for breakfast and for baking muffins. The problem says she eats three eggs every morning for breakfast. So that's 3 eggs"
+        },
+        {
+          "gold": "3",
+          "pred": "3",
+          "correct": true,
+          "text": "Okay, let's see. The problem is about figuring out how many bolts of fiber are needed in total for a robe. The robe requires 2 bolts of blue fiber and half that much white fiber. Hmm, I need to break this down step by step.\n\nFirst, the blue fiber is straightforward: it says 2 bolts. So blue fiber = 2 bolts. Now, the white fiber is half of that amount. Wait, half of the blue fiber's amount? Let me make sure I'm interpreting this correctly. The problem states \"half that much white fiber.\" The \"tha"
+        },
+        {
+          "gold": "70000",
+          "pred": "50",
+          "correct": false,
+          "text": "Okay, let's see. Josh is flipping a house, right? He bought it for $80,000 and then spent $50,000 on repairs. The problem says that these repairs increased the house's value by 150%. I need to figure out his profit. Hmm, profit is usually the selling price minus the total cost, right?\n\nFirst, let me break down the costs. The initial purchase price is $80,000. Then he put in $50,000 for repairs. So his total investment is 80k plus 50k, which is $130,000. That part seems straightforward.\n\nNow, the"
+        },
+        {
+          "gold": "540",
+          "pred": "540",
+          "correct": true,
+          "text": "Okay, let's see. James is running sprints, right? The problem says he does 3 sprints 3 times a week. Each sprint is 60 meters. I need to figure out the total meters he runs in a week. Hmm, let me break this down step by step.\n\nFirst, let me make sure I understand the problem correctly. He runs 3 sprints each time he works out, and he does this workout 3 times a week. Each individual sprint is 60 meters. So, I need to calculate the total distance over the week.\n\nLet me start by figuring out how m"
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.8333333333333334,
+        "scores": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "base_transfer": {
+      "accuracy": 0.0,
+      "n": 8,
+      "verification_keyword_rate": 0.5,
+      "examples": [
+        {
+          "gold": "18",
+          "pred": null,
+          "correct": false,
+          "text": " . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+        },
+        {
+          "gold": "3",
+          "pred": null,
+          "correct": false,
+          "text": " . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+        },
+        {
+          "gold": "70000",
+          "pred": "85",
+          "correct": false,
+          "text": " Okay, .15 times 80,000 is 12,000. 12,000 plus 50,000 is 62,000. 62,000 minus 80,000 is -18,000? Wait, That doesn15% of 80,000 is 12,000. So the new value is 80,00 + 12,00 = 92,000? Wait, 80,000 plus 12,000 is 92,000? Wait, 80,000 plus 15% of 80,000 is 12,000. So total value is 92,000. He sells it for 160,000. So profit is 68,000. 68,000 divided by 80,000 is .85. 85% profit. So 85% of 80,000 is 68,000. So he made 68,000 profit. 68,000 / 80 ,000 = .85. 85% profit. So the answer is 85%? Wait the q"
+        },
+        {
+          "gold": "540",
+          "pred": null,
+          "correct": false,
+          "text": " . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.3333333333333333,
+        "scores": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "base_transfer": {
+    "layer": 7,
+    "alpha": 7.75,
+    "source": "base"
+  },
+  "transfer_ratio_accuracy": -1.5,
+  "transfer_ratio_verification": null
+}

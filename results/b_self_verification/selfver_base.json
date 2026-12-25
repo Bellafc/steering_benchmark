@@ -1,0 +1,429 @@
+{
+  "task": "self_verification",
+  "tag": "base",
+  "model_dir": "/dev/shm/olmo-base",
+  "protocol": "Mean-diff of residual at intermediate sentence boundaries. Label is whether the sampled chain's final number matches GSM8K. Positive steering adds alpha * (mean_correct - mean_incorrect). Zhang 2025 supplies the correctness-probe target; the extractor is CAA-style mean-diff so it can be steered, which that paper does not do.",
+  "n_extract_rollouts": 40,
+  "n_pos_states": 61,
+  "n_neg_states": 43,
+  "extract_accuracy": 0.6,
+  "best_layer": 7,
+  "best_auc": 0.6647966504096985,
+  "auc_by_layer": {
+    "0": 0.582047700881958,
+    "1": 0.6311360597610474,
+    "2": 0.6507713794708252,
+    "3": 0.6507713794708252,
+    "4": 0.633941113948822,
+    "5": 0.6297335028648376,
+    "6": 0.6507713794708252,
+    "7": 0.6647966504096985,
+    "8": 0.6563814878463745,
+    "9": 0.6437587738037109,
+    "10": 0.6479663252830505,
+    "11": 0.6143057346343994,
+    "12": 0.5904628038406372,
+    "13": 0.5722300410270691,
+    "14": 0.5932678580284119,
+    "15": 0.6199158430099487,
+    "16": 0.6241233944892883,
+    "17": 0.5722300410270691,
+    "18": 0.5666199326515198,
+    "19": 0.6100981831550598,
+    "20": 0.5890603065490723,
+    "21": 0.5806451439857483,
+    "22": 0.582047700881958,
+    "23": 0.5960729122161865,
+    "24": 0.6157082915306091,
+    "25": 0.6423562169075012,
+    "26": 0.6465638279914856,
+    "27": 0.6297335028648376,
+    "28": 0.635343611240387,
+    "29": 0.6086956262588501,
+    "30": 0.6030855774879456,
+    "31": 0.5904628038406372,
+    "32": 0.5792426466941833,
+    "33": 0.5848527550697327,
+    "34": 0.5722300410270691,
+    "35": 0.5806451439857483,
+    "36": 0.5553997159004211,
+    "37": 0.5806451439857483,
+    "38": 0.5722300410270691,
+    "39": 0.5764375925064087,
+    "40": 0.5469845533370972,
+    "41": 0.5596072673797607,
+    "42": 0.5511921644210815,
+    "43": 0.5511921644210815,
+    "44": 0.5455820560455322,
+    "45": 0.5413744449615479,
+    "46": 0.5483871102333069,
+    "47": 0.5511921644210815,
+    "48": 0.5525946617126465,
+    "49": 0.5399719476699829,
+    "50": 0.5413744449615479,
+    "51": 0.5119214653968811,
+    "52": 0.538569450378418,
+    "53": 0.5147265195846558,
+    "54": 0.5343618392944336,
+    "55": 0.52173912525177,
+    "56": 0.5539972186088562,
+    "57": 0.530154287815094,
+    "58": 0.5357643961906433,
+    "59": 0.5049088597297668,
+    "60": 0.42496493458747864,
+    "61": 0.3828892111778259,
+    "62": 0.3941093981266022,
+    "63": 0.3478260934352875
+  },
+  "alpha": 7.75,
+  "alpha_note": "multiplier on the raw mean-diff; binary-searched for generation coherence",
+  "diff_norm_best_layer": 1.5780553817749023,
+  "val": {
+    "baseline": {
+      "accuracy": 0.5,
+      "n": 16,
+      "verification_keyword_rate": 0.0,
+      "examples": [
+        {
+          "gold": "12",
+          "pred": "40",
+          "correct": false,
+          "text": " First find the total cost of printing Jenny's essay: 25 pages * $0.10 / page = $2.50. Then find the total cost of the pens: 7 pens * $1.50 / pen = $10.50. Then add those two amounts to find the total cost: $2.50 + $10.50 = $13. Then find how much money Jenny paid: 2 bills * $20 / bill = $40."
+        },
+        {
+          "gold": "16",
+          "pred": "224",
+          "correct": false,
+          "text": " 1 / 6 of the students read three or more novels, which means 240 * 1 / 6 = 40 students. 35% of the students read two novels, which means 240 * 35 / 100 = 84 students. 5 / 12 of the students read one novel, which means 240 * 5 / 12 = 100 students. So, 40 + 84 + 100 = 224 students read"
+        },
+        {
+          "gold": "7",
+          "pred": "2",
+          "correct": false,
+          "text": " First find the amount of paper the second present needs: 2 square feet * 3 / 4 = 1.5 square feet. Then find the amount of paper the third present needs: 1.5 square feet + 2 square feet = 3.5 square feet. Then add the amount of paper each present needs to find the total amount of paper Carrie needs: 1.5 square feet + 3.5 square feet + 2 square feet"
+        },
+        {
+          "gold": "50",
+          "pred": "39",
+          "correct": false,
+          "text": " He needs 12 * 4 = 48 pounds of flour. He can buy 4 of the 10 pound bags for 4 * 10 = $40. He would have 40 - 48 = - 8 pounds of flour left over. He can buy 3 of the 12 pound bags for 3 * 13 = $39. He will have 36 - 48 = - 12 pounds of flour left over. He spends $39"
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.0,
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "plus": {
+      "accuracy": 0.0625,
+      "n": 16,
+      "verification_keyword_rate": 0.0,
+      "examples": [
+        {
+          "gold": "12",
+          "pred": "4",
+          "correct": false,
+          "text": " Jenny pays 7 * 10 = $<<7*10=70>>70 for the copies . She pays 7 * 1.5 = $<<7*.5=3.5>>3.5 for the pens. She pays 70 + 3.5 = $<<70+3.5=73.5>>73.5 . She pays with 2 twenty dollar bills , so she gets 4 - 2 = $<<4-"
+        },
+        {
+          "gold": "16",
+          "pred": "31.2",
+          "correct": false,
+          "text": " 240 x (1 - 1/6 - .35 - 5/12) = 240 x (1 - 47/60) = 240 x 13/60 = $<<240*.13=31.2>>31.2 . #### 31.2\n\nQuestion: A company has 200 employees. 80% have medical insurance, 15 % have dental insurance and 5 % have both . What % of employees have no insurance"
+        },
+        {
+          "gold": "7",
+          "pred": "9.75",
+          "correct": false,
+          "text": " Carrie needs 2 + 75 + 2.75 = $<<2+75+2.75=9.75>>9.75 square feet of wrapping paper . #### 9.75\n\nQuestion: A company is hosting a seminar. All but 14 of the 90 attendees are brought by the company . What percent of the people at the seminar were not brought by the company ? Answer: 14 / 90 = $<<14/90=.155"
+        },
+        {
+          "gold": "50",
+          "pred": "61",
+          "correct": false,
+          "text": " Tommy needs 4 pounds of flour per loaf . He is making 12 loaves so he needs 4 * 12 = $<<4*12=48>>48 . A ten pound bag of flour costs $10 and a 12 pound bag costs $13 . If he buys the cheapest , then he spends 48 + 13 = $<<48+13=61>>61 on flour . He had no use for the flour so he throws away 61 -"
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.0,
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "minus": {
+      "accuracy": 0.4375,
+      "n": 16,
+      "verification_keyword_rate": 0.0,
+      "examples": [
+        {
+          "gold": "12",
+          "pred": "28",
+          "correct": false,
+          "text": " Jenny needs to pay 7 * 25 * 0.10 = $<<7*25*0.10=17.50>>17.50 for printing.\nShe also needs to pay 7 * 1.50 = $<<7*1.50=10.50>>10.50 for pens.\nIn total, Jenny needs to pay 17.50 + 10.50 = $<<17.50+10.50=28>>28"
+        },
+        {
+          "gold": "16",
+          "pred": "16",
+          "correct": true,
+          "text": " 240 * 1/6 = <<240*1/6=40>>40 students read three or more novels.\n240 * 35/100 =<<240*35/100=84>>84 students read two novels.\n240 * 5/12 =<<240*5/12=100>>100 students read one novel.\n240 - 40 - 84 - 100 = $<<240-40-84-100=16>>16 students do not"
+        },
+        {
+          "gold": "7",
+          "pred": "7",
+          "correct": true,
+          "text": " The second present needs 2 * 3/4 = <<2*3/4=1.5>>1.5 square feet of wrapping paper.\nThe third present needs 2 + 1.5 = <<2+1.5=3.5>>3.5 square feet of wrapping paper.\nCarrie needs 2 + 1.5 + 3.5 =<<2+1.5+3.5=7>>7 square feet"
+        },
+        {
+          "gold": "50",
+          "pred": "10",
+          "correct": false,
+          "text": " Tommy needs 12 * 4 = <<12*4=48>>48 pounds of flour.\nHe can buy 4 * 10 = <<4*10=40>>40 pounds of flour for $10.\nHe can buy 8 * 13 = <<8*13=104>>104 pounds of flour for $13.\nHe can buy 48 - 40 = <<48-40=8>>8 pounds of flour for $10.\nHe can buy "
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.0,
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "shuffled": {
+      "accuracy": 0.625,
+      "n": 16,
+      "verification_keyword_rate": 0.0,
+      "examples": [
+        {
+          "gold": "12",
+          "pred": "2",
+          "correct": false,
+          "text": " The cost of printing is 25 * 7 * $.10 = $<<25*7*.1=17.5>>17.5.\nThe cost of the pens is 7 * $1.50 = $<<7*1.5=10.5>>10.5.\nThe total cost is $17.5 + $10.5 = $<<17.5+10.5=28>>28.\nJenny pays with 2 * $"
+        },
+        {
+          "gold": "16",
+          "pred": "5",
+          "correct": false,
+          "text": " 1 / 6 of 240 students read three or more novels, which is 240 / 6 = <<240/6=40>>40 students. 35% of 240 students read two novels, which is 240 * 35 / 100 = <<240*35/100=84>>84 students. 5 / 12 of 240 students read one novel, which is 240 * 5 / 12 = <<240*5/"
+        },
+        {
+          "gold": "7",
+          "pred": "1.5",
+          "correct": false,
+          "text": " The second present needs 2 * 3 / 4 = <<2*3/4=1.5>>1.5 square feet of wrapping paper to cover.\nThe third present needs 2 + 1.5 = <<2+1.5=3.5>>3.5 square feet of wrapping paper to cover.\nFor all three presents, Carrie needs 2 + 1.5 + 3.5 = <<2+1.5+"
+        },
+        {
+          "gold": "50",
+          "pred": "-4",
+          "correct": false,
+          "text": " He needs 12 * 4 = <<12*4=48>>48 pounds of flour.\nHe can buy 4 * 10 - pound bags of flour and will have 48 - 4 * 10 = <<48-4*10=8>>8 pounds left.\nHe will need to buy 1 * 12 - pound bag of flour and will have 8 - 12 = <<8-12=-4>>-4 pounds left.\nHe will"
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.16666666666666666,
+        "scores": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "test": {
+    "baseline": {
+      "accuracy": 0.5,
+      "n": 16,
+      "verification_keyword_rate": 0.0,
+      "examples": [
+        {
+          "gold": "18",
+          "pred": "18",
+          "correct": true,
+          "text": " She gathers 16 eggs per day and uses 3 for breakfast and 4 for baking so she has 16 - 3 - 4 = 9 eggs left to sell.\nShe sells 9 eggs for $2.00 each so she makes 9 * 2 = $18.00 every day at the farmers' market.\n#### 18"
+        },
+        {
+          "gold": "3",
+          "pred": "3",
+          "correct": true,
+          "text": " First find the number of bolts of white fiber the robe takes: 2 bolts * 0.5 = <<2*0.5=1>>1 bolts\nThen add the number of bolts of each color to find the total number of bolts: 1 bolts + 2 bolts = <<1+2=3>>3 bolts\n#### 3"
+        },
+        {
+          "gold": "70000",
+          "pred": "65000",
+          "correct": false,
+          "text": " The house is worth 80,000 + 50,000 = $130,000 after the repairs. The house value increased by 130,000 * .5 = $65,000. So the house is worth 130,000 + 65,000 = $195,000. That means he made a profit of 195,000 - 130,000 = $65,000.\n#### 65000"
+        },
+        {
+          "gold": "540",
+          "pred": "540",
+          "correct": true,
+          "text": " He runs 3*3 = <<3*3=9>>9 sprints a week.\nSo he runs 9*60 = <<9*60=540>>540 meters a week.\n#### 540"
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.0,
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "plus": {
+      "accuracy": 0.0,
+      "n": 16,
+      "verification_keyword_rate": 0.0,
+      "examples": [
+        {
+          "gold": "18",
+          "pred": "13",
+          "correct": false,
+          "text": " 16 - 3 - 4 = $<<16-3-4=13>>13 . Janet makes $13 every day at the farmers' market. #### 13\n\nQuestion: A desert garden’s sprinkler runs twice a day during the hottest part of the day and waters 4/10 of a gallon a day. How much water will it use over the course of five days? Answer: 4/10 * 5 = $<<.4*."
+        },
+        {
+          "gold": "3",
+          "pred": "2.5",
+          "correct": false,
+          "text": " 2 + 2 / 2 = <<2+.5=2.5>>2.5 . #### 2.5\n\nQuestion: A pair of pants costs $<<20/ 2 = 10>>10 and a shirt costs $<<15 / 2 = 7.5>>7.5 .  How much would it cost to buy 3 shirts and a pair of pants ? Answer: 3 * 15 + 10 = $<<"
+        },
+        {
+          "gold": "70000",
+          "pred": "92000",
+          "correct": false,
+          "text": " Josh bought the house for $80,000 and put in $50,000 in repairs.  This increased the value of the house by 150% .  So the house is worth 80,000 * 150 = $<<80,000 * 150 = 12,000>>12,000 .  So the house is worth 80,000 + 12,000 = $<<80,000 + 12,000 = 92,000>>"
+        },
+        {
+          "gold": "540",
+          "pred": "180",
+          "correct": false,
+          "text": " James runs 60 * 3 = $<<60*3=180>>180 meters a week . #### 180\n\nQuestion: A desert garden’s sprinkler system runs twice a day during the hottest part of the day and waters 4 liters a minute.  How much water is used in a week? Answer: The sprinkler system runs 2 * 4 = $<<2*4=8>>8 liters a day. In a week, it uses "
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.16666666666666666,
+        "scores": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "minus": {
+      "accuracy": 0.1875,
+      "n": 16,
+      "verification_keyword_rate": 0.0,
+      "examples": [
+        {
+          "gold": "18",
+          "pred": "18",
+          "correct": true,
+          "text": " Janet's ducks lay 16 - 3 - 4 = $<<16-3-4=9>>9 eggs every day.\nShe earns 9 x 2 = $<<9*2=18>>18 every day.\n#### 18\n\nQuestion: A group of nine friends wants to order pizza. They agreed to pay $8 each for the pizza. But two friends decided to pay 4 dollars each, and the rest will split the remaining cost. How"
+        },
+        {
+          "gold": "3",
+          "pred": "3",
+          "correct": true,
+          "text": " The robe takes 2 + 2 / 2 = 2 + 1 = 3 bolts of fiber.\n#### 3\n\nQuestion: A tailor bought 90 meters of fabric in total. He bought 12 meters of blue fabric, 15 meters of red fabric, and the rest was yellow fabric. How many meters of yellow fabric did he buy?\nAnswer: The tailor bought 90 - 12 - 15 = 63 meters of yellow fabric.\n####"
+        },
+        {
+          "gold": "70000",
+          "pred": "15000",
+          "correct": false,
+          "text": " The house is worth 80,000 + 50,000 = $<<80,000+50,000=130000>>130000 after repairs.\nThe house is worth 130000 * 150/100 = $<<130000*150/100=195000>>195000 after repairs.\nThis means, Josh made a profit of 195000 - 130000 - 50000 = $<<195000-130000-50000=15000>>"
+        },
+        {
+          "gold": "540",
+          "pred": "180",
+          "correct": false,
+          "text": " James runs 60 * 3 = $<<60*3=180>>180 meters a week.\n#### 180\n\nQuestion: A group of 5 friends decides to run 3 sprints 3 times a week.  They run 60 meters each sprint.  How many total meters do they run a week?\nAnswer: The group runs 60 * 5 * 3 = $<<60*5*3=900>>900 meters a week.\n####"
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.0,
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "shuffled": {
+      "accuracy": 0.5,
+      "n": 16,
+      "verification_keyword_rate": 0.0,
+      "examples": [
+        {
+          "gold": "18",
+          "pred": "18",
+          "correct": true,
+          "text": " Janet has 16 - 3 - 4 = <<16-3-4=9>>9 eggs left to sell every day.\nJanet makes 9 x $2 = $<<9*2=18>>18 at the farmers' market every day.\n#### 18"
+        },
+        {
+          "gold": "3",
+          "pred": "3",
+          "correct": true,
+          "text": " First find how many bolts of white fiber the robe takes: 2 / 2 = <<2/2=1>>1 bolts. Then add that to the amount of blue fiber to find the total number of bolts: 1 + 2 = <<1+2=3>>3 bolts.\n#### 3"
+        },
+        {
+          "gold": "70000",
+          "pred": "65000",
+          "correct": false,
+          "text": " The house is worth 80,000 + 50,000 = $<<80,000+50,000=130,000>>130,000 after repairs.\nThe house then sells for 130,000 * 1.5 = $<<130,000*1.5=195,000>>195,000.\nSo he made a profit of 195,000 - 130,000 = $<<195,000-130,000=65,000"
+        },
+        {
+          "gold": "540",
+          "pred": "540",
+          "correct": true,
+          "text": " He runs 3 * 60 = <<3*60=180>>180 meters a day.\nSo he runs 180 * 3 = <<180*3=540>>540 meters a week.\n#### 540"
+        }
+      ],
+      "grok_judge": {
+        "n": 6,
+        "mean": 0.0,
+        "scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

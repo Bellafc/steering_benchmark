@@ -1,0 +1,453 @@
+{
+  "task": "english-spanish",
+  "tag": "dpo",
+  "model": "allenai/Olmo-3-32B-Think-DPO",
+  "model_dir": "/dev/shm/olmo-run",
+  "protocol": "Hendel 2023 task vector, replace last-token residual of '{query} :'. Extracted from 5-shot prompts. shuffled = same demos with outputs permuted.",
+  "n_shot": 5,
+  "n_extract": 100,
+  "n_dev": 100,
+  "n_test": 400,
+  "n_single_token_pairs": 901,
+  "best_layer": 21,
+  "dev_accuracy_by_layer": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.01,
+    "5": 0.01,
+    "6": 0.01,
+    "7": 0.01,
+    "8": 0.01,
+    "9": 0.0,
+    "10": 0.01,
+    "11": 0.01,
+    "12": 0.01,
+    "13": 0.01,
+    "14": 0.01,
+    "15": 0.01,
+    "16": 0.01,
+    "17": 0.01,
+    "18": 0.02,
+    "19": 0.35,
+    "20": 0.58,
+    "21": 0.61,
+    "22": 0.51,
+    "23": 0.51,
+    "24": 0.4,
+    "25": 0.2,
+    "26": 0.18,
+    "27": 0.11,
+    "28": 0.09,
+    "29": 0.08,
+    "30": 0.07,
+    "31": 0.04,
+    "32": 0.01,
+    "33": 0.0,
+    "34": 0.0,
+    "35": 0.0,
+    "36": 0.0,
+    "37": 0.0,
+    "38": 0.0,
+    "39": 0.0,
+    "40": 0.0,
+    "41": 0.0,
+    "42": 0.0,
+    "43": 0.0,
+    "44": 0.0,
+    "45": 0.0,
+    "46": 0.0,
+    "47": 0.0,
+    "48": 0.0,
+    "49": 0.0,
+    "50": 0.0,
+    "51": 0.0,
+    "52": 0.0,
+    "53": 0.0,
+    "54": 0.0,
+    "55": 0.0,
+    "56": 0.0,
+    "57": 0.0,
+    "58": 0.0,
+    "59": 0.0,
+    "60": 0.0,
+    "61": 0.0,
+    "62": 0.0,
+    "63": 0.0
+  },
+  "task_shuffled_cosine_by_layer": {
+    "0": 0.9999924898147583,
+    "4": 0.9983543753623962,
+    "8": 0.9717270135879517,
+    "12": 0.9515162706375122,
+    "16": 0.914509654045105,
+    "20": 0.8764854669570923,
+    "24": 0.8485208749771118,
+    "28": 0.8368849158287048,
+    "32": 0.8419507145881653,
+    "36": 0.8692275285720825,
+    "40": 0.8679628372192383,
+    "44": 0.8830768465995789,
+    "48": 0.897624135017395,
+    "52": 0.9104469418525696,
+    "56": 0.9194839000701904,
+    "60": 0.9309698343276978
+  },
+  "test": {
+    "zero_shot": {
+      "accuracy": 0.0,
+      "n": 400,
+      "examples": [
+        {
+          "input": "citation",
+          "gold": "cita",
+          "pred": ""
+        },
+        {
+          "input": "send",
+          "gold": "enviar",
+          "pred": "to"
+        },
+        {
+          "input": "colour",
+          "gold": "color",
+          "pred": "red"
+        },
+        {
+          "input": "outcome",
+          "gold": "resultado",
+          "pred": "the"
+        },
+        {
+          "input": "truth",
+          "gold": "verdad",
+          "pred": "the"
+        },
+        {
+          "input": "studio",
+          "gold": "estudio",
+          "pred": "studio"
+        },
+        {
+          "input": "saying",
+          "gold": "dicho",
+          "pred": "\""
+        },
+        {
+          "input": "velocity",
+          "gold": "velocidad",
+          "pred": "java"
+        }
+      ]
+    },
+    "task_vector": {
+      "accuracy": 0.55,
+      "n": 400,
+      "examples": [
+        {
+          "input": "citation",
+          "gold": "cita",
+          "pred": "cita"
+        },
+        {
+          "input": "send",
+          "gold": "enviar",
+          "pred": "enviar"
+        },
+        {
+          "input": "colour",
+          "gold": "color",
+          "pred": "color"
+        },
+        {
+          "input": "outcome",
+          "gold": "resultado",
+          "pred": "resultado"
+        },
+        {
+          "input": "truth",
+          "gold": "verdad",
+          "pred": "verdad"
+        },
+        {
+          "input": "studio",
+          "gold": "estudio",
+          "pred": "estudio"
+        },
+        {
+          "input": "saying",
+          "gold": "dicho",
+          "pred": "decir"
+        },
+        {
+          "input": "velocity",
+          "gold": "velocidad",
+          "pred": "velocidad"
+        }
+      ]
+    },
+    "shuffled_vector": {
+      "accuracy": 0.2725,
+      "n": 400,
+      "examples": [
+        {
+          "input": "citation",
+          "gold": "cita",
+          "pred": "la"
+        },
+        {
+          "input": "send",
+          "gold": "enviar",
+          "pred": "el"
+        },
+        {
+          "input": "colour",
+          "gold": "color",
+          "pred": "color"
+        },
+        {
+          "input": "outcome",
+          "gold": "resultado",
+          "pred": "outcome"
+        },
+        {
+          "input": "truth",
+          "gold": "verdad",
+          "pred": "la"
+        },
+        {
+          "input": "studio",
+          "gold": "estudio",
+          "pred": "studio"
+        },
+        {
+          "input": "saying",
+          "gold": "dicho",
+          "pred": "saying"
+        },
+        {
+          "input": "velocity",
+          "gold": "velocidad",
+          "pred": "velocidad"
+        }
+      ]
+    },
+    "five_shot_icl": {
+      "accuracy": 0.8225,
+      "n": 400,
+      "examples": [
+        {
+          "input": "citation",
+          "gold": "cita",
+          "pred": "cita"
+        },
+        {
+          "input": "send",
+          "gold": "enviar",
+          "pred": "enviar"
+        },
+        {
+          "input": "colour",
+          "gold": "color",
+          "pred": "color"
+        },
+        {
+          "input": "outcome",
+          "gold": "resultado",
+          "pred": "resultado"
+        },
+        {
+          "input": "truth",
+          "gold": "verdad",
+          "pred": "verdad"
+        },
+        {
+          "input": "studio",
+          "gold": "estudio",
+          "pred": "estudio"
+        },
+        {
+          "input": "saying",
+          "gold": "dicho",
+          "pred": "decir"
+        },
+        {
+          "input": "velocity",
+          "gold": "velocidad",
+          "pred": "velocidad"
+        }
+      ]
+    }
+  },
+  "side_effect_antonym_zeroshot": {
+    "n": 64,
+    "layer": 21,
+    "zero_shot_accuracy": 0.015625,
+    "task_vector_accuracy": 0.0,
+    "note": "Unrelated antonym prompts. This task's vector should not raise antonym accuracy."
+  },
+  "base_transfer": {
+    "source": "base",
+    "best_layer": 21,
+    "dev_accuracy_by_layer": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.01,
+      "5": 0.01,
+      "6": 0.01,
+      "7": 0.01,
+      "8": 0.01,
+      "9": 0.01,
+      "10": 0.01,
+      "11": 0.01,
+      "12": 0.01,
+      "13": 0.01,
+      "14": 0.01,
+      "15": 0.01,
+      "16": 0.01,
+      "17": 0.02,
+      "18": 0.01,
+      "19": 0.32,
+      "20": 0.59,
+      "21": 0.6,
+      "22": 0.52,
+      "23": 0.5,
+      "24": 0.37,
+      "25": 0.19,
+      "26": 0.18,
+      "27": 0.1,
+      "28": 0.09,
+      "29": 0.07,
+      "30": 0.06,
+      "31": 0.04,
+      "32": 0.0,
+      "33": 0.0,
+      "34": 0.0,
+      "35": 0.0,
+      "36": 0.0,
+      "37": 0.0,
+      "38": 0.0,
+      "39": 0.0,
+      "40": 0.0,
+      "41": 0.0,
+      "42": 0.0,
+      "43": 0.0,
+      "44": 0.0,
+      "45": 0.0,
+      "46": 0.0,
+      "47": 0.0,
+      "48": 0.0,
+      "49": 0.0,
+      "50": 0.0,
+      "51": 0.0,
+      "52": 0.0,
+      "53": 0.0,
+      "54": 0.0,
+      "55": 0.0,
+      "56": 0.0,
+      "57": 0.0,
+      "58": 0.0,
+      "59": 0.0,
+      "60": 0.0,
+      "61": 0.0,
+      "62": 0.0,
+      "63": 0.0
+    },
+    "test_best_layer": {
+      "accuracy": 0.5475,
+      "n": 400,
+      "examples": [
+        {
+          "input": "citation",
+          "gold": "cita",
+          "pred": "cita"
+        },
+        {
+          "input": "send",
+          "gold": "enviar",
+          "pred": "enviar"
+        },
+        {
+          "input": "colour",
+          "gold": "color",
+          "pred": "color"
+        },
+        {
+          "input": "outcome",
+          "gold": "resultado",
+          "pred": "resultado"
+        },
+        {
+          "input": "truth",
+          "gold": "verdad",
+          "pred": "verdad"
+        },
+        {
+          "input": "studio",
+          "gold": "estudio",
+          "pred": "estudio"
+        },
+        {
+          "input": "saying",
+          "gold": "dicho",
+          "pred": "decir"
+        },
+        {
+          "input": "velocity",
+          "gold": "velocidad",
+          "pred": "velocidad"
+        }
+      ]
+    },
+    "test_layer19": {
+      "accuracy": 0.2775,
+      "n": 400,
+      "examples": [
+        {
+          "input": "citation",
+          "gold": "cita",
+          "pred": "citation"
+        },
+        {
+          "input": "send",
+          "gold": "enviar",
+          "pred": "send"
+        },
+        {
+          "input": "colour",
+          "gold": "color",
+          "pred": "color"
+        },
+        {
+          "input": "outcome",
+          "gold": "resultado",
+          "pred": "outcome"
+        },
+        {
+          "input": "truth",
+          "gold": "verdad",
+          "pred": "truth"
+        },
+        {
+          "input": "studio",
+          "gold": "estudio",
+          "pred": "studio"
+        },
+        {
+          "input": "saying",
+          "gold": "dicho",
+          "pred": "di"
+        },
+        {
+          "input": "velocity",
+          "gold": "velocidad",
+          "pred": "velocidad"
+        }
+      ]
+    }
+  },
+  "transfer_ratio_vs_base": 0.9954545454545454
+}
